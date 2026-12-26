@@ -6,7 +6,6 @@ fresh Motor client on its own event loop, and an httpx client over ASGI.
 from __future__ import annotations
 
 import asyncio
-import os
 import shutil
 import socket
 import subprocess

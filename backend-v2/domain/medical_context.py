@@ -21,10 +21,8 @@ and WS code paths.
 """
 from __future__ import annotations
 
-from typing import Any, Dict, List, Literal
+from typing import Any, Dict, List
 
-
-Severity = Literal["info", "structural", "pharma", "context"]
 
 # Tag catalog.  `id` is the stable identifier the frontend pins on; `label`
 # is the human-readable chip text; `suppresses_cycle` controls whether the

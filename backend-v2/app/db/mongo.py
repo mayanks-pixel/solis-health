@@ -43,7 +43,6 @@ def _obj(required, props: Dict[str, Any]) -> Dict[str, Any]:
 
 STR = {"bsonType": "string"}
 DATE = {"bsonType": "date"}
-NUM = {"bsonType": ["int", "long", "double"], "minimum": 0}
 BOOL = {"bsonType": "bool"}
 COUNT = {"bsonType": ["int", "long", "double"]}  # may dip below 0 on a voice refund
 TIER = {"enum": ["sanctuary", "companion", "resonance", "sovereign"]}

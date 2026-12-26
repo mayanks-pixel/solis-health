@@ -57,79 +57,12 @@ PERIMENOPAUSE_DIALOGUE_TAGS = [
 MENOPAUSE_UI_CONTRACT = "hide the active circular cycle wheel; longevity mode only"
 
 # -------------------------------------------------------------------- 4) Expanded conditions / 8) Pathologies / Vitamins
-EXPANDED_CONDITIONS = [
-    {"id": "type_2_diabetes",   "label": "Type 2 Diabetes / Insulin Resistance"},
-    {"id": "hypertension",      "label": "Hypertension (High Blood Pressure)"},
-    {"id": "hypercholesterolemia", "label": "Hypercholesterolemia (High Cholesterol)"},
-    {"id": "obesity_metabolic", "label": "Obesity / Metabolic Weight Management"},
-]
-EXPANDED_PATHOLOGIES = [
-    {"id": "lower_back_pain", "label": "Lower Back Pain"},
-    {"id": "upper_back_pain", "label": "Upper Back Pain"},
-    {"id": "pelvic_girdle_pain", "label": "Pelvic Girdle Pain"},
-    {"id": "sciatica", "label": "Sciatica"},
-    {"id": "tension_headache", "label": "Tension Headaches"},
-]
-EXPANDED_VITAMINS = [
-    "Evening Primrose Oil", "Dandelion Root", "Ashwagandha",
-    "Chasteberry (Vitex)", "Black Cohosh", "Maca Root",
-]
-# Phase 2a item 8 — retire the legacy field name. Kept as a sentinel so the
-# server can verify it is no longer being written.
-RETIRED_PROFILE_FIELDS = ["sensitivities_and_exclusions"]
 
 # -------------------------------------------------------------------- 6) Sanctuary Foundation
-HOUSEHOLD_STRUCTURE = [
-    {"id": "living_alone", "label": "Living Alone"},
-    {"id": "shared_flatmates", "label": "Shared Accommodation / Flatmates"},
-    {"id": "with_partner", "label": "Living with Partner"},
-    {"id": "nuclear_family", "label": "Nuclear Family"},
-    {"id": "multigen", "label": "Multi-Generational Household"},
-    {"id": "with_parents", "label": "Living with Parents"},
-    {"id": "caregiver", "label": "Caregiver Responsibilities"},
-]
-DAILY_RHYTHM = [
-    {"id": "sedentary", "label": "Sedentary / Desk-Based"},
-    {"id": "physical_labor", "label": "High-Physical Labor / Trades"},
-    {"id": "active_services", "label": "Active Services / On-Your-Feet"},
-    {"id": "shift_work", "label": "Shift Work / Irregular Hours"},
-    {"id": "high_stress_corp", "label": "High-Stress / Corporate"},
-    {"id": "entrepreneur", "label": "Entrepreneur / Solo Business"},
-    {"id": "domestic", "label": "Full-Time Parenting / Domestic Management"},
-    {"id": "student", "label": "Student / Academic"},
-]
 
 # -------------------------------------------------------------------- 2) Global Vault Author Directory
-GLOBAL_VAULT_AUTHORS: List[Dict[str, Any]] = [
-    {"id": "queen-afua", "name": "Queen Afua", "focus": "Sacred Womb Wellness & Holistic Feminine Healing", "citation": "Queen Afua · Sacred Woman (One World/Ballantine, 2000)"},
-    {"id": "andrew-saul", "name": "Dr. Andrew Saul, PhD", "focus": "Doctor Yourself Database", "citation": "doctoryourself.com archive · Orthomolecular News Service"},
-    {"id": "linus-pauling", "name": "Dr. Linus Pauling", "focus": "Micronutrient archives", "citation": "Linus Pauling Institute, Oregon State University"},
-    {"id": "abram-hoffer", "name": "Dr. Abram Hoffer, MD, PhD", "focus": "Orthomolecular neurochemical baselines", "citation": "Journal of Orthomolecular Medicine archives"},
-    {"id": "isom-omns", "name": "International Society for Orthomolecular Medicine", "focus": "OMNS / ISOM public archive", "citation": "orthomolecular.org/resources/omns"},
-    {"id": "vasant-lad", "name": "Dr. Vasant Lad", "focus": "Ayurveda", "citation": "The Ayurvedic Institute, Albuquerque"},
-    {"id": "maya-tiwari", "name": "Maya Tiwari", "focus": "Ayurveda / Wise Earth Monastery", "citation": "Wise Earth Ayurveda lineage"},
-    {"id": "angela-wu", "name": "Dr. Angela Wu", "focus": "Traditional Chinese Medicine", "citation": "Fertility Wisdom (Hay House, 2006)"},
-    {"id": "maoshing-ni", "name": "Dr. Maoshing Ni", "focus": "Traditional Chinese Medicine longevity", "citation": "Secrets of Self-Healing (Avery, 2008)"},
-    {"id": "bibiano-sablan", "name": "Dr. Bibiano Sablan", "focus": "Filipino Hilot / Herbal Systems", "citation": "Philippine Institute of Traditional and Alternative Health Care (PITAHC)"},
-    {"id": "hildegard-bingen", "name": "St. Hildegard von Bingen", "focus": "European phytotherapy", "citation": "Physica & Causae et Curae (c. 1150)"},
-    {"id": "jean-valnet", "name": "Dr. Jean Valnet", "focus": "European phytotherapy / aromatherapy", "citation": "The Practice of Aromatherapy (Healing Arts Press, 1980)"},
-    {"id": "llaila-afrika", "name": "Dr. Llaila Afrika", "focus": "Ancestral nutrition", "citation": "African Holistic Health (Seaburn, 1989)"},
-    {"id": "aviva-romm", "name": "Dr. Aviva Romm", "focus": "Functional endocrinology / herbalism", "citation": "avivaromm.com clinical archive"},
-    {"id": "barbara-oneill", "name": "Dr. Barbara O'Neill", "focus": "Natural lifestyle medicine", "citation": "Self Heal by Design lecture series"},
-    {"id": "jolene-brighten", "name": "Dr. Jolene Brighten", "focus": "Hormonal / post-pill recovery", "citation": "Beyond the Pill (HarperOne, 2019)"},
-    {"id": "christiane-northrup", "name": "Dr. Christiane Northrup", "focus": "Women's wisdom", "citation": "Women's Bodies, Women's Wisdom (Bantam, 1994; revised 2020)"},
-    {"id": "sara-gottfried", "name": "Dr. Sara Gottfried", "focus": "Hormone cure / precision medicine", "citation": "The Hormone Cure (Scribner, 2013)"},
-    {"id": "izabella-wentz", "name": "Dr. Izabella Wentz", "focus": "Hashimoto's / autoimmune thyroid", "citation": "thyroidpharmacist.com clinical archive"},
-    {"id": "neal-barnard", "name": "Dr. Neal Barnard / PCRM", "focus": "Plant-based reversal of T2D, HTN, HCH, obesity", "citation": "Physicians Committee for Responsible Medicine · pcrm.org"},
-    {"id": "dr-sally", "name": "Dr. Sally", "focus": "Chronic-condition lifestyle reversal protocols", "citation": "Dr. Sally clinical archive (internal reference)"},
-]
 
 # -------------------------------------------------------------------- 7) PDF privacy contract
-PDF_PRIVACY_RULES = {
-    "chat_transcripts_included": False,        # absolute exclusion
-    "high_stress_aggregation_only": True,      # count, never prose
-    "auto_purge_minutes": 60,                  # local cache lifetime
-}
 
 
 def solis_prompt_appendix() -> str:

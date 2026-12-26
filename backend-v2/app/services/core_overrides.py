@@ -9,13 +9,12 @@ imports these at its end, so they replace the originals by name.
 from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
-from typing import Any, Dict, Optional, Set, Tuple
+from typing import Optional, Set, Tuple
 
 from app.db.mongo import db as server_db
 from app.errors import ApiError
 from app.providers import llm
 from app.services import accounts
-from app.services.phone_store import current
 
 FREE_PERIOD_DAYS = 30
 

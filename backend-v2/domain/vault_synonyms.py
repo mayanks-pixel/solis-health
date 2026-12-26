@@ -35,12 +35,6 @@ def term_regex(term: str) -> str:
     return rf"\b{re.escape(term)}s?\b"
 
 
-def expand(token: str) -> List[str]:
-    """The token itself plus its clinical equivalents (stems without '*')."""
-    t = token.lower()
-    return [t] + [s.rstrip("*") for s in SYNONYMS.get(t, [])]
-
-
 @lru_cache(maxsize=256)
 def _patterns(token: str) -> Tuple[Tuple["re.Pattern[str]", int], ...]:
     """Word-boundary patterns with weights. Earlier terms in the list are the

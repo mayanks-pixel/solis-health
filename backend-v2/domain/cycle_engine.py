@@ -264,7 +264,6 @@ PHASE_SIGN_OFFS: Dict[str, List[str]] = {
     ],
 }
 
-MITTELSCHMERZ_SIDES = ("left", "right", "both", "none")
 SIDE_MIN_CYCLES = 3  # cycles with a logged side before the briefing mentions it
 
 
@@ -298,7 +297,6 @@ def ovulation_side_estimate(
         if cyc not in per_cycle or lg["date"] > per_cycle[cyc][0]:
             per_cycle[cyc] = (lg["date"], side)
     left = sum(1.0 if s == "left" else 0.5 if s == "both" else 0.0 for _, s in per_cycle.values())
-    right = sum(1.0 if s == "right" else 0.5 if s == "both" else 0.0 for _, s in per_cycle.values())
     n = len(per_cycle)
     p_left = round((left + 1) / (n + 2), 2)
     out.update(cycles_logged=n, p_left=p_left, p_right=round(1 - p_left, 2))
@@ -734,39 +732,7 @@ def translate_pollen_to_human(grass: float, tree: float, weed: float) -> Optiona
 # PCOS, postpartum, caregiver — track-aware language overlays (Phase 14b)
 # ---------------------------------------------------------------------------
 
-def pcos_overlay(profile: "Profile") -> Optional[str]:
-    if not profile.pathology.pcos:
-        return None
-    return (
-        "With PCOS, linear 28-to-30-day calendar predictions become unreliable. "
-        "Solis is tracking dynamic windows -- focus on metabolic stabilisation, fibre-forward meals, "
-        "and morning Lux Hygiene (15 minutes of outdoor light within an hour of waking) to anchor cortisol and your biological rhythms."
-    )
 
-
-def postpartum_caregiver_overlay(profile: "Profile") -> Optional[str]:
-    """Postpartum or full-time caregivers ride a decoupled track focused
-    on sleep fragmentation and upper-body strain, NOT linear cycle predictions."""
-    if not (profile.caregiver and profile.dependents_age_range in {"infant_toddler_0_5"}):
-        return None
-    return (
-        "With an infant at home, linear cycle predictions take a back seat. "
-        "Solis is tracking sleep fragmentation, upper-body strain from holding and feeding, and quiet somatic grounding -- "
-        "not workplace schedules. Every interrupted hour counts; let yourself rest in micro-windows."
-    )
-
-
-def fasting_overlay(profile: "Profile") -> Optional[str]:
-    """When an active fast is logged, suppress nutritional/caloric framing
-    entirely and pivot to cortisol-conservation validation."""
-    if not getattr(profile, "fasting_active", False):
-        return None
-    days = max(1, int(getattr(profile, "fasting_day_count", 0) or 1))
-    return (
-        f"You're on day {days} of an active fast. Solis has suppressed all calorie / nutritional logic. "
-        "If you feel a cortisol surge or a wave of irritability in the late luteal phase right now -- "
-        "your body isn't failing, it's conserving. Hydrate, slow down, and let yourself feel grounded."
-    )
 def profile_tags(profile: "Profile", summary: Optional[Dict[str, Any]] = None) -> List[str]:
     tags: List[str] = []
     if profile.life_stage:
@@ -780,27 +746,9 @@ def profile_tags(profile: "Profile", summary: Optional[Dict[str, Any]] = None) -
     return tags
 
 
-
 # ---------------------------------------------------------------------------
 # Phase 14d-Final Sprint B — Critical Launch Safeguards (shield helpers)
 # ---------------------------------------------------------------------------
-
-# Safeguard 1 (Jet Lag) ------------------------------------------------------
-def utc_epoch_now() -> int:
-    """Single source of truth for somatic entry timestamps. Returns the
-    current Unix epoch (seconds, UTC) as an int.  Storing entries this way
-    means a user crossing a date line cannot create two "day-of-the-month"
-    indices that collide in queries."""
-    return int(datetime.now(timezone.utc).timestamp())
-
-
-def utc_day_index(epoch_seconds: Optional[int] = None) -> int:
-    """Linear UTC day index since the Unix epoch — collision-free across
-    every time zone.  Use this instead of `datetime.now().date()` whenever
-    a unique day identifier is required."""
-    if epoch_seconds is None:
-        epoch_seconds = utc_epoch_now()
-    return epoch_seconds // 86400
 
 
 # Safeguard 4 (Fitzpatrick Seasonal Maxima) ---------------------------------
@@ -861,15 +809,6 @@ def postpartum_sleep_weight(
         return (5.5, 4.0)
     # Default adult targets.
     return (7.0, 5.5)
-
-
-# Safeguard 8 (PCOS Linear Engine) ------------------------------------------
-def pcos_uses_linear_model(profile: "Profile") -> bool:
-    """Predicate the cycle engine consults to switch from a 28/30-day
-    modular forecast to a linear date-based extrapolation.  PCOS cycles
-    can stretch 60–90 days; modular forecasts under-predict ovulation
-    and over-predict bleed onset for these users."""
-    return bool(getattr(profile.pathology, "pcos", False))
 
 
 # ---------------------------------------------------------------------------

@@ -14,22 +14,6 @@ from typing import Dict, List, Tuple
 # (Pattern, replacement, reason, applies_when_lambda)
 # applies_when receives the ContextDict and returns True/False.
 
-CTX_KEYS = {
-    "endo_inflammatory",   # endometriosis OR adenomyosis active
-    "anticoagulant",       # blood thinner active
-    "vegan",
-    "vegetarian",
-    "pescatarian",
-    "keto",
-    "thyroid",             # thyroid dysfunction OR thyroid med
-    "pcos",
-    "pmdd",
-    "ha",                  # hypothalamic amenorrhea
-    "soy_free",
-    "dairy_free",
-    "gluten_free",
-    "nut_free",
-}
 
 # Each rule: (regex pattern, replacement, reason tag, predicate)
 RULES: List[Tuple[re.Pattern, str, str, str]] = [

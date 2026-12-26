@@ -1261,7 +1261,6 @@ def _flagged_cited_ids() -> set:
 # Owner-approved purge: Foundational cards with no verifiable primary literature.
 PURGED_ARTICLES = _purged_ids()
 HIDDEN_CITED_ARTICLES = _flagged_cited_ids()
-ARTICLES_RAW = ARTICLES
 ARTICLES = [a for a in ARTICLES if a["id"] not in PURGED_ARTICLES and a["id"] not in HIDDEN_CITED_ARTICLES]
 
 # ---------------------------------------------------------------------------
@@ -1289,7 +1288,6 @@ CATEGORIES = CATEGORIES + [
     _c for _c in dict.fromkeys(_a.get("category") for _a in ARTICLES)
     if _c and _c not in _seen
 ]
-
 
 
 def by_id(article_id: str) -> Optional[Dict]:

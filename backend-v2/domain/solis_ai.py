@@ -411,7 +411,6 @@ try:
 except Exception:
     # Soft-fail so a missing/renamed module never breaks the LLM path.
     pass
-_PHASE2A_PROMPT_MARKER = "Phase 2a · biochemical synergy"
 
 # Batch 9 · Directive 2 — Non-surgical safety compliance interceptor.
 # Fold the canonical "no surgical advice" boundary into the system prompt
@@ -1120,7 +1119,6 @@ def context_gate_directive(gate: Dict[str, Any]) -> str:
         "say a capability is locked or reserved. Stay warm and work with what "
         "you have.\n"
     )
-
 
 
 def extract_json(s: str) -> Optional[Dict[str, Any]]:
@@ -1893,24 +1891,6 @@ def expert_sister_directive() -> str:
 #      `chat_sessions` Mongo collection so the round-trip is paid exactly
 #      once per conversation thread.
 
-# Map of Unicode block → (ISO 639-1 code, display name).  Display names are
-# embedded in the system-prompt directive so Claude has both axes to grip on.
-_SCRIPT_PROBES: tuple[tuple[re.Pattern[str], str, str], ...] = (
-    # Japanese (kana) wins before Chinese (kanji) — Japanese text frequently
-    # mixes both, so any kana presence is the definitive signal.
-    (re.compile(r"[\u3040-\u309f\u30a0-\u30ff]"),                 "ja", "Japanese"),
-    (re.compile(r"[\uac00-\ud7af\u1100-\u11ff]"),                 "ko", "Korean"),
-    (re.compile(r"[\u4e00-\u9fff\u3400-\u4dbf]"),                 "zh", "Chinese"),
-    (re.compile(r"[\u0400-\u04ff]"),                              "ru", "Russian"),
-    (re.compile(r"[\u0600-\u06ff\u0750-\u077f\ufb50-\ufdff]"),    "ar", "Arabic"),
-    (re.compile(r"[\u0590-\u05ff\ufb1d-\ufb4f]"),                 "he", "Hebrew"),
-    (re.compile(r"[\u0900-\u097f]"),                              "hi", "Hindi"),
-    (re.compile(r"[\u0980-\u09ff]"),                              "bn", "Bengali"),
-    (re.compile(r"[\u0e00-\u0e7f]"),                              "th", "Thai"),
-    (re.compile(r"[\u0370-\u03ff\u1f00-\u1fff]"),                 "el", "Greek"),
-    (re.compile(r"[\u0530-\u058f]"),                              "hy", "Armenian"),
-    (re.compile(r"[\u10a0-\u10ff]"),                              "ka", "Georgian"),
-)
 
 # ISO 639-1 → English display name for the 25 most common Latin-script
 # languages.  Used only after the LLM disambiguates — Claude returns the
@@ -1928,82 +1908,6 @@ _LATIN_LANGUAGE_NAMES: Dict[str, str] = {
     "sr": "Serbian",       "bg": "Bulgarian",     "tl": "Tagalog",
     "sw": "Swahili",
 }
-
-# Stop-word voting table for offline Latin-script disambiguation.  Lets us
-# pick a language *without* burning an LLM call when the first message has
-# obvious markers (e.g. "le", "la", "de" → French).  Anchored on the 8-10
-# highest-frequency closed-class tokens of each language; intentionally
-# small so the lookup stays O(words) per first message.
-_STOPWORD_VOTES: Dict[str, tuple[str, ...]] = {
-    "es": ("el", "la", "los", "las", "que", "de", "en", "por", "con", "para", "una", "es", "y", "está", "esto", "estoy", "muy", "soy", "qué", "más", "pero", "sí"),
-    "fr": ("le", "la", "les", "des", "un", "une", "et", "est", "que", "de", "du", "pour", "avec", "dans", "pas", "je", "ne", "tu", "ça", "très", "mais", "où"),
-    "de": ("der", "die", "das", "und", "ist", "nicht", "ein", "eine", "mit", "auf", "für", "von", "ich", "sie", "wir", "habe", "bin", "auch", "wenn", "aber"),
-    "it": ("il", "la", "le", "lo", "gli", "di", "che", "non", "una", "per", "con", "sono", "questo", "molto", "anche", "ma", "ho", "sì", "qui"),
-    "pt": ("o", "a", "os", "as", "de", "que", "não", "uma", "um", "para", "com", "está", "isso", "muito", "também", "eu", "sou", "estou", "sim", "mas"),
-    "nl": ("de", "het", "een", "en", "van", "is", "niet", "dat", "ik", "je", "voor", "met", "op", "ook", "maar", "wel", "naar", "heb", "ben"),
-    "pl": ("nie", "to", "jest", "się", "na", "że", "tak", "być", "ale", "może", "jak", "tylko", "też", "więc", "który", "jestem"),
-    "tr": ("bir", "bu", "ve", "ile", "için", "olan", "değil", "evet", "hayır", "şey", "çok", "ama", "ben", "sen", "biz"),
-    "sv": ("och", "att", "det", "är", "som", "en", "ett", "för", "med", "inte", "jag", "du", "vi", "han", "hon"),
-    "ro": ("și", "să", "este", "nu", "un", "o", "de", "în", "cu", "pe", "ce", "din", "la", "mai", "dar"),
-    "cs": ("a", "je", "se", "na", "to", "že", "ne", "ale", "co", "jak", "mám", "máme", "víc", "také", "ano"),
-    "id": ("yang", "dan", "di", "itu", "ini", "untuk", "tidak", "saya", "kamu", "kita", "dengan", "akan", "sudah", "juga", "atau"),
-    "vi": ("là", "của", "và", "có", "không", "được", "trong", "đã", "này", "với", "rất", "thì", "cho", "tôi", "bạn"),
-}
-
-
-def _vote_latin_language(text: str) -> Optional[str]:
-    """Cheap offline Latin-script disambiguation.
-
-    Tokenise the first message and count stop-word matches across the
-    supported Latin languages.  If one language scores ≥ 2 hits AND beats
-    every other language by ≥ 2 hits, we lock in that ISO code without
-    spending an LLM round-trip.  Returns None if the signal is ambiguous,
-    in which case the caller falls back to the Claude-based detector.
-    """
-    if not text:
-        return None
-    # Tokenise on whitespace + punctuation, lowercase, keep alphabetic only.
-    tokens = re.findall(r"[A-Za-zÀ-ÿĀ-žØ-öø-ÿА-яĂ-ž]+", text.lower())
-    if not tokens:
-        return None
-    token_set = set(tokens)
-    scores: Dict[str, int] = {}
-    for lang_code, stopwords in _STOPWORD_VOTES.items():
-        hits = sum(1 for w in stopwords if w in token_set)
-        if hits:
-            scores[lang_code] = hits
-    if not scores:
-        return None
-    # English stopword overlap with French/German/Dutch is huge, so we don't
-    # vote English here — Claude handles that as the catch-all.
-    top = max(scores, key=scores.get)  # type: ignore[arg-type]
-    top_hits = scores[top]
-    if top_hits < 2:
-        return None
-    runner_up = max((v for k, v in scores.items() if k != top), default=0)
-    if top_hits - runner_up < 1:
-        return None
-    return top
-
-
-def detect_session_language_offline(text: str) -> Optional[tuple[str, str]]:
-    """Pure-Python, zero-LLM, language detector.
-
-    Returns `(iso_code, display_name)` when confident, else None.  The caller
-    (server.py) is expected to fall back to a single small Claude call to
-    disambiguate ambiguous Latin-script inputs before persisting the lock.
-    """
-    if not text or not text.strip():
-        return None
-    # 1) Non-Latin scripts win on first Unicode-block hit.
-    for pattern, code, name in _SCRIPT_PROBES:
-        if pattern.search(text):
-            return code, name
-    # 2) Latin-script stop-word vote (cheap + offline).
-    voted = _vote_latin_language(text)
-    if voted:
-        return voted, _LATIN_LANGUAGE_NAMES.get(voted, voted.upper())
-    return None
 
 
 _CLIMATE_BASELINES = {

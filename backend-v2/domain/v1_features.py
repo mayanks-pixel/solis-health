@@ -14,7 +14,7 @@ import re
 import uuid
 from zoneinfo import ZoneInfo
 from datetime import datetime, timedelta, timezone
-from typing import Any, Callable, Dict, List, Optional
+from typing import Any, Callable, Dict, Optional
 
 from fastapi import APIRouter, File, Form, Header, HTTPException, UploadFile
 from pydantic import BaseModel
@@ -150,18 +150,6 @@ def _json(raw: str) -> Dict[str, Any]:
         return json.loads(m.group(0)) if m else {}
     except ValueError:
         return {}
-
-
-class _LinkBody(BaseModel):
-    provider: str
-    identity_token: Optional[str] = None        # apple
-    authorization_code: Optional[str] = None    # apple
-    session_id: Optional[str] = None            # google (Emergent)
-    name: Optional[str] = None                  # display name the provider gave
-
-
-class _NameBody(BaseModel):
-    name: str
 
 
 class _ScanConfirm(BaseModel):

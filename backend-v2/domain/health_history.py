@@ -18,7 +18,6 @@ METRICS = [
     ("sleep_total", "Sleep", "h"),
     ("bbt", "BBT", "°C"),
 ]
-_FLOW_DAYS = {"light", "medium", "heavy", "spotting"}
 
 
 def _d(s: str) -> Optional[date]:

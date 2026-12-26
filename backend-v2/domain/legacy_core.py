@@ -24,31 +24,26 @@ from vault_protocols import VAULT_PROTOCOLS  # noqa: F401
 api_router = _APIRouter()
 logger = _logging.getLogger("solis.core")
 
-from fastapi import FastAPI, APIRouter, Header, HTTPException, UploadFile, File, Request, WebSocket, WebSocketDisconnect
+from fastapi import Header, HTTPException, UploadFile, File, WebSocket, WebSocketDisconnect
 
 
-from fastapi.responses import StreamingResponse, Response
+from fastapi.responses import StreamingResponse
 
 
-from starlette.requests import Request as StarletteRequest
 
 
 import os
 
 
-import secrets
 
 
-import logging
 
 
-import random
 
 
 import tempfile
 
 
-import json
 
 
 import re
@@ -76,9 +71,6 @@ from datetime import datetime, timezone, date as date_cls, timedelta
 
 
 from vault_corpus import (
-    ARTICLES as VAULT_ARTICLES,
-    CATEGORIES as VAULT_CATEGORIES,
-    VAULT_VERSION,
     by_id as vault_by_id,
     find_related_articles,
 )
@@ -97,8 +89,6 @@ from auth import (
     EMERGENT_LLM_KEY,
     ELEVENLABS_API_KEY,
     CLAUDE_MODEL,
-    CLAUDE_MODEL_PREMIUM,
-    MASTER_USER_IDS,
     require_uid as _require_uid,
     is_master as _is_master,
     ensure_llm_key as _ensure_llm_key,
@@ -109,10 +99,8 @@ from auth import (
 from cycle_engine import (
     moon_phase as _moon_phase,
     phase_for_day as _phase_for_day,
-    briefing as _briefing,
     cycle_index_and_track as _cycle_index_and_track,
     vulnerability_flags as _vulnerability_flags,
-    ancestry_addendum as _ancestry_addendum,
     deterministic_briefing as _deterministic_briefing,
     ovulation_side_estimate,
     PHASE_SIGN_OFFS as _PHASE_SIGN_OFFS,
@@ -145,7 +133,6 @@ from solis_ai import (
     welcome_back_for,
     match_good_night,
     apply_longevity_filter,
-    detect_session_language_offline,
     language_lock_directive,
     hrt_gate_directive,
     sanitise_hrt_mentions,
@@ -173,13 +160,9 @@ from solis_ai import (
 
 
 from subscription import (
-    TIER_CATALOG,
-    TIER_BY_ID,
-    SubscriptionTierId,
     tts_status_for as _tts_status_for,
     estimate_tts_ms_from_text as _estimate_tts_ms,
     normalize_tier_id as _normalize_tier_id,
-    tier_ids as _tier_ids,
     get_tier as _get_tier_meta,
 )
 
@@ -190,13 +173,8 @@ import sovereign_ladder
 from medical_context import compute_medical_context
 
 
-import auth
 
 
-import contextvars
-
-
-_TRIAL_CLAIM: contextvars.ContextVar = contextvars.ContextVar("solis_trial_claim", default=None)
 
 
 LifeStage = Literal["menarche", "active_reproductive", "perimenopause", "menopause", "no_periods"]
@@ -562,46 +540,6 @@ class Biometric(BaseModel):
     resp_rate: Optional[float] = None        # Sleep respiratory rate (breaths/min)
     skin_temp_delta: Optional[float] = None  # Health Connect SkinTemperature: nightly change from baseline (°C)
     source: str = "mock"
-
-
-def _seed_biometrics_if_needed(uid: str, profile: Optional[Profile] = None) -> List[Biometric]:
-    """Synchronously construct 30 days of plausible mock biometrics; caller persists."""
-    today = datetime.now(timezone.utc).date()
-    rng = random.Random(uid)  # deterministic per user
-    rows = []
-    base_bbt = 36.5
-    for i in range(30):
-        d = today - timedelta(days=29 - i)
-        # simulate ovulatory bump for active reproductive
-        phase_bump = 0.0
-        if profile and profile.life_stage == "active_reproductive" and profile.last_period_start:
-            try:
-                lps = datetime.strptime(profile.last_period_start, "%Y-%m-%d").date()
-                day_in = (d - lps).days % max(profile.cycle_avg_length, 21)
-                if day_in >= profile.cycle_avg_length - 14:
-                    phase_bump = 0.25
-            except Exception:
-                pass
-        bbt = round(base_bbt + phase_bump + rng.uniform(-0.15, 0.15), 2)
-        hrv = round(45 + rng.uniform(-12, 12), 1)
-        rhr = int(62 + rng.uniform(-6, 8))
-        total = round(7.2 + rng.uniform(-1.4, 1.0), 2)
-        deep = round(total * rng.uniform(0.13, 0.22), 2)
-        rem = round(total * rng.uniform(0.18, 0.26), 2)
-        light = round(total - deep - rem, 2)
-        screen = round(rng.uniform(0.2, 2.6), 2)
-        rows.append(Biometric(
-            user_id=uid, date=d.isoformat(),
-            bbt=bbt, hrv=hrv, rhr=rhr,
-            sleep_total=total, sleep_deep=deep, sleep_rem=rem, sleep_light=light,
-            screen_time_pre_bed=screen,
-        ))
-    return rows
-
-
-async def _enrich_briefing(profile: Profile, summary: dict) -> List[dict]:
-    text = summary.get("briefing", "")
-    return find_related_articles(text, _profile_tags(profile, summary), limit=3)
 
 
 _STAGE_GATEWAY = {
@@ -1662,56 +1600,10 @@ async def _get_session_language(uid: str) -> Optional[Dict[str, str]]:
     }
 
 
-async def _persist_session_language(uid: str, code: str, name: str) -> None:
-    """Idempotently store the detected session language for this user."""
-    await db.chat_sessions.update_one(
-        {"user_id": uid},
-        {
-            "$set": {
-                "language_code": code,
-                "language_name": name,
-                "updated_at": datetime.now(timezone.utc),
-            },
-            "$setOnInsert": {"user_id": uid, "created_at": datetime.now(timezone.utc)},
-        },
-        upsert=True,
-    )
-
-
 async def _clear_session_language(uid: str) -> None:
     """Drop the persisted lock so the next turn re-detects from scratch.
     Invoked on conversation clear and profile reset."""
     await db.chat_sessions.delete_many({"user_id": uid})
-
-
-async def _detect_language_via_llm(text: str) -> Optional[tuple[str, str]]:
-    """Single-shot Claude call returning a 2-letter ISO 639-1 code for the
-    given text.  Used as a fallback only when the offline detector cannot
-    confidently disambiguate Latin-script inputs.  Wrapped in try/except so
-    a transient LLM failure never blocks the chat flow — the caller then
-    treats the lock as 'English' by default."""
-    if not text:
-        return None
-    try:
-        detector = LlmChat(
-            api_key=EMERGENT_LLM_KEY,
-            session_id=f"langdetect-{uuid.uuid4()}",
-            system_message=(
-                "You are a strict language identifier. Read the user's message "
-                "and respond with EXACTLY a 2-letter ISO 639-1 language code "
-                "(e.g. 'en', 'es', 'fr', 'de'). Output nothing else — no "
-                "punctuation, no quotes, no explanation. If you cannot tell, "
-                "respond 'en'."
-            ),
-        ).with_model("anthropic", CLAUDE_MODEL)
-        raw = await detector.send_message(UserMessage(text=text[:400]))
-        code = str(raw or "").strip().lower()[:2]
-        if len(code) == 2 and code.isalpha():
-            from solis_ai import _LATIN_LANGUAGE_NAMES as _NAMES  # noqa: WPS433
-            return code, _NAMES.get(code, code.upper())
-    except Exception:
-        logger.exception("LLM-based language detection failed")
-    return None
 
 
 ENV_LIVE_HOURS = 6
@@ -1731,30 +1623,6 @@ def _app_language(profile_locale: Optional[str], header: Optional[str]) -> tuple
         if base in _APP_LANGUAGES:
             return base, _APP_LANGUAGES[base]
     return "en", "English"
-
-
-async def _resolve_session_language(uid: str, first_text: str) -> Dict[str, str]:
-    """Resolve (and persist on first call) the locked session language.
-
-    Detection order:
-      1) Existing persisted lock → use as-is, never re-classify.
-      2) Offline Unicode/stop-word heuristic → cheap, deterministic.
-      3) Claude one-shot disambiguator → catches Latin-script edge cases.
-      4) Final fallback → English ('en').
-    """
-    existing = await _get_session_language(uid)
-    if existing:
-        return existing
-    detected = detect_session_language_offline(first_text)
-    if detected is None:
-        llm_detected = await _detect_language_via_llm(first_text)
-        if llm_detected is not None:
-            detected = llm_detected
-    if detected is None:
-        detected = ("en", "English")
-    code, name = detected
-    await _persist_session_language(uid, code, name)
-    return {"language_code": code, "language_name": name}
 
 
 @api_router.get("/solis/session/language")
@@ -2628,11 +2496,6 @@ async def solis_intro():
 COMMUNITY_TOKEN_CEILING = 25_000  # ≈ £0.10 / month at current Haiku 4.5 rates
 
 
-def _utc_month_key(dt: Optional[datetime] = None) -> str:
-    dt = dt or datetime.now(timezone.utc)
-    return dt.strftime("%Y-%m")
-
-
 FREE_PERIOD_DAYS = 30
 
 
@@ -2915,7 +2778,6 @@ async def append_transcript_turn(
     # Fill the period day first so a voice note on an unlogged period day
     # joins the Flow: Medium row instead of creating a Flow: none one.
     await _backfill_period_days(uid)
-    existing = await db.logs.find_one({"user_id": uid, "date": log_date}, {"_id": 0})
     # `$push` is atomic. The previous shape read the whole transcript array,
     # appended in Python and wrote it back with `$set`, so two turns arriving
     # together each wrote an array missing the other one and a turn was lost.
@@ -2943,13 +2805,6 @@ async def get_log_transcript(
     doc = await db.logs.find_one({"user_id": uid, "date": log_date}, {"_id": 0})
     turns = (doc or {}).get("transcript", []) or []
     return {"date": log_date, "turns": turns}
-
-
-ELEVENLABS_MINUTES_ALLOWANCE = 120  # Sprint 9 — Sovereign tier allowance (was 60)
-
-
-
-
 
 
 @api_router.websocket("/voice/ws")
@@ -3434,8 +3289,6 @@ from cycle_engine import (
     translate_pollen_to_human,
     translate_pollen_index_to_human,
     # Phase 14d-Final Sprint B — Critical Launch Safeguards
-    utc_epoch_now,
-    utc_day_index,
     estimate_seasonal_max_uv,
     fasting_should_auto_expire,
     pdf_sanitize,
@@ -3784,7 +3637,7 @@ async def export_history_log(
     from reportlab.lib.units import mm  # noqa: WPS433
     from reportlab.lib.colors import HexColor  # noqa: WPS433
     from reportlab.platypus import (  # noqa: WPS433
-        SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak,
+        SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle,
     )
 
     # Sprint 8 — gentle fallback when the browser hits this URL without
@@ -4603,38 +4456,15 @@ async def vault_protocol_log_recent(
     return [VaultProtocolLog(**doc) async for doc in cursor]
 
 
-from vault_schema import article_out as _vault_article_out  # noqa: E402
 
 
-from vault_schema import authority_pill as _va_base_pill, entry_pill as _va_entry_pill  # noqa: E402
-
-
-def _va_authority_pill(a):
-    return _va_entry_pill(a.get("name"), _va_base_pill(a))
 
 
 from vault_authorities import (  # noqa: E402
     all_authorities as _va_all,
-    authorities_by_category as _va_by_cat,
-    authorities_by_block as _va_by_block,
-    authorities_by_topic as _va_by_topic,
-    find_authority as _va_find,
     search_authorities as _va_search,
-    vault_card as _va_card,
-    ingestion_summary as _va_summary,
-    BLOCK_TITLES as _va_block_titles,
 )
 
-
-from safety_interceptor import (  # noqa: E402
-    sanitize_vault_card as _va_sanitize_card,
-    sanitize_vault_cards as _va_sanitize_list,
-)
-
-
-_SPLIT_IDENTITY_MERGES: List[tuple] = [
-    ("640ecc70-59ce-4f0c-8d03-b4fbb44b749a", "b16f4587-28cb-4064-b8fc-5b2d03f330f2"),
-]
 
 
 

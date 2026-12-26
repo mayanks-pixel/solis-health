@@ -12,7 +12,7 @@ import json
 from typing import Any, Dict, Optional, Set, Tuple
 
 from fastapi import APIRouter, Depends, Request
-from fastapi.responses import JSONResponse, Response
+from fastapi.responses import Response
 
 from app.api.deps import optional_account
 from app.errors import ApiError

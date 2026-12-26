@@ -472,7 +472,6 @@ def _load_pending() -> set:
 
 PURGED_AUTHORITIES = _load_purged()
 HIDDEN_PENDING = _load_pending()
-VAULT_AUTHORITIES_RAW = VAULT_AUTHORITIES  # as ingested, before the purge (audit/tests)
 VAULT_AUTHORITIES = [a for a in VAULT_AUTHORITIES
                      if a["name"] not in PURGED_AUTHORITIES and a["name"] not in HIDDEN_PENDING]
 

@@ -15,7 +15,6 @@ from pydantic import BaseModel, Field, field_validator
 
 from app.api.deps import _bearer, current_account, optional_account
 from app.db.mongo import db
-from app.errors import ApiError
 from app.services import accounts
 
 router = APIRouter(tags=["account"])

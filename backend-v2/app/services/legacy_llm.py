@@ -15,13 +15,6 @@ class ImageContent:
         self.image_base64 = image_base64
 
 
-class FileContentWithMimeType(ImageContent):
-    def __init__(self, file_path: str = "", mime_type: str = "", **_: Any):
-        import base64
-        data = Path(file_path).read_bytes() if file_path else b""
-        super().__init__(base64.b64encode(data).decode())
-
-
 class UserMessage:
     def __init__(self, text: str = "", file_contents: Optional[List[Any]] = None, **_: Any):
         self.text = text

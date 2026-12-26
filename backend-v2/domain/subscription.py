@@ -23,11 +23,7 @@ Tier specification (locked by user on 2026-06-23, Sprint 9):
 """
 from __future__ import annotations
 
-from datetime import datetime, timezone
-from typing import Any, Dict, List, Literal, Optional
-
-
-SubscriptionTierId = Literal["sanctuary", "companion", "resonance", "sovereign"]
+from typing import Any, Dict, List, Optional
 
 
 # Average synthesised-speech rate.  Apple AVSpeech and Android TTS both
@@ -185,11 +181,6 @@ def tts_status_for(usage_doc: Dict[str, Any], tier_id: str) -> Dict[str, Any]:
         "hard_locked": hard_locked,
         "elevenlabs_minutes_monthly": tier["elevenlabs_minutes_monthly"],
     }
-
-
-def month_key(dt: Optional[datetime] = None) -> str:
-    dt = dt or datetime.now(timezone.utc)
-    return dt.strftime("%Y-%m")
 
 
 def normalize_tier_id(value: Optional[str]) -> str:
