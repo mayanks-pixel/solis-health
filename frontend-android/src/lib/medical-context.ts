@@ -46,9 +46,6 @@ let _cache: MedicalContext | null = null;
 let _inflight: Promise<MedicalContext> | null = null;
 const _subscribers = new Set<(ctx: MedicalContext) => void>();
 
-export function getCachedMedicalContext(): MedicalContext | null {
-  return _cache;
-}
 
 export async function fetchMedicalContext(force = false): Promise<MedicalContext> {
   if (!force && _cache) return _cache;

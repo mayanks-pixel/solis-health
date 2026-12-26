@@ -55,13 +55,6 @@ export const radius = {
   pill: 999,
 } as const;
 
-export const spacing = (n: number) => n * 8;
-
-export const fonts = {
-  heading: undefined as undefined,
-  body: undefined as undefined,
-} as const;
-
 
 // ---------------------------------------------------------------------------
 // Phase 14d-Final Sprint C — Cross-platform shadow helper.

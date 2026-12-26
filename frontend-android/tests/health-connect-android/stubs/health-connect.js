@@ -4,7 +4,7 @@ const VALID = new Set([
   "RestingHeartRate", "HeartRateVariabilityRmssd", "BasalBodyTemperature", "BloodPressure",
   "Weight", "RespiratoryRate", "SleepSession", "MenstruationFlow", "Steps", "HeartRate",
   "ActiveCaloriesBurned", "CervicalMucus", "OvulationTest", "IntermenstrualBleeding",
-  "SexualActivity", "ReadHealthDataHistory",
+  "SexualActivity", "SkinTemperature", "ReadHealthDataHistory",
 ]);
 const s = (global.__hc = global.__hc || {
   sdkStatus: 3, initialized: false, grantAll: true, granted: [], requests: [],

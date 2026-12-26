@@ -108,18 +108,9 @@ export default function Today() {
     }, []),
   );
 
-  // Phase 14b — silent Sun Battery foreground logger.  No visible
-  // countdown / progress bar (by spec) -- we only surface the universal
-  // "100% charged" notification at the moment it transitions.
-  const sun = useSunBattery();
-  const [sunToastVisible, setSunToastVisible] = useState(false);
-  useEffect(() => {
-    if (sun.just_charged && sun.notification) {
-      setSunToastVisible(true);
-      const t = setTimeout(() => setSunToastVisible(false), 7000);
-      return () => clearTimeout(t);
-    }
-  }, [sun.just_charged, sun.notification]);
+  // Phase 14b — silent Sun Battery foreground logger. Shows nothing here; it
+  // feeds local weather to Solis.
+  useSunBattery();
 
   const load = useCallback(async () => {
     const [s, b, l, p, rl, act] = await Promise.all([

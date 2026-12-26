@@ -83,13 +83,6 @@ const FLOW_INTENSITIES: { key: FlowIntensity; labelKey: string; descKey: string 
   { key: "heavy", labelKey: "flow.heavy", descKey: "flow.heavyDesc" },
 ];
 
-function _ageYears(d: Date): number {
-  const today = new Date();
-  let years = today.getFullYear() - d.getFullYear();
-  const m = today.getMonth() - d.getMonth();
-  if (m < 0 || (m === 0 && today.getDate() < d.getDate())) years--;
-  return years;
-}
 
 /** "Don't know" quick toggle under a baseline field. */
 function DontKnowButton({ active, onPress, testID }: { active: boolean; onPress: () => void; testID: string }) {
@@ -189,15 +182,6 @@ export default function Onboarding() {
   const cycleLengthNum = parseInt(cycleLengthInput, 10);
   const cycleLengthValid =
     Number.isFinite(cycleLengthNum) && cycleLengthNum >= 21 && cycleLengthNum <= 60;
-  // Soft validation only — these are surfaced as hints to the user, NOT
-  // gating the Continue button.
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  const _lastCycleDateValid = lastCycleDate !== null;
-  const dobAgeValid = dob !== null && _ageYears(dob) >= 13 && _ageYears(dob) <= 100;
-  // `dobValid` is retained as a hint flag for the legacy validation
-  // display, but is NO LONGER a precondition for `canContinue`.
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  const _dobValid = dobAgeValid;
 
   // Phase 2C — Onboarding lockout fixes:
   //   * Track selector (Step 2 vitality focus): if user tries to advance

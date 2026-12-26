@@ -11,7 +11,7 @@ import { useT } from "@/src/lib/i18n";
 import { Modal, View, Text, StyleSheet, TouchableOpacity, ScrollView, Platform } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 
-import { colors, radius } from "@/src/theme";
+import { colors } from "@/src/theme";
 
 export function HealthcareProfessionalModal({
   visible,

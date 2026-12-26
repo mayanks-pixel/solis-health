@@ -101,13 +101,6 @@ export async function ensureSession(): Promise<Session> {
   return _sessionPromise;
 }
 
-/** Kept for auth-context: the session token is now owned here. */
-export function setBearerToken(_token: string | null) {
-  /* no-op: see setSession */
-}
-export function getBearerToken(): string | null {
-  return _session?.token ?? null;
-}
 
 /** Authorization header for a v2 request (creates a guest session if needed). */
 export async function authHeaders(): Promise<Record<string, string>> {
@@ -991,13 +984,3 @@ export interface HealthRow {
   source?: string;
 }
 
-export interface HealthSyncResult {
-  inserted: number;
-  updated: number;
-  biometrics_linked?: boolean;
-  skipped_user_priority?: number;
-  skipped_fields?: Record<string, number>;
-  symptoms_inserted?: number;
-  symptoms_updated?: number;
-  symptoms_skipped_user_priority?: number;
-}

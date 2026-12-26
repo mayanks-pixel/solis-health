@@ -8,7 +8,6 @@ import {
   TouchableOpacity,
   ActivityIndicator,
   Alert,
-  Linking,
   Platform,
   TextInput,
 } from "react-native";
@@ -17,7 +16,7 @@ import { useRouter } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
 
 import { colors, radius } from "@/src/theme";
-import { api, Profile, LifeStage, Diet } from "@/src/lib/api";
+import { api, Profile, LifeStage } from "@/src/lib/api";
 import { ChipGroup } from "@/src/components/ChipGroup";
 import { HealthcareProfessionalModal } from "@/src/components/HealthcareProfessionalModal";
 import { SKIN_SWATCH, SkinTonePicker } from "@/src/components/SkinTonePicker";
@@ -49,21 +48,6 @@ const CLIMATE_ARCHETYPES: { key: string; labelKey: string; descKey: string }[] =
   { key: "arid_desert", labelKey: "climate.arid_desert", descKey: "climate.arid_desertDesc" },
 ];
 
-const LIFE_STAGES: { key: LifeStage; labelKey: string }[] = [
-  { key: "menarche", labelKey: "lifestage.menarche" },
-  { key: "active_reproductive", labelKey: "lifestage.active_reproductive" },
-  { key: "perimenopause", labelKey: "lifestage.perimenopause" },
-  { key: "menopause", labelKey: "lifestage.menopause" },
-];
-
-const DIETS: { key: Diet; labelKey: string }[] = [
-  { key: "omnivore", labelKey: "diet.omnivore" },
-  { key: "mediterranean", labelKey: "diet.mediterranean" },
-  { key: "pescatarian", labelKey: "diet.pescatarian" },
-  { key: "vegetarian", labelKey: "diet.vegetarian" },
-  { key: "vegan", labelKey: "diet.vegan" },
-  { key: "keto", labelKey: "diet.keto" },
-];
 
 export default function ProfileScreen() {
   const { setLocale, t } = useI18n();

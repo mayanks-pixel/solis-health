@@ -153,16 +153,6 @@ export function stopSolisVoice() {
   }
 }
 
-/**
- * Returns `true` if the device has a verified female voice bound (and
- * therefore Solis will speak), or `false` if the session is in the
- * mute-by-policy state.  Useful for the UI to show a "voice unavailable
- * — text only" hint.
- */
-export async function isSolisVoiceAvailable(): Promise<boolean> {
-  const v = await _resolveVoice();
-  return v !== null;
-}
 
 /**
  * Speak `text` as Solis using the verified premium female system voice.
@@ -242,31 +232,3 @@ export async function playSolisVoice(
   }
 }
 
-/**
- * Diagnostic helper — surfaces the current voice binding state so the
- * profile screen / debug panel can show "Voice: Samantha (Enhanced)"
- * or "Voice: muted (no verified female voice on this device)".
- */
-export async function getSolisVoiceState(): Promise<{
-  bound: boolean;
-  name?: string;
-  identifier?: string;
-  language?: string;
-  quality?: string;
-  muted_reason?: string;
-}> {
-  await _resolveVoice();
-  if (_voiceState.kind === "bound") {
-    return {
-      bound: true,
-      name: _voiceState.voice.name,
-      identifier: _voiceState.voice.identifier,
-      language: _voiceState.voice.language,
-      quality: String(_voiceState.voice.quality ?? "default"),
-    };
-  }
-  if (_voiceState.kind === "muted") {
-    return { bound: false, muted_reason: _voiceState.reason };
-  }
-  return { bound: false, muted_reason: "unresolved" };
-}

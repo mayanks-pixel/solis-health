@@ -87,31 +87,4 @@ export function useLongevityMode(): {
   return { longevity, ready, refresh };
 }
 
-/**
- * Final string-level substitution applied to any user-facing copy that may
- * leak menstrual vocabulary while longevity is active. Keep this in sync with
- * the backend `apply_longevity_filter` regex set.
- */
-const LONGEVITY_SUBS: { re: RegExp; with: string }[] = [
-  { re: /\bmenstrual cycle\b/gi, with: "somatic rhythm" },
-  { re: /\bmenstrual\b/gi,        with: "somatic" },
-  { re: /\bperiods?\b/gi,         with: "rhythm" },
-  { re: /\bcycle phase\b/gi,      with: "rhythm window" },
-  { re: /\bcycle day\b/gi,        with: "rhythm day" },
-  { re: /\bcycles?\b/gi,          with: "rhythm" },
-  { re: /\bovulation\b/gi,        with: "mid-rhythm peak" },
-  { re: /\bovulating\b/gi,        with: "in your mid-rhythm peak" },
-  { re: /\bfollicular\b/gi,       with: "early-rhythm" },
-  { re: /\bluteal\b/gi,           with: "late-rhythm" },
-  { re: /\bPMS\b/g,               with: "late-rhythm wave" },
-  { re: /\bPMDD\b/g,              with: "late-rhythm wave" },
-  { re: /\bbleed(?:ing)?\b/gi,    with: "rhythm reset" },
-  { re: /\bcramps?\b/gi,          with: "abdominal tension" },
-];
 
-export function applyLongevityFilter(s: string, on: boolean): string {
-  if (!on || !s) return s;
-  let out = s;
-  for (const sub of LONGEVITY_SUBS) out = out.replace(sub.re, sub.with);
-  return out;
-}

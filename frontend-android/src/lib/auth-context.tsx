@@ -33,7 +33,6 @@ import * as SecureStore from "expo-secure-store";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { router } from "expo-router";
 
-import { setWearableAuth } from "@/src/lib/wearable-gate";
 import { applyGuestTrialClaim, markTrialClaimDeleted } from "@/src/lib/trial-claim";
 import { wipeAllLocal } from "@/src/lib/local-store";
 import { clearKeychainBaseline } from "@/src/lib/onboarding-cache";
@@ -178,9 +177,6 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [state, setState] = useState<AuthState>({ status: "loading", user: null });
   const bootedRef = useRef(false);
 
-  useEffect(() => {
-    setWearableAuth(state);
-  }, [state]);
   // Free-trial claim lives in the Keystore (survives reinstall).
   useEffect(() => {
     if (state.status === "guest") void applyGuestTrialClaim();

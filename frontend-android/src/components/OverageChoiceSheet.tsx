@@ -51,7 +51,6 @@ interface OverageState {
 const Ctx = createContext<OverageState | null>(null);
 
 export function OverageChoiceProvider({ children }: { children: React.ReactNode }) {
-  const t = useT();
   const [visible, setVisible] = useState(false);
   const [choice, setChoiceState] = useState<OverageChoice | null>(null);
   const promptedRef = useRef(false);

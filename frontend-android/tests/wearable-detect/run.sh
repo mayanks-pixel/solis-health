@@ -6,6 +6,6 @@ cd "$(dirname "$0")/../.."
 D=tests/wearable-detect
 npx esbuild src/lib/wearable-detect.ts --bundle --platform=node --format=cjs \
   --outfile="$D/bundle.cjs" \
-  --alias:@/src/utils/storage="$PWD/tests/health-auth-guard/stubs/storage.js" >/dev/null
+  --alias:@/src/utils/storage="$PWD/tests/health-connect-android/stubs/storage.js" >/dev/null
 node "$D/test.cjs"
 rm -f "$D/bundle.cjs"

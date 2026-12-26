@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Banned packages list. Used by preinstall hook and install-guard.sh.
+// Banned packages list. Used by the preinstall hook.
 
 const fs = require("fs");
 const path = require("path");

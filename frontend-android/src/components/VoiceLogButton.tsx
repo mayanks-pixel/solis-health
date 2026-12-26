@@ -11,7 +11,6 @@ import { Ionicons } from "@expo/vector-icons";
 import { useRouter } from "expo-router";
 
 import { uploadErrorMessage, uploadForm } from "@/src/utils/upload";
-import { isHealthWriteBackEnabled, pushSolisSymptoms } from "@/src/lib/health";
 import { colors, radius } from "@/src/theme";
 import { VOICE_NOTE_MAX_SECONDS } from "@/src/lib/plan-limits";
 
@@ -88,9 +87,6 @@ export default function VoiceLogButton({
       );
       setLast(r);
       onLogged(r);
-      if (r.added_symptoms.length && (await isHealthWriteBackEnabled())) {
-        await pushSolisSymptoms([{ date, symptoms: r.added_symptoms }]).catch(() => undefined);
-      }
     } catch (e) {
       const msg = e instanceof Error ? e.message : String(e);
       Alert.alert(

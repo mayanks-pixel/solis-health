@@ -23,8 +23,6 @@ interface SolisAudioRouteNative {
 
 const native = requireOptionalNativeModule<SolisAudioRouteNative>("SolisAudioRoute");
 
-/** True when the native module is present (a real build, not Expo Go / web). */
-export const isNativeRouteAvailable = native != null;
 
 /**
  * Point playback at the receiver or the loudspeaker.
@@ -40,12 +38,3 @@ export async function setNativeAudioRoute(route: NativeAudioRoute): Promise<bool
   }
 }
 
-/** Where the OS says audio is going right now. "unknown" when unavailable. */
-export async function currentNativeOutput(): Promise<string> {
-  if (!native) return "unknown";
-  try {
-    return await native.currentOutput();
-  } catch {
-    return "unknown";
-  }
-}

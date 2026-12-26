@@ -35,6 +35,7 @@ const at = (daysAgo, h, m = 0) => { const d = new Date(); d.setDate(d.getDate() 
     BasalBodyTemperature: [{ time: at(1, 6).toISOString(), temperature: { inCelsius: 36.512 } }],
     BloodPressure: [{ time: at(1, 9).toISOString(), systolic: { inMillimetersOfMercury: 118 }, diastolic: { inMillimetersOfMercury: 76 } }],
     Weight: [{ time: at(1, 9).toISOString(), weight: { inKilograms: 61.24 } }],
+    SkinTemperature: [{ startTime: at(2, 23).toISOString(), endTime: at(1, 7).toISOString(), deltas: [{ delta: { inCelsius: 0.2 } }, { delta: { inCelsius: 0.4 } }] }],
     RespiratoryRate: [{ time: at(1, 3).toISOString(), rate: 14 }, { time: at(1, 4).toISOString(), rate: 15 }],
     SleepSession: [
       { startTime: at(2, 23).toISOString(), endTime: at(1, 7).toISOString(), stages: [
@@ -67,6 +68,7 @@ const at = (daysAgo, h, m = 0) => { const d = new Date(); d.setDate(d.getDate() 
   check("sleep stages: light 2h, deep 2h, rem 3h", row.sleep_light === 2 && row.sleep_deep === 2 && row.sleep_rem === 3);
   const row2 = (rows || []).find((x) => x.date === iso(at(2, 6))) || {};
   check("stageless session counts as asleep (7h)", row2.sleep_total === 7, JSON.stringify(row2));
+  check("skin temperature deltas averaged onto the wake-up day", row.skin_temp_delta === 0.3, `skin=${row.skin_temp_delta}`);
   check("menstrual flow heavy", row.menstrual_flow === "heavy");
   check("steps from the daily aggregate (deduplicated)", row.steps === 8421, `steps=${row.steps}`);
   check("zero-step days are not sent", !(rows || []).some((x) => x.date === "2026-01-01"));
@@ -98,6 +100,25 @@ const at = (daysAgo, h, m = 0) => { const d = new Date(); d.setDate(d.getDate() 
   const bp = hc.inserted.find((x) => x.recordType === "BloodPressure");
   check("write-back inserts 3 records", w.wrote === 3, JSON.stringify(w));
   check("BP write carries bodyPosition + measurementLocation", bp && bp.bodyPosition === 0 && bp.measurementLocation === 0);
+
+  // 7. Crash guard: silent sync never asks; overlapping taps ask once; a request
+  //    that killed the app is refused on that build and released on the next one
+  const mem = global.__mem;
+  global.__build = "1";
+  mem.delete("solis.health.auth_requested"); hc.requests = []; hc.granted = [];
+  r = await H.requestHealthPermissions({ interactive: false });
+  check("silent sync never requests permission", hc.requests.length === 0 && r.granted === false, r.reason);
+  await Promise.all([H.requestHealthPermissions(), H.requestHealthPermissions(), H.requestHealthPermissions()]);
+  check("three concurrent taps -> one request", hc.requests.length === 1, `requests=${hc.requests.length}`);
+  check("breadcrumb cleared after a successful call", !mem.get("solis.health.auth_attempt_at"));
+  mem.set("solis.health.auth_attempt_at", "2026-01-01"); mem.delete("solis.health.auth_requested"); hc.requests = [];
+  check("startup audit trips the safety switch", (await H.auditHealthAuthCrash()) === true && (await H.isHealthAuthUnsafe()) === true);
+  r = await H.requestHealthPermissions();
+  check("refused after a crash", hc.requests.length === 0 && r.granted === false, r.reason);
+  check("reads still run while requests are disabled", Array.isArray(await H.pullDailyBiometrics(14)));
+  global.__build = "2";
+  r = await H.requestHealthPermissions();
+  check("a newer build may ask again", hc.requests.length === 1 && r.granted === true, `requests=${hc.requests.length} ${JSON.stringify(r)}`);
 
   console.log(fails.length ? `\nRESULT: ${fails.length} FAILED` : "\nRESULT: ALL PASS");
   process.exit(fails.length ? 1 : 0);

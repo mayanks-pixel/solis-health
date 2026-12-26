@@ -1,11 +1,9 @@
 import React from "react";
 import Svg, {
   Circle,
-  G,
   Line,
   Path,
   Polyline,
-  Rect,
 } from "react-native-svg";
 
 import { colors } from "@/src/theme";

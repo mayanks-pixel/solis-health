@@ -10,7 +10,6 @@ npx esbuild src/lib/health.ts --bundle --platform=node --format=cjs \
   --outfile="$D/health.cjs" \
   --alias:react-native="$PWD/$D/stubs/react-native.js" \
   --alias:expo-constants="$PWD/$D/stubs/expo-constants.js" \
-  --alias:@kingstinct/react-native-healthkit="$PWD/$D/stubs/healthkit.js" \
   --alias:react-native-health-connect="$PWD/$D/stubs/health-connect.js" \
   --alias:@/src/utils/storage="$PWD/$D/stubs/storage.js" \
   --alias:@/src/lib/api="$PWD/$D/stubs/storage.js" \

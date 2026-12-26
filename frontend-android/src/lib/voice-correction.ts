@@ -141,31 +141,3 @@ export function correctSolisDictation(input: string): string {
   }
   return out;
 }
-
-// Test-only helpers exported so unit tests can introspect.
-export const __testing = {
-  DIRECT_ADDRESS_CUES,
-  CANDIDATE_PATTERNS,
-  evaluateContext: _evaluateContext,
-};
-
-
-// ---------------------------------------------------------------------------
-// Phase 2b · Item #8 — Custom-tag shield wrapper.
-// ---------------------------------------------------------------------------
-// Apply the user's voice-custom-tag cache BEFORE the dictation correction
-// runs, so proper-noun tags like "Ashwagandha" or "Vitex" survive the
-// substitution pass even if a future regex flags them as candidates.
-//
-// Usage in the chat surface:
-//   const tags = await loadCustomTags();
-//   const corrected = correctSolisDictationWithTags(rawSpeech, tags);
-import { shieldCustomTags, restoreShieldedTokens } from "@/src/lib/voice-custom-tags";
-
-export function correctSolisDictationWithTags(input: string, customTags: string[]): string {
-  if (!input || typeof input !== "string") return input;
-  if (!customTags || customTags.length === 0) return correctSolisDictation(input);
-  const { shielded, tokens } = shieldCustomTags(input, customTags);
-  const corrected = correctSolisDictation(shielded);
-  return restoreShieldedTokens(corrected, tokens);
-}

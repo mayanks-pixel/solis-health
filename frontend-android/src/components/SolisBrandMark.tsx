@@ -11,10 +11,8 @@ const SOLIS_HERO = require("../../assets/branding/solis-sun-hero.png");
  * SolisBrandMark
  *
  * Renders the official SOLIS combined wordmark + sun/water roundel from the
- * brand asset (`assets/brand/solis-wordmark.png`).  Used on the splash screen,
- * the Solis chat empty state hero, and any other place where the full brand
- * lockup is wanted.  The asset itself has a cream backdrop so we drop it onto
- * the app surface seamlessly.
+ * brand asset. Used in the side menu. The asset has a cream backdrop, so it
+ * sits on the app surface seamlessly.
  */
 export function SolisBrandMark({
   size = 220,
@@ -33,28 +31,6 @@ export function SolisBrandMark({
   );
 }
 
-/**
- * PhilosophyFirstSeal
- *
- * Renders the parent-company "Philosophy First" emblem.  Used on the splash
- * screen as the opening identity beat before fading into the SOLIS mark.
- */
-export function PhilosophyFirstSeal({
-  size = 220,
-  style,
-}: {
-  size?: number;
-  style?: StyleProp<ImageStyle>;
-}) {
-  return (
-    <Image
-      source={require("../../assets/brand/philosophy-first-seal.jpg")}
-      resizeMode="contain"
-      style={[{ width: size, height: size }, style]}
-      accessibilityLabel="Philosophy First"
-    />
-  );
-}
 
 /**
  * SolisHubOrb — Phase 2C · Batch 3 rebrand.  The central tap target on
