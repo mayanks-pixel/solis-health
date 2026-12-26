@@ -31,6 +31,11 @@ backend (`../backend`, the Emergent pod build) so the rewrite can prove that
 * Tests call domain operations on an **adapter** (`adapters/base.py`), never
   URLs. `adapters/legacy.py` speaks the current API; the rewrite gets its own
   adapter and must pass the same tests with the same goldens.
+* The clock is fixed: the tests and the backend start at 2026-11-12 15:50 UTC,
+  when the goldens were recorded (`GOLDEN_NOW` in `conftest.py`, applied to the
+  backend by `fake_clock/sitecustomize.py`). Moon phase and dates in prose would
+  otherwise change daily. `SOLIS_FAKE_NOW=2027-02-01T12:00:00+00:00` tries another
+  moment, `SOLIS_FAKE_NOW=real` the real one; date-dependent goldens then differ.
 * Every run starts the backend with a random `PYTHONHASHSEED`, so any result
   that depends on hash order fails (set `SOLIS_HASHSEED` to reproduce a run).
 * `golden/*.json` are the recorded answers. Volatile values are normalised
@@ -46,7 +51,7 @@ Needs `mongod` on PATH and a Python 3.11 env with the backend's requirements
 ```bash
 python3.11 -m venv .venv
 grep -vE '^(emergentintegrations|litellm)' ../backend/requirements.txt > /tmp/req.txt
-.venv/bin/pip install -r /tmp/req.txt
+.venv/bin/pip install -r /tmp/req.txt -r requirements.txt
 .venv/bin/python -m pytest                 # compare with goldens
 UPDATE_GOLDEN=1 .venv/bin/python -m pytest # re-record (only on purpose!)
 ```
@@ -54,7 +59,8 @@ UPDATE_GOLDEN=1 .venv/bin/python -m pytest # re-record (only on purpose!)
 Against another backend:
 
 ```bash
-SOLIS_BACKEND_DIR=../backend-v2 SOLIS_APP=app.main:app SOLIS_ADAPTER=v2 .venv/bin/python -m pytest
+SOLIS_BACKEND_DIR=../backend-v2 SOLIS_APP=app.main:app SOLIS_ADAPTER=v2 \
+  SOLIS_HEALTH_PATH=/v2/healthz .venv/bin/python -m pytest
 ```
 
 Re-recording goldens is a product decision: review the diff, then commit it

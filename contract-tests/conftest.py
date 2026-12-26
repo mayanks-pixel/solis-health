@@ -8,6 +8,8 @@ Environment knobs:
   SOLIS_BASE_URL     use an already-running backend instead of starting one
                      (then SOLIS_MONGO_URL / SOLIS_DB_NAME must point at its DB)
   UPDATE_GOLDEN=1    record golden snapshots instead of comparing
+  SOLIS_FAKE_NOW     moment the tests and the backend start at (default: when the
+                     goldens were recorded); "real" uses the real clock
 """
 from __future__ import annotations
 
@@ -19,6 +21,7 @@ import subprocess
 import sys
 import tempfile
 import time
+from datetime import datetime
 from pathlib import Path
 
 import pytest
@@ -28,6 +31,18 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 
 from fake_llm_control import FakeLLM  # noqa: E402
+
+# Moon phase, "12 Nov" in prose and date-seeded wording depend on the day, so the
+# tests and the backend both run at the moment the goldens were recorded. The
+# clock still ticks. An already-running backend (SOLIS_BASE_URL) keeps real time.
+GOLDEN_NOW = "2026-11-12T15:50:00+00:00"
+FAKE_NOW = "real" if os.environ.get("SOLIS_BASE_URL") else os.environ.get("SOLIS_FAKE_NOW", GOLDEN_NOW)
+CLOCK_OFFSET = ""
+if FAKE_NOW != "real":
+    import time_machine
+
+    CLOCK_OFFSET = str(datetime.fromisoformat(FAKE_NOW).timestamp() - time.time())
+    time_machine.travel(time.time() + float(CLOCK_OFFSET), tick=True).start()
 
 
 def _free_port() -> int:
@@ -67,7 +82,9 @@ def stack():
             mlog = tmp / "mongod.log"
             mp = subprocess.Popen(
                 [mongod, "--dbpath", str(tmp / "db"), "--port", str(mport), "--bind_ip", "127.0.0.1",
-                 "--logpath", str(mlog)],
+                 "--logpath", str(mlog),
+                 # mongod runs on the real clock and would expire fake-dated documents
+                 "--setParameter", "ttlMonitorEnabled=false"],
                 stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
             )
             procs.append(mp)
@@ -89,7 +106,8 @@ def stack():
                 "DB_NAME": db_name,
                 "EMERGENT_LLM_KEY": "sk-emergent-contract-test",
                 "FAKE_LLM_DIR": str(llm.dir),
-                "PYTHONPATH": os.pathsep.join([str(ROOT / "fake_llm"), str(backend_dir)]),
+                "PYTHONPATH": os.pathsep.join([str(ROOT / "fake_clock"), str(ROOT / "fake_llm"), str(backend_dir)]),
+                "SOLIS_CLOCK_OFFSET": CLOCK_OFFSET,
                 "MASTER_USER_IDS": "",
                 # Ranking ties used to fall to hash order (fixed). Every run
                 # now uses a different seed so any new hash-order dependence

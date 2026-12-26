@@ -1,0 +1,4 @@
+# Test-only needs, on top of the requirements of the backend under test
+pytest
+requests
+time-machine==3.6.0   # fixed clock, see conftest.py
