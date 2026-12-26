@@ -116,14 +116,26 @@ INDEXES: Dict[str, list] = {
 }
 
 
+async def _update_validator(d: AsyncIOMotorDatabase, name: str, validator: dict) -> None:
+    try:
+        await d.command({"collMod": name, "validator": validator,
+                         "validationLevel": "strict", "validationAction": "error"})
+    except OperationFailure as e:
+        if e.code != 13:  # 13 = Unauthorized
+            raise
+        log.error("%s: validator is out of date and this MongoDB user may not run collMod; "
+                  "grant it dbAdmin on this database and restart", name)
+
+
 async def ensure_schema(database: AsyncIOMotorDatabase | None = None) -> None:
     """Create collections with validators (or update them) and their indexes. Idempotent."""
     d = database if database is not None else db()
-    existing = set(await d.list_collection_names())
+    existing = {c["name"]: c.get("options", {}) async for c in await d.list_collections()}
     for name, validator in VALIDATORS.items():
         if name in existing:
-            await d.command({"collMod": name, "validator": validator,
-                             "validationLevel": "strict", "validationAction": "error"})
+            # Unchanged validators need no collMod, which a readWrite-only user may not run.
+            if existing[name].get("validator") != validator:
+                await _update_validator(d, name, validator)
         else:
             try:
                 await d.create_collection(name, validator=validator,

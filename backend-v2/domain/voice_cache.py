@@ -19,7 +19,7 @@ Design
   voice-ID swap or a settings tweak transparently invalidates old
   entries.
 * Store as `<cache_dir>/<hash>.mp3`.  Cache dir defaults to
-  `/app/backend/voice_cache` but can be overridden via the
+  `<system temp dir>/solis_voice_cache` but can be overridden via the
   `SOLIS_VOICE_CACHE_DIR` env var.
 * Soft LRU eviction — when total on-disk size exceeds the configured
   ceiling (default 50 MB, override via `SOLIS_VOICE_CACHE_MAX_BYTES`)
@@ -48,6 +48,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import tempfile
 import time
 from pathlib import Path
 from typing import Any, AsyncGenerator, Dict, Optional
@@ -57,7 +58,8 @@ from typing import Any, AsyncGenerator, Dict, Optional
 # Config
 # ---------------------------------------------------------------------------
 CACHE_DIR: Path = Path(
-    os.environ.get("SOLIS_VOICE_CACHE_DIR", "/app/backend/voice_cache")
+    os.environ.get("SOLIS_VOICE_CACHE_DIR")
+    or os.path.join(tempfile.gettempdir(), "solis_voice_cache")
 )
 MAX_BYTES: int = int(
     os.environ.get("SOLIS_VOICE_CACHE_MAX_BYTES", str(50 * 1024 * 1024))  # 50 MB

@@ -393,7 +393,7 @@ export function getHealthAvailability(): HealthAvailability {
       available: false,
       platform: p,
       reason:
-        "HealthKit / Health Connect requires a development or production build (not Expo Go). Publish via the Emergent Publish button to enable real wearable data.",
+        "HealthKit / Health Connect requires a development or production build (not Expo Go). Install a development or production build to enable real wearable data.",
     };
   }
   if (p === "ios") {

@@ -23,8 +23,20 @@ cp .env.example .env   # fill in what you have
 uvicorn app.main:app --port 8000
 ```
 
-Hosting is undecided, so nothing here assumes a platform: the service needs a
-MongoDB URL and whichever keys exist.
+Any host works: the service needs a MongoDB URL and whichever keys exist.
+Nothing depends on Emergent; `EMERGENT_LLM_KEY` is only an AI fallback and needs
+the `emergentintegrations` package installed separately.
+
+```bash
+docker build -t solis-api .
+docker run -p 8000:8000 --env-file .env solis-api   # listens on $PORT, default 8000
+```
+
+- Health check path: `/v2/healthz`. Do not deploy `.env`; set the variables on the host.
+- The MongoDB user needs `readWrite`. Add `dbAdmin` when a release changes a
+  validator in `app/db/mongo.py`, otherwise startup logs an error and keeps the old one.
+- The app needs `EXPO_PUBLIC_BACKEND_URL` (https) at build time. `.env` is not in git,
+  so for EAS builds set it as an EAS environment variable.
 
 ## How the phone's data travels
 
