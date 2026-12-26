@@ -12,16 +12,15 @@
  *     (the endpoint returns 503 `weather_unconfigured`).
  *
  * Polls on a 30-minute foreground interval by default — passing `intervalMs`
- * lets the Today screen request a fresh sample on resume.  Significant
- * motion detection is delegated to expo-location's `LocationAccuracy.Low`
- * which the OS already debounces on iOS/Android.
+ * lets the Today screen request a fresh sample on resume. Nothing runs while
+ * the app is in the background.
  *
  * The hook returns the most recent human-translated phrases and the
  * `just_charged` flash so the Today tab can surface the universal
  * completion notification once per day.
  */
 import { useCallback, useEffect, useRef, useState } from "react";
-import { AppState, Platform } from "react-native";
+import { AppState } from "react-native";
 import * as Location from "expo-location";
 
 import { api, setLocationSharing } from "@/src/lib/api";
@@ -32,6 +31,41 @@ const DEFAULT_INTERVAL_MS = 30 * 60 * 1000; // 30 minutes
 // flicks (multitasking, banner taps, push notification taps).  600 seconds
 // = 10 minutes between AppState-triggered resamples.
 const APPSTATE_DEBOUNCE_MS = 600 * 1000;
+// Battery: a GPS fix is by far the most expensive thing this hook can do, and
+// only the altitude needs it (pressure at her height). So the position comes from
+// the phone's cache or Wi-Fi/cell, and GPS runs only when there is no altitude for
+// roughly this place (~1 km) from the last few hours.
+const CACHED_FIX_MAX_AGE_MS = 15 * 60 * 1000;
+const ALTITUDE_MAX_AGE_MS = 6 * 60 * 60 * 1000;
+let _altitudeCache: { key: string; altitude: number | null; at: number } | null = null;
+const areaKey = (lat: number, lon: number) => `${lat.toFixed(2)},${lon.toFixed(2)}`;
+
+type Coords = { latitude: number; longitude: number; altitude: number | null };
+const toCoords = (p: Location.LocationObject): Coords => ({
+  latitude: p.coords.latitude,
+  longitude: p.coords.longitude,
+  altitude: p.coords.altitude ?? null,
+});
+
+async function readCoords(): Promise<Coords | null> {
+  // Android: mayShowUserSettingsDialog false, or Google's "Location Accuracy" dialog pops up.
+  const fix = (accuracy: Location.Accuracy) =>
+    Location.getCurrentPositionAsync({ accuracy, mayShowUserSettingsDialog: false }).then(toCoords);
+  const last = await Location.getLastKnownPositionAsync({ maxAge: CACHED_FIX_MAX_AGE_MS }).catch(() => null);
+  const coords = last ? toCoords(last) : await fix(Location.Accuracy.Balanced).catch(() => null);
+
+  const cached = _altitudeCache;
+  if (
+    coords && cached && cached.key === areaKey(coords.latitude, coords.longitude) &&
+    Date.now() - cached.at < ALTITUDE_MAX_AGE_MS
+  ) {
+    return { ...coords, altitude: coords.altitude ?? cached.altitude };
+  }
+  const best = coords && coords.altitude !== null ? coords : (await fix(Location.Accuracy.High).catch(() => null)) ?? coords;
+  // Remembered even without an altitude (indoors), so GPS is not retried every sample.
+  if (best) _altitudeCache = { key: areaKey(best.latitude, best.longitude), altitude: best.altitude, at: Date.now() };
+  return best;
+}
 
 export interface SunBatteryState {
   // Last human-voiced environment strings — UI surfaces ONLY these.
@@ -58,7 +92,7 @@ const INITIAL: SunBatteryState = {
 // "Orpington / Bromley". Cached per ~1 km so it isn't asked every sample.
 let _placeCache: { key: string; name: string | undefined } | null = null;
 async function localityFor(lat: number, lon: number): Promise<string | undefined> {
-  const key = `${lat.toFixed(2)},${lon.toFixed(2)}`;
+  const key = areaKey(lat, lon);
   if (_placeCache?.key === key) return _placeCache.name;
   let name: string | undefined;
   try {
@@ -87,7 +121,7 @@ export function useSunBattery(intervalMs: number = DEFAULT_INTERVAL_MS): SunBatt
   const stoppedRef = useRef(false);
 
   const trySample = useCallback(async () => {
-    if (stoppedRef.current) return;
+    if (stoppedRef.current || AppState.currentState !== "active") return;
     // 1) Permissions check — never request from here (see the header).
     const perm = await Location.getForegroundPermissionsAsync();
     setLocationSharing(perm.status === "granted");
@@ -105,36 +139,8 @@ export function useSunBattery(intervalMs: number = DEFAULT_INTERVAL_MS): SunBatt
     }
     setState((s) => ({ ...s, permission_state: "granted" }));
 
-    // 2) Fetch coarse coordinates (significant-motion debounced by OS).
-    let coords: { latitude: number; longitude: number; altitude: number | null } | null = null;
-    try {
-      // High accuracy = a real GPS fix, which is what carries altitude;
-      // low accuracy (Wi-Fi/cell) usually reports no altitude at all.
-      const pos = await Location.getCurrentPositionAsync({
-        accuracy: Location.Accuracy.High,
-        // Android: without this Google's "Location Accuracy" dialog pops up.
-        mayShowUserSettingsDialog: false,
-      });
-      coords = {
-        latitude: pos.coords.latitude,
-        longitude: pos.coords.longitude,
-        altitude: pos.coords.altitude ?? null,
-      };
-    } catch {
-      // Coarse fallback — `getLastKnownPositionAsync` returns last cached fix.
-      try {
-        const last = await Location.getLastKnownPositionAsync({ maxAge: 10 * 60 * 1000 });
-        if (last) {
-          coords = {
-            latitude: last.coords.latitude,
-            longitude: last.coords.longitude,
-            altitude: last.coords.altitude ?? null,
-          };
-        }
-      } catch {
-        coords = null;
-      }
-    }
+    // 2) Where is she? Cheapest source that will do -- see readCoords().
+    const coords = await readCoords();
     if (!coords) {
       setState((s) => ({ ...s, permission_state: "unavailable" }));
       return;
@@ -189,7 +195,8 @@ export function useSunBattery(intervalMs: number = DEFAULT_INTERVAL_MS): SunBatt
     const sub = AppState.addEventListener("change", (next) => {
       if (next !== "active") return;
       const now = Date.now();
-      if (now - lastAppStateSample < APPSTATE_DEBOUNCE_MS) return;
+      // Also counts the launch / timer samples, not only earlier resumes.
+      if (now - Math.max(lastAppStateSample, lastSampleRef.current) < APPSTATE_DEBOUNCE_MS) return;
       lastAppStateSample = now;
       void trySample();
     });
@@ -213,11 +220,5 @@ export function useSunBattery(intervalMs: number = DEFAULT_INTERVAL_MS): SunBatt
     return () => clearTimeout(t);
   }, [state.just_charged]);
 
-  // Platform note — `expo-location` works on web with the Geolocation
-  // browser API; on iOS/Android it uses native CoreLocation/FusedProvider.
-  // We do not request `Always` (background) here — that requires native
-  // build + extra Info.plist keys and is queued for a future deployment.
   return state;
 }
-
-export const __PLATFORM_NOTE__ = Platform.OS;

@@ -12,7 +12,7 @@
 // Companion / Resonance / Sovereign tiers → frame renders nothing (unlimited).
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { useT } from "@/src/lib/i18n";
-import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
+import { AppState, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { router } from "expo-router";
 
@@ -108,13 +108,18 @@ export function SovereignLadderProvider({ children }: { children: React.ReactNod
   // flushed to `/sovereign-ladder/ping` in two ways:
   //   1. Immediately once the accumulator crosses `PING_FLUSH_MS`
   //      (long-form Solis replies push the counter quickly).
-  //   2. On a low-frequency 60s heartbeat (via `refresh`) that also
-  //      syncs any backend-side phase changes even during silent windows.
+  //   2. On a 60s timer, which costs nothing while Solis is silent.
+  // Status itself is re-read on return to the app and every STATUS_EVERY_MS.
   const pendingMsRef = useRef<number>(0);
   const flushingRef = useRef<boolean>(false);
   const PING_FLUSH_MS = 5000; // 5s of speech → send an update
+  const lastRefreshRef = useRef<number>(0);
+  // Speech pings already return the new status, so silence only needs a rare
+  // check (allowance reset). A request every minute kept the phone's radio awake.
+  const STATUS_EVERY_MS = 10 * 60 * 1000;
 
   const refresh = useCallback(async () => {
+    lastRefreshRef.current = Date.now();
     try {
       const s = await req<LadderStatus>("/sovereign-ladder/status");
       setStatus(s);
@@ -157,13 +162,17 @@ export function SovereignLadderProvider({ children }: { children: React.ReactNod
       }
     });
 
-    // Low-frequency heartbeat — refreshes status (so backend-driven phase
-    // transitions still land even during silent windows) AND flushes any
-    // small pending speech that hasn't crossed the 5s threshold yet.
-    const heartbeat = setInterval(() => {
+    // Flushes small pending speech that hasn't crossed the 5s threshold, and
+    // re-reads the status when it is old. Nothing runs in the background.
+    const tick = () => {
+      if (AppState.currentState !== "active") return;
       void flushPing();
-      void refresh();
-    }, 60000);
+      if (Date.now() - lastRefreshRef.current >= STATUS_EVERY_MS) void refresh();
+    };
+    const heartbeat = setInterval(tick, 60000);
+    const appSub = AppState.addEventListener("change", (s) => {
+      if (s === "active" && Date.now() - lastRefreshRef.current >= 60000) void refresh();
+    });
 
     // A verified purchase / restore refreshes Solis's gates straight away.
     const unsubPlan = onPlanChanged(() => {
@@ -174,6 +183,7 @@ export function SovereignLadderProvider({ children }: { children: React.ReactNod
       unsub();
       unsubPlan();
       clearInterval(heartbeat);
+      appSub.remove();
     };
   }, [flushPing, refresh]);
 
