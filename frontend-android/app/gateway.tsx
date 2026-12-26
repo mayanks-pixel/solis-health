@@ -20,7 +20,6 @@ import * as SecureStore from "expo-secure-store";
 import { colors } from "@/src/theme";
 import EmailAuthForm from "@/src/components/EmailAuthForm";
 import { useAuth } from "@/src/lib/auth-context";
-import { SolisBrandMark } from "@/src/components/SolisBrandMark";
 import ScreenChrome from "@/src/components/ScreenChrome";
 
 const GATEWAY_SEEN_KEY = "solis.gateway_seen";
@@ -68,7 +67,6 @@ export default function GatewayScreen() {
         bottomOffset={24}
       >
         <View style={styles.hero}>
-          <SolisBrandMark size={140} />
           <Text style={styles.title}>Solis Cycle Sanctuary</Text>
           <Text style={styles.lede}>{t("gw.lede")}</Text>
         </View>
@@ -98,7 +96,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.bg,
     justifyContent: "space-between",
     paddingHorizontal: 24,
-    // Extra top padding so the SOLIS mark sits below the floating back button
+    // Extra top padding so the title sits below the floating back button
     // + hamburger without visual collision.
     paddingTop: 88,
   },
