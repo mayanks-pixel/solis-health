@@ -1,0 +1,1657 @@
+{
+  "articles": [
+    {
+      "body_sha": "3819e8993315ed83",
+      "category": "Orthomolecular Medicine · Doctor Yourself",
+      "id": "ortho-saul-01",
+      "profile": {
+        "cross_links": "Related Vault topics: vitamin c, ascorbic acid, viral, saul, cathcart, orthomolecular.",
+        "interventions": "Studied approaches describe ascorbic acid given in divided amounts and adjusted to individual bowel tolerance during acute illness, documented in clinical case series rather than controlled trials.",
+        "mechanisms": "Cathcart's titration-to-tolerance method establishes that ascorbic acid intake is individually variable, scaling with the severity of acute viral illness. The orthomolecular literature documents a defined protocol where dosing rises until bowel tolerance, then stabilises at 75% of that ceiling. Solis surfaces this strictly for educational research — never as a personal protocol.",
+        "philosophy": "Saul / Cathcart's bowel-tolerance protocol for ascorbic acid in acute viral states.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Cathcart RF",
+          "citation": "Cathcart RF. Vitamin C, titrating to bowel tolerance, anascorbemia, and acute induced scurvy. Medical hypotheses. 1981.",
+          "journal": "Medical hypotheses",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Vitamin C, titrating to bowel tolerance, anascorbemia, and acute induced scurvy.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7321921/",
+          "verified": true,
+          "year": "1981"
+        },
+        "tier_label": "Foundational Block · Orthomolecular Medicine · Doctor Yourself"
+      },
+      "sha": "58d03971fd38672c",
+      "summary_sha": "9d4869eeba48f0f1",
+      "tags": [
+        "vitamin c",
+        "ascorbic acid",
+        "viral",
+        "saul",
+        "cathcart",
+        "orthomolecular"
+      ],
+      "title": "High-dose vitamin C and viral load reduction",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "d77536ff20b6c42d",
+      "category": "Orthomolecular Medicine · Doctor Yourself",
+      "id": "ortho-saul-03",
+      "profile": {
+        "cross_links": "Related Vault topics: magnesium, dean, tension, sleep, orthomolecular.",
+        "interventions": "Studied approaches compare dietary magnesium sources with supplemental forms that differ in absorption, and track symptom change alongside serum and red-cell magnesium as markers of status.",
+        "mechanisms": "Carolyn Dean's clinical documentation in the Doctor Yourself archive establishes a defined constellation of magnesium-depletion presentations: nocturnal cramping, palpitations, irritability, and constipation. Peer-reviewed evidence attributes baseline restoration to transdermal and oral chelated forms. Surfaced strictly for educational reference.",
+        "philosophy": "Dean's clinical work on magnesium deficiency symptomatology.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Dean",
+          "citation": "Dean. The magnesium miracle. 2017.",
+          "journal": null,
+          "label": "Published Clinical Practice / Textbook",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Published Clinical Practice / Textbook",
+          "title": "The magnesium miracle",
+          "url": "https://openlibrary.org/works/OL19715614W",
+          "verified": true,
+          "year": "2017"
+        },
+        "tier_label": "Foundational Block · Orthomolecular Medicine · Doctor Yourself"
+      },
+      "sha": "fe7283be8ca34a2d",
+      "summary_sha": "359b5e61ddc0647e",
+      "tags": [
+        "magnesium",
+        "dean",
+        "tension",
+        "sleep",
+        "orthomolecular"
+      ],
+      "title": "Magnesium repletion and somatic tension dispersal",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "cb9c7a3279ca92f0",
+      "category": "Chronobiology & Lunar Science",
+      "id": "chrono-lunar-02",
+      "profile": {
+        "cross_links": "Related Vault topics: cycle length, variation, regularity, baseline.",
+        "interventions": "Large app-based studies describe logging bleed start dates over several cycles, so that a personal average and normal range can be read instead of comparing against a fixed 28-day template.",
+        "mechanisms": "The 28-day cycle is a textbook average, not a target. Recent large-scale tracking studies (BMJ Digital Health, 2019; n>600,000) place the population median at 27.7 days with a normal individual range of 21–35 days. Cycle-to-cycle variation of up to 9 days remains within healthy physiology. Solis abandons rigid 28-day assumptions in favor of the rolling personal baseline.",
+        "philosophy": "Median cycle length is 27–30 days but individual variation up to ±7 days is normal.",
+        "pill": "lunar",
+        "proof": {
+          "authors": "Bull JR, Rowland SP, Scherwitzl EB, Scherwitzl R, Danielsson KG, Harper J",
+          "citation": "Bull JR, Rowland SP, Scherwitzl EB, Scherwitzl R, Danielsson KG, Harper J. Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles. NPJ digital medicine. 2019.",
+          "journal": "NPJ digital medicine",
+          "label": "Circadian & Chronobiological Research Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31482137/",
+          "verified": true,
+          "year": "2019"
+        },
+        "tier_label": "Foundational Block · Chronobiology & Lunar Science"
+      },
+      "sha": "35746b8945fbe34f",
+      "summary_sha": "4f344aed1d6eefc2",
+      "tags": [
+        "cycle length",
+        "variation",
+        "regularity",
+        "baseline"
+      ],
+      "title": "Why your cycle length isn't 28 days (and shouldn't be)",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "2693d8e002a0db7a",
+      "category": "Circadian / Light Mechanics",
+      "id": "light-01",
+      "profile": {
+        "cross_links": "Related Vault topics: led, blue light, screen time, melatonin, sleep, rem, circadian.",
+        "interventions": "Laboratory studies compare evening light of different wavelengths and brightness, and look at dimmer, warmer light or screen filters before bed as ways to reduce melatonin delay.",
+        "mechanisms": "Melatonin onset is the body's signal that biological night has begun. Evening blue light pushes DLMO later, compressing REM and disrupting glymphatic clearance. Practical: cut overhead lights 2 hours before bed; switch screens to warm filters; cap luminance under ~50 lux from device emissions. Solis tracks late-night screen exposure as a separate overlay against the sleep architecture.",
+        "philosophy": "A 2-hour window of bright 480nm-rich exposure shifts dim-light melatonin onset by 30–90 minutes.",
+        "pill": "lunar",
+        "proof": {
+          "authors": "Cajochen C, Münch M, Kobialka S, Kräuchi K, Steiner R, Oelhafen P",
+          "citation": "Cajochen C, Münch M, Kobialka S, Kräuchi K, Steiner R, Oelhafen P. High sensitivity of human melatonin, alertness, thermoregulation, and heart rate to short wavelength light. The Journal of clinical endocrinology and metabolism. 2005.",
+          "journal": "The Journal of clinical endocrinology and metabolism",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "High sensitivity of human melatonin, alertness, thermoregulation, and heart rate to short wavelength light.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15585546/",
+          "verified": true,
+          "year": "2005"
+        },
+        "tier_label": "Foundational Block · Circadian / Light Mechanics"
+      },
+      "sha": "578d1bb732e534e6",
+      "summary_sha": "1bb130aa80a536a9",
+      "tags": [
+        "led",
+        "blue light",
+        "screen time",
+        "melatonin",
+        "sleep",
+        "rem",
+        "circadian"
+      ],
+      "title": "Pre-bed blue light suppresses melatonin onset",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "ffdc06251ac3e5bf",
+      "category": "Circadian / Light Mechanics",
+      "id": "light-02",
+      "profile": {
+        "cross_links": "Related Vault topics: circadian, morning light, cortisol, rhythm, sunlight.",
+        "interventions": "Circadian studies examine outdoor daylight soon after waking, and compare its effect on the body clock with indoor lighting of the same duration.",
+        "mechanisms": "Outdoor light is 10,000–100,000 lux compared to 100–500 lux indoors. Even on overcast mornings, 10 minutes of unfiltered exposure within an hour of waking suppresses residual melatonin, raises morning cortisol on a healthy curve, and tightens the entire 24-hour rhythm. Tighter rhythms correlate with reduced cycle variability across follicular and luteal phases.",
+        "philosophy": "10 minutes of outdoor light within 60 minutes of waking is the strongest free intervention one has.",
+        "pill": "lunar",
+        "proof": {
+          "authors": "López-Velasco C, Reichert CF, Cajochen C",
+          "citation": "López-Velasco C, Reichert CF, Cajochen C. Can Morning Light Phase Advance Human Melatonin Rhythms in Less Than 24 h?. Journal of pineal research. 2026.",
+          "journal": "Journal of pineal research",
+          "label": "Circadian & Chronobiological Research Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Can Morning Light Phase Advance Human Melatonin Rhythms in Less Than 24 h?",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41832758/",
+          "verified": true,
+          "year": "2026"
+        },
+        "tier_label": "Foundational Block · Circadian / Light Mechanics"
+      },
+      "sha": "b9792cf7eb59d72b",
+      "summary_sha": "7588e769ede5ffa0",
+      "tags": [
+        "circadian",
+        "morning light",
+        "cortisol",
+        "rhythm",
+        "sunlight"
+      ],
+      "title": "Morning sunlight anchors the cycle",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "c5a468f6fe455d37",
+      "category": "Endocrine Optimization",
+      "id": "endo-01",
+      "profile": {
+        "cross_links": "Related Vault topics: estrogen, progesterone, training, cognition, follicular, ovulatory, luteal, glucose.",
+        "interventions": "Studies of cycle phases track hormones across the follicular, ovulatory and luteal phases and compare glucose response, recovery and sleep between phases, rather than testing a single intervention.",
+        "mechanisms": "Follicular: rising estrogen supports insulin sensitivity and high-intensity training tolerance. Ovulatory: peak collaboration and confidence. Luteal: progesterone-led; resting energy expenditure rises by approximately 5%, prefer deep solo focus and Zone 2 cardio; sleep architecture often shows reduced deep sleep — accept and adapt.",
+        "philosophy": "Hormonal phases create predictable changes in glucose tolerance, recovery, and cognition.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Feingold KR, Adler RA, Ahmed SF, Anawalt B, Blackman MR, Chrousos G",
+          "citation": "Feingold KR, Adler RA, Ahmed SF, Anawalt B, Blackman MR, Chrousos G. The Normal Menstrual Cycle and the Control of Ovulation. Endotext (NCBI Bookshelf). 2018.",
+          "journal": "Endotext (NCBI Bookshelf)",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "The Normal Menstrual Cycle and the Control of Ovulation.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25905282/",
+          "verified": true,
+          "year": "2018"
+        },
+        "tier_label": "Foundational Block · Endocrine Optimization"
+      },
+      "sha": "c9af6489516fef34",
+      "summary_sha": "d69208501a5c5a43",
+      "tags": [
+        "estrogen",
+        "progesterone",
+        "training",
+        "cognition",
+        "follicular",
+        "ovulatory",
+        "luteal",
+        "glucose"
+      ],
+      "title": "Estrogen-progesterone phase mapping",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "2abf64b365ab0a4d",
+      "category": "Endocrine Optimization",
+      "id": "endo-04",
+      "profile": {
+        "cross_links": "Related Vault topics: training, strength, resistance, recovery, luteal, follicular.",
+        "interventions": "Training studies compare programmes that put more volume in the follicular phase with evenly spread programmes, measuring strength, muscle size and perceived recovery across the cycle.",
+        "mechanisms": "Meta-analyses do not support phase-specific strength training periodization for hypertrophy or 1RM gains. What does shift is recovery capacity: luteal-phase sessions require ~10% more recovery and tolerate slightly lower training volume. The principle: train heavy year-round; modulate recovery, sleep, and nutrition by phase.",
+        "philosophy": "Strength gains are not 'better' in any one phase — but recovery is.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Kissow J, Jacobsen KJ, Gunnarsson TP, Jessen S, Hostrup M",
+          "citation": "Kissow J, Jacobsen KJ, Gunnarsson TP, Jessen S, Hostrup M. Effects of Follicular and Luteal Phase-Based Menstrual Cycle Resistance Training on Muscle Strength and Mass. Sports medicine (Auckland, N.Z.). 2022.",
+          "journal": "Sports medicine (Auckland, N.Z.)",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Effects of Follicular and Luteal Phase-Based Menstrual Cycle Resistance Training on Muscle Strength and Mass.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35471634/",
+          "verified": true,
+          "year": "2022"
+        },
+        "tier_label": "Foundational Block · Endocrine Optimization"
+      },
+      "sha": "99ab0d944f4fd5d5",
+      "summary_sha": "311741d7bb9d0da9",
+      "tags": [
+        "training",
+        "strength",
+        "resistance",
+        "recovery",
+        "luteal",
+        "follicular"
+      ],
+      "title": "Resistance training across the cycle",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "d969f64fa4ed3d4d",
+      "category": "Pathological Counterbalances",
+      "id": "patho-pcos-01",
+      "profile": {
+        "cross_links": "Related Vault topics: pcos, insulin, androgen, glucose, inositol, lh.",
+        "interventions": "Studied approaches in PCOS include the order in which foods are eaten at a meal, regular resistance exercise, and inositol trials, each measured against glucose and insulin responses.",
+        "mechanisms": "PCOS shifts the LH:FSH ratio and increases androgen tone, often via insulin-driven mechanisms. Strategies with strong evidence: order meals protein-first (30+ g) before carbohydrate to blunt glucose spikes; resistance training 3–4 times per week to improve peripheral insulin sensitivity; myo+d-chiro inositol (40:1 ratio) trials show improved ovulation. Solis treats LH surges as potentially false and relies on a confirmed BBT shift instead of calendar counting.",
+        "philosophy": "Research examines ordering meals protein-first; resistance training 3-4×/week; consider myo+d-chiro inositol.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Shorakae S, Ranasinha S, Abell S, Lambert G, Lambert E, de Courten B, Teede H, et al.",
+          "citation": "Shorakae S, Ranasinha S, Abell S, Lambert G, Lambert E, de Courten B, Teede H, et al. Inter-related effects of insulin resistance, hyperandrogenism, sympathetic dysfunction and chronic inflammation in PCOS. Clinical endocrinology. 2018.",
+          "journal": "Clinical endocrinology",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Inter-related effects of insulin resistance, hyperandrogenism, sympathetic dysfunction and chronic inflammation in PCOS.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29992612/",
+          "verified": true,
+          "year": "2018"
+        },
+        "tier_label": "Foundational Block · Pathological Counterbalances"
+      },
+      "sha": "314f0f14b132223a",
+      "summary_sha": "546c326bf250439a",
+      "tags": [
+        "pcos",
+        "insulin",
+        "androgen",
+        "glucose",
+        "inositol",
+        "lh"
+      ],
+      "title": "PCOS: blunting glucose spikes",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "72c3ff8b363c379b",
+      "category": "Pathological Counterbalances",
+      "id": "patho-pcos-02",
+      "profile": {
+        "cross_links": "Related Vault topics: pcos, sleep apnea, hrv, insulin.",
+        "interventions": "Clinical studies describe screening for obstructive sleep apnoea in PCOS with questionnaires and overnight sleep studies, and follow insulin resistance once apnoea is treated.",
+        "mechanisms": "Women with PCOS have a 2–3× increased risk of obstructive sleep apnea independent of BMI. Apnea fragments sleep, raises sympathetic tone, and worsens insulin resistance — a vicious cycle. If the HRV is chronically depressed and one wake unrefreshed, a sleep study is one of the highest leverage steps one can take.",
+        "philosophy": "PCOS triples the risk of obstructive sleep apnea — and apnea worsens insulin resistance.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Helvaci N, Karabulut E, Demir AU, Yildiz BO",
+          "citation": "Helvaci N, Karabulut E, Demir AU, Yildiz BO. Polycystic ovary syndrome and the risk of obstructive sleep apnea: a meta-analysis and review of the literature. Endocrine connections. 2017.",
+          "journal": "Endocrine connections",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Polycystic ovary syndrome and the risk of obstructive sleep apnea: a meta-analysis and review of the literature.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28739562/",
+          "verified": true,
+          "year": "2017"
+        },
+        "tier_label": "Foundational Block · Pathological Counterbalances"
+      },
+      "sha": "90b16ab864e73bde",
+      "summary_sha": "a8dfcf4bea886008",
+      "tags": [
+        "pcos",
+        "sleep apnea",
+        "hrv",
+        "insulin"
+      ],
+      "title": "PCOS and sleep apnea screening",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "d6cb947d6e28cd09",
+      "category": "Pathological Counterbalances",
+      "id": "patho-endo-01",
+      "profile": {
+        "cross_links": "Related Vault topics: endo, endometriosis, inflammation, vagus, omega-3, cruciferous, pain.",
+        "interventions": "Studies in endometriosis-related pain examine slow-paced breathing, vagus-nerve stimulation and other parasympathetic approaches, measuring heart-rate variability and reported pain.",
+        "mechanisms": "Endometriosis is an inflammatory disease. Targets with the best evidence: Omega-3 EPA+DHA above a studied amount; cruciferous vegetables for estrogen clearance via the 2-hydroxy pathway; vagal practices (slow nasal exhale, cold exposure on the carotid). Solis accepts higher daily pain values without triggering systemic alerts, and softens its language around the late-luteal vulnerability window.",
+        "philosophy": "Anti-inflammatory pathways and vagal practices for pelvic pain management.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Hao M, Liu X, Rong P, Li S, Guo SW",
+          "citation": "Hao M, Liu X, Rong P, Li S, Guo SW. Reduced vagal tone in women with endometriosis and auricular vagus nerve stimulation as a potential therapeutic approach. Scientific reports. 2021.",
+          "journal": "Scientific reports",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Reduced vagal tone in women with endometriosis and auricular vagus nerve stimulation as a potential therapeutic approach.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33446725/",
+          "verified": true,
+          "year": "2021"
+        },
+        "tier_label": "Foundational Block · Pathological Counterbalances"
+      },
+      "sha": "4370f59844a275b7",
+      "summary_sha": "09e56019155f1c91",
+      "tags": [
+        "endo",
+        "endometriosis",
+        "inflammation",
+        "vagus",
+        "omega-3",
+        "cruciferous",
+        "pain"
+      ],
+      "title": "Endometriosis: vagal nerve down-regulation",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "a10896dba95e6b06",
+      "category": "Pathological Counterbalances",
+      "id": "patho-meno-02",
+      "profile": {
+        "cross_links": "Related Vault topics: menopause, bone density, protein, resistance training, longevity.",
+        "interventions": "Trials after menopause compare supervised high-intensity resistance and impact training with lower-intensity programmes, measuring bone mineral density, muscle strength and physical function.",
+        "mechanisms": "Post-menopause, bone mineral density declines fastest in the first 5–7 years. The strongest interventions are heavy resistance training (compound lifts at 70%+ 1RM) and high-impact movement (plyometrics, jump rope). Research examines pairing with a protein floor of a studied ratio relative to body weight, calcium a studied amount, vitamin D a studied amount. Solis transitions into baseline tracking mode and prioritizes these signals.",
+        "philosophy": "Bone and muscle become the central currency. Train them hard and feed them well.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Watson SL, Weeks BK, Weis LJ, Harding AT, Horan SA, Beck BR",
+          "citation": "Watson SL, Weeks BK, Weis LJ, Harding AT, Horan SA, Beck BR. High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial. Journal of bone and mineral research : the official journal of the American Society for Bone and Mineral Research. 2018.",
+          "journal": "Journal of bone and mineral research : the official journal of the American Society for Bone and Mineral Research",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28975661/",
+          "verified": true,
+          "year": "2018"
+        },
+        "tier_label": "Foundational Block · Pathological Counterbalances"
+      },
+      "sha": "908d7fc848700c93",
+      "summary_sha": "8f5d88157f70aaa8",
+      "tags": [
+        "menopause",
+        "bone density",
+        "protein",
+        "resistance training",
+        "longevity"
+      ],
+      "title": "Menopause: longevity-first programming",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "28e3d9b1d24ce1c3",
+      "category": "Pathological Counterbalances",
+      "id": "patho-fibroid-01",
+      "profile": {
+        "cross_links": "Related Vault topics: fibroids, heavy bleeding, menorrhagia, clinical.",
+        "interventions": "Clinical guidance describes measuring menstrual blood loss (pad or cup counts, pictorial charts) and checking ferritin and haemoglobin to decide when heavy bleeding needs medical assessment.",
+        "mechanisms": "Uterine fibroids commonly cause heavier bleeding. Clinical markers worth flagging to a provider: soaking through a pad or tampon in under 2 hours; passing clots larger than a 1-inch coin; bleeding lasting longer than 7 days. Solis adjusts heavy-bleeding baselines when fibroids are logged, but explicit thresholds for clinical review remain unchanged.",
+        "philosophy": "Soaking through protection in under 2 hours warrants clinical evaluation, not just tracking.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Van Voorhis B",
+          "citation": "Van Voorhis B. A 41-year-old woman with menorrhagia, anemia, and fibroids: review of treatment of uterine fibroids. JAMA. 2009.",
+          "journal": "JAMA",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "A 41-year-old woman with menorrhagia, anemia, and fibroids: review of treatment of uterine fibroids.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19050179/",
+          "verified": true,
+          "year": "2009"
+        },
+        "tier_label": "Foundational Block · Pathological Counterbalances"
+      },
+      "sha": "3fab5043103df54c",
+      "summary_sha": "70164c95bfe66b36",
+      "tags": [
+        "fibroids",
+        "heavy bleeding",
+        "menorrhagia",
+        "clinical"
+      ],
+      "title": "Fibroids and heavy bleeding thresholds",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "d7136cbb00cde76e",
+      "category": "Pathological Counterbalances",
+      "id": "patho-anticoag-01",
+      "profile": {
+        "cross_links": "Related Vault topics: anticoagulants, blood thinners, menorrhagia, heavy bleeding, pharmaceutical.",
+        "interventions": "Studies of women taking anticoagulants describe recording flow duration and volume against a pre-treatment baseline, and coordinating with the studies clinician when bleeding changes.",
+        "mechanisms": "Therapeutic anticoagulation (warfarin, DOACs like apixaban/rivaroxaban, certain heparins) predictably extends menstrual duration by 1–3 days and increases flow volume by 30–50%. Solis shifts its menorrhagia threshold to match. Speak with the studies clinician if one observe sudden changes in flow pattern, dizziness, or signs of anemia.",
+        "philosophy": "Expect longer, heavier flow — but know the line where it stops being expected.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Lindhoff-Last E, Wiegratz I, Ott O, Weil Y, Sucker C, Halimeh S, et al.",
+          "citation": "Lindhoff-Last E, Wiegratz I, Ott O, Weil Y, Sucker C, Halimeh S, et al. Heavy Menstrual Bleeding in Women Treated with Direct Oral Anticoagulants: Results of the Prospective HEMBLED Registry. Thrombosis and haemostasis. 2026.",
+          "journal": "Thrombosis and haemostasis",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Heavy Menstrual Bleeding in Women Treated with Direct Oral Anticoagulants: Results of the Prospective HEMBLED Registry.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41224211/",
+          "verified": true,
+          "year": "2026"
+        },
+        "tier_label": "Foundational Block · Pathological Counterbalances"
+      },
+      "sha": "23cdb1c63ab3fe60",
+      "summary_sha": "74a0982931857a4a",
+      "tags": [
+        "anticoagulants",
+        "blood thinners",
+        "menorrhagia",
+        "heavy bleeding",
+        "pharmaceutical"
+      ],
+      "title": "Anticoagulants and extended bleeding baselines",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "49168eb93ad87d38",
+      "category": "Neurochemical & Mood Baselines",
+      "id": "ortho-mood-01",
+      "profile": {
+        "cross_links": "Related Vault topics: magnesium, gaba, pmdd, mood, sleep, b6.",
+        "interventions": "Research evaluates taking a studied amount glycinated magnesium 1 hour before bed, days 15–28 of the cycle. Research examines pairing with a a studied amount B6 capsule for serotonin synthesis support. Research examines tracking mood and sleep onset for 2 cycles before adjusting dose.",
+        "mechanisms": "Magnesium is a co-factor for over 300 enzymatic reactions, including GABA-A receptor binding. Glycinated (chelated) magnesium is the most absorbable form and the least likely to cause gastrointestinal distress. Clinical trials in PMDD show a studied amount taken in the evening, starting day 15 of the cycle, can meaningfully reduce mood instability and improve sleep onset. Research examines pairing with Vitamin B6 (a studied amount) for additive effect on serotonin synthesis.",
+        "philosophy": "a studied amount glycinated magnesium supports GABA-A receptor tone, calming late-luteal mood and improving sleep onset.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Facchinetti F, Borella P, Sances G, Fioroni L, Nappi RE, Genazzani AR",
+          "citation": "Facchinetti F, Borella P, Sances G, Fioroni L, Nappi RE, Genazzani AR. Oral magnesium successfully relieves premenstrual mood changes. Obstetrics and gynecology. 1991.",
+          "journal": "Obstetrics and gynecology",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Oral magnesium successfully relieves premenstrual mood changes.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2067759/",
+          "verified": true,
+          "year": "1991"
+        },
+        "tier_label": "Foundational Block · Neurochemical & Mood Baselines"
+      },
+      "sha": "095dd2cdb4f8e186",
+      "summary_sha": "a656c9047f77cb0e",
+      "tags": [
+        "magnesium",
+        "gaba",
+        "pmdd",
+        "mood",
+        "sleep",
+        "b6"
+      ],
+      "title": "Magnesium glycinate for GABA-tone & PMDD",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "aa0c7bd0e296191c",
+      "category": "Neurochemical & Mood Baselines",
+      "id": "ortho-mood-02",
+      "profile": {
+        "cross_links": "Related Vault topics: b6, p5p, serotonin, pms, tryptophan, mood.",
+        "interventions": "Research evaluates taking a studied amount P5P (active B6) with breakfast. Research examines doing not exceed a studied amount — neuropathy risk above that dose. Research examines combining with magnesium glycinate at night for compounding effect.",
+        "mechanisms": "Pyridoxal-5-phosphate (P5P) is the active form of Vitamin B6 — it acts as the co-factor for the enzyme that converts 5-HTP into serotonin. Multiple randomized trials in PMS show a studied amount reduces overall symptom severity by 25–35%. Doses above a studied amount can cause sensory neuropathy and should be avoided. Stack with magnesium glycinate for compounding luteal-mood support.",
+        "philosophy": "B6 is the rate-limiting co-factor for converting tryptophan → 5-HTP → serotonin. PMS trials show a studied amount daily reduces symptoms by ~30%.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Badawy AA",
+          "citation": "Badawy AA. Kynurenine Pathway of Tryptophan Metabolism: Regulatory and Functional Aspects. International journal of tryptophan research : IJTR. 2017.",
+          "journal": "International journal of tryptophan research : IJTR",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Kynurenine Pathway of Tryptophan Metabolism: Regulatory and Functional Aspects.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28469468/",
+          "verified": true,
+          "year": "2017"
+        },
+        "tier_label": "Foundational Block · Neurochemical & Mood Baselines"
+      },
+      "sha": "ae0cb8c8fe04ac88",
+      "summary_sha": "a8c131b13e30d99d",
+      "tags": [
+        "b6",
+        "p5p",
+        "serotonin",
+        "pms",
+        "tryptophan",
+        "mood"
+      ],
+      "title": "Vitamin B6 (P5P) and serotonin synthesis",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "dd02f5da9692e45b",
+      "category": "Metabolic Recovery & Satiety",
+      "id": "ortho-metab-01",
+      "profile": {
+        "cross_links": "Related Vault topics: chromium, insulin, cravings, luteal, glucose.",
+        "interventions": "Research evaluates taking a studied amount chromium picolinate with the largest carb-containing meal. Research examines ordering meals protein-first (≥a studied amount) to amplify the glucose-blunting effect. Research examines noticing cravings over 2 cycles — the effect is gradual but consistent.",
+        "mechanisms": "Chromium is a trace mineral that potentiates insulin signaling at the GLUT4 transporter. Clinical trials specific to atypical depression and PMS show a studied amount reduces carbohydrate cravings — particularly the evening sugar-seeking pattern common in the late luteal phase. Research examines pairing with protein-first meal ordering for compounding glucose stability.",
+        "philosophy": "a studied amount chromium picolinate enhances insulin sensitivity and reduces late-luteal carbohydrate cravings.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Davidson JR, Abraham K, Connor KM, McLeod MN",
+          "citation": "Davidson JR, Abraham K, Connor KM, McLeod MN. Effectiveness of chromium in atypical depression: a placebo-controlled trial. Biological psychiatry. 2003.",
+          "journal": "Biological psychiatry",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Effectiveness of chromium in atypical depression: a placebo-controlled trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12559660/",
+          "verified": true,
+          "year": "2003"
+        },
+        "tier_label": "Foundational Block · Metabolic Recovery & Satiety"
+      },
+      "sha": "6ea61a8e40210a19",
+      "summary_sha": "ec90efb0a680972b",
+      "tags": [
+        "chromium",
+        "insulin",
+        "cravings",
+        "luteal",
+        "glucose"
+      ],
+      "title": "Chromium picolinate for luteal carb cravings",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "9f345388817238a8",
+      "category": "Metabolic Recovery & Satiety",
+      "id": "ortho-metab-02",
+      "profile": {
+        "cross_links": "Related Vault topics: berberine, pcos, insulin, ampk, glucose.",
+        "interventions": "Research examines discussing with the prescriber first — berberine has real drug interactions. If cleared: a studied amount with the two largest meals of the day. Research examines re-testing fasting insulin and HbA1c at 12 weeks to verify effect.",
+        "mechanisms": "Berberine is a plant alkaloid (Berberis aristata) with strong evidence for AMPK activation — the same pathway metformin acts on. Head-to-head trials show a studied amount 2–3×/day with meals matches metformin on HbA1c and fasting glucose in PCOS, often with less GI distress. Critical interaction: berberine inhibits CYP3A4 — discuss with the prescriber if one take statins, calcium channel blockers, or hormonal contraceptives.",
+        "philosophy": "a studied amount berberine, taken with meals, performs comparably to metformin on insulin sensitivity in PCOS and luteal-phase glucose excursions.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Szukiewicz D",
+          "citation": "Szukiewicz D. Metabolic and Anti-Inflammatory Effects of Berberine-Rationale for Its Therapeutic Potential in Polycystic Ovary Syndrome. International journal of molecular sciences. 2026.",
+          "journal": "International journal of molecular sciences",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Metabolic and Anti-Inflammatory Effects of Berberine-Rationale for Its Therapeutic Potential in Polycystic Ovary Syndrome.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42653291/",
+          "verified": true,
+          "year": "2026"
+        },
+        "tier_label": "Foundational Block · Metabolic Recovery & Satiety"
+      },
+      "sha": "36328b327960e0d5",
+      "summary_sha": "d01240ae69194b3c",
+      "tags": [
+        "berberine",
+        "pcos",
+        "insulin",
+        "ampk",
+        "glucose"
+      ],
+      "title": "Berberine and luteal-phase glucose stability",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "b05e6accf45d0cdc",
+      "category": "Cellular Inflammation & Pain Mitigation",
+      "id": "ortho-inflam-01",
+      "profile": {
+        "cross_links": "Related Vault topics: omega-3, epa, dha, prostaglandins, cramps, dysmenorrhea.",
+        "interventions": "Research evaluates taking a studied amount combined EPA+DHA daily (fish or algae oil). Research examines starting 3 days before expected flow and continue through bleeding days. Research examines refrigerating the bottle — rancid omega-3 oils are pro-inflammatory.",
+        "mechanisms": "Menstrual cramps are driven by prostaglandin F2-alpha causing uterine smooth-muscle constriction. EPA and DHA competitively inhibit the cyclo-oxygenase pathway that produces PGF2-alpha, lowering cramp intensity at the source. Trials at a studied amount EPA+DHA show pain reduction equivalent to ibuprofen a studied amount — without the GI bleeding risk on heavier-flow days. Algae-derived EPA+DHA is available for vegan profiles.",
+        "philosophy": "a studied amount combined EPA+DHA reduces dysmenorrhea pain scores by ~50% in randomized trials — comparable to ibuprofen, without GI cost.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Kumari R, Rastogi M, Rastogi D, Kaur S, Kumar A, Kanawjia P, Singh J, et al.",
+          "citation": "Kumari R, Rastogi M, Rastogi D, Kaur S, Kumar A, Kanawjia P, Singh J, et al. Effect of Exercise and Omega-3 Supplements on the Quality of Life of Young Female Patients With Primary Dysmenorrhea: A Randomized Controlled Trial. Cureus. 2025.",
+          "journal": "Cureus",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Effect of Exercise and Omega-3 Supplements on the Quality of Life of Young Female Patients With Primary Dysmenorrhea: A Randomized Controlled Trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40821283/",
+          "verified": true,
+          "year": "2025"
+        },
+        "tier_label": "Foundational Block · Cellular Inflammation & Pain Mitigation"
+      },
+      "sha": "0a0b256291f87310",
+      "summary_sha": "fb3e902d677f4b24",
+      "tags": [
+        "omega-3",
+        "epa",
+        "dha",
+        "prostaglandins",
+        "cramps",
+        "dysmenorrhea"
+      ],
+      "title": "Omega-3 EPA+DHA and menstrual prostaglandins",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "eab7f6a83ebef135",
+      "category": "Endocrine Optimization & Liver Clearance",
+      "id": "ortho-liver-01",
+      "profile": {
+        "cross_links": "Related Vault topics: calcium d-glucarate, estrobolome, estrogen clearance, phase ii, liver.",
+        "interventions": "Research evaluates taking a studied amount Calcium D-Glucarate with the evening meal. Research examines pairing with 25+ g daily fiber (chia, ground flax, oats) to carry estrogen out. Research examines eating one serving of cruciferous vegetables daily (broccoli, cabbage, kale).",
+        "mechanisms": "Estrogen is conjugated in the liver (Phase II glucuronidation) and excreted via bile into the gut. Certain gut bacteria express beta-glucuronidase, an enzyme that DE-conjugates estrogen and allows it to be re-absorbed — driving estrogen dominance, breast tenderness, and heavy bleeding. Calcium D-Glucarate competitively inhibits beta-glucuronidase, keeping the conjugated estrogen in the stool where it belongs. Synergistic with fiber and cruciferous vegetables.",
+        "philosophy": "a studied amount Calcium D-Glucarate inhibits beta-glucuronidase, preventing estrogen re-absorption from the gut (estrobolome) and supporting clean clearance.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Ervin SM, Li H, Lim L, Roberts LR, Liang X, Mani S, Redinbo MR, et al.",
+          "citation": "Ervin SM, Li H, Lim L, Roberts LR, Liang X, Mani S, Redinbo MR, et al. Gut microbial β-glucuronidases reactivate estrogens as components of the estrobolome that reactivate estrogens. The Journal of biological chemistry. 2019.",
+          "journal": "The Journal of biological chemistry",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Gut microbial β-glucuronidases reactivate estrogens as components of the estrobolome that reactivate estrogens.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31636122/",
+          "verified": true,
+          "year": "2019"
+        },
+        "tier_label": "Foundational Block · Endocrine Optimization & Liver Clearance"
+      },
+      "sha": "c01b98d56810b19b",
+      "summary_sha": "f9925258f6b8799c",
+      "tags": [
+        "calcium d-glucarate",
+        "estrobolome",
+        "estrogen clearance",
+        "phase ii",
+        "liver"
+      ],
+      "title": "Calcium D-Glucarate and Phase II hormone clearance",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "80576e62aa720169",
+      "category": "Endocrine Optimization & Liver Clearance",
+      "id": "ortho-mineral-zinc",
+      "profile": {
+        "cross_links": "Related Vault topics: zinc, ovulation, lh, progesterone, 5-alpha-reductase, dht, acne.",
+        "interventions": "Research evaluates taking a studied amount Zinc Picolinate daily, focusing on the follicular phase for follicle development. Always with food — zinc on an empty stomach causes transient nausea. Research examines tracking cycle length and jawline breakout patterns in the tracker for the next 2 cycles.",
+        "mechanisms": "Zinc Picolinate is a highly bioavailable form of zinc critical for ovarian follicular development and healthy ovulation. At the cellular level, zinc acts as an anti-inflammatory agent and plays a structural role in hormone receptor site binding. For the female cycle, regular ovulation is the only way the body naturally produces progesterone. Zinc stimulates the pituitary gland to release luteinizing hormone (LH), which triggers ovulation, directly leading to robust progesterone production in the luteal phase. Its potent anti-androgenic properties inhibit the 5-alpha-reductase enzyme, reducing the conversion of testosterone into dihydrotestosterone (DHT), which drives hormonal acne and hair thinning.",
+        "philosophy": "Highly bioavailable zinc supports ovulation, progesterone production, and anti-androgenic clearance of DHT-driven acne.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Tian X, Diaz FJ",
+          "citation": "Tian X, Diaz FJ. Zinc depletion causes multiple defects in ovarian function during the periovulatory period in mice. Endocrinology. 2012.",
+          "journal": "Endocrinology",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Zinc depletion causes multiple defects in ovarian function during the periovulatory period in mice.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22147014/",
+          "verified": true,
+          "year": "2012"
+        },
+        "tier_label": "Foundational Block · Endocrine Optimization & Liver Clearance"
+      },
+      "sha": "efcb3ff9efa6020a",
+      "summary_sha": "ee15f9f44ccc0ecc",
+      "tags": [
+        "zinc",
+        "ovulation",
+        "lh",
+        "progesterone",
+        "5-alpha-reductase",
+        "dht",
+        "acne"
+      ],
+      "title": "Zinc Picolinate — Ovarian Function & Immune Catalyst",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "a225d1b6feccfeaa",
+      "category": "Metabolic Recovery & Satiety",
+      "id": "ortho-metab-inositol",
+      "profile": {
+        "cross_links": "Related Vault topics: inositol, myo-inositol, pcos, insulin, lh, fsh, ovulation, egg quality.",
+        "interventions": "Research examines starting at a studied amount Myo-Inositol daily, split between morning and evening (mix into water). Research examines maintaining every day across all cycle phases — works on deep cellular signaling, no pauses needed. Research examines watching for return of fertile cervical mucus and predictable BBT thermal shift.",
+        "mechanisms": "Myo-Inositol is a naturally occurring sugar alcohol that acts as an intracellular second messenger, specifically serving as a key component of the insulin signaling pathway. When insulin levels are chronically high, the ovaries are signaled to produce excess testosterone instead of maturing an egg. By restoring normal cellular insulin sensitivity, Myo-Inositol normalizes the LH:FSH ratio, promotes regular spontaneous ovulation, improves oocyte (egg) quality, and directly mitigates the metabolic and hormonal imbalances associated with irregular cycles.",
+        "philosophy": "Restores cellular insulin sensitivity, normalizes LH:FSH ratio, and promotes spontaneous ovulation in irregular cycles.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Habryka J, Ławniczek M, Krupa-Nurcek S",
+          "citation": "Habryka J, Ławniczek M, Krupa-Nurcek S. Effect of Myo-Inositol Supplementation in Polycystic Ovary Syndrome-Scoping Review. Nutrients. 2026.",
+          "journal": "Nutrients",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Effect of Myo-Inositol Supplementation in Polycystic Ovary Syndrome-Scoping Review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42451096/",
+          "verified": true,
+          "year": "2026"
+        },
+        "tier_label": "Foundational Block · Metabolic Recovery & Satiety"
+      },
+      "sha": "1f21ca9d5135d4d3",
+      "summary_sha": "e80827aaabc41e3a",
+      "tags": [
+        "inositol",
+        "myo-inositol",
+        "pcos",
+        "insulin",
+        "lh",
+        "fsh",
+        "ovulation",
+        "egg quality"
+      ],
+      "title": "Myo-Inositol — Ovarian Signaling & Egg Quality Optimizer",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "a6d51c1426697b34",
+      "category": "Neurochemical & Mood Baselines",
+      "id": "ortho-mood-vitamin-d-k",
+      "profile": {
+        "cross_links": "Related Vault topics: vitamin d, d3, k2, mk-7, secosteroid, vdr, bone, calcium.",
+        "interventions": "Research evaluates taking combined D3/K2 in the morning with a fat-containing meal (avocado, eggs, nuts). Always ensure K2 is specifically MK-7 — prevents arterial calcification. Research examines logging baseline energy and immunity through winter — watch for absence of seasonal mood drops.",
+        "mechanisms": "Vitamin D3 functions less like a vitamin and more like a powerful secosteroid hormone, with active vitamin D receptors (VDR) present in almost every tissue of the female reproductive tract — ovaries, uterus, placenta. It modulates gene expression and immune cell behavior. Paired with Vitamin K2 (as MK-7), it ensures that calcium mobilized by D3 is directed precisely into bones and teeth rather than depositing into soft tissues or blood vessels. Optimal D3 is required for healthy follicular selection, estrogen synthesis, and a calm immune baseline that prevents localized uterine inflammation.",
+        "philosophy": "D3 acts as a powerful secosteroid hormone; K2 (MK-7) directs calcium to bones, not arteries.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Pérez-López FR",
+          "citation": "Pérez-López FR. Vitamin D: the secosteroid hormone and human reproduction. Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology. 2007.",
+          "journal": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Vitamin D: the secosteroid hormone and human reproduction.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17484507/",
+          "verified": true,
+          "year": "2007"
+        },
+        "tier_label": "Foundational Block · Neurochemical & Mood Baselines"
+      },
+      "sha": "aad3bfa1ba414e07",
+      "summary_sha": "3da7fd71aa9568fa",
+      "tags": [
+        "vitamin d",
+        "d3",
+        "k2",
+        "mk-7",
+        "secosteroid",
+        "vdr",
+        "bone",
+        "calcium"
+      ],
+      "title": "Vitamin D3 + K2 — The Steroid Hormone Co-Factor",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "241b90d07c60e9a2",
+      "category": "Endocrine Optimization & Liver Clearance",
+      "id": "ortho-liver-mthf",
+      "profile": {
+        "cross_links": "Related Vault topics: folate, 5-mthf, mthfr, methylation, estrogen clearance, dna repair, b9.",
+        "interventions": "Research examines switching from synthetic 'folic acid' to L-5-MTHF or Metafolin on every label. Research evaluates taking daily with clean hydration to keep liver Phase II methylation flowing. Research examines tracking menstrual flow — look for reduction in heavy bleeding, dark spotting, or clotting within 2 cycles.",
+        "mechanisms": "L-5-Methyltetrahydrofolate (5-MTHF) is the biologically active, fully methylated form of Vitamin B9. A vast percentage of the population possesses genetic variations (such as MTHFR gene mutations) that impair the body's ability to convert synthetic folic acid into its active form. 5-MTHF bypasses this bottleneck to drive the methylation cycle — the biochemical process responsible for detoxifying and clearing spent estrogen through the liver, repairing cellular DNA, and synthesizing crucial neurotransmitters. Poor estrogen clearance manifests as estrogen dominance: heavy periods, clotting, intense PMS, low cellular energy.",
+        "philosophy": "Active L-5-MTHF bypasses MTHFR gene mutations to drive methylation — clearing spent estrogen, repairing DNA, synthesizing neurotransmitters.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Menezo Y, Elder K, Clement A, Clement P",
+          "citation": "Menezo Y, Elder K, Clement A, Clement P. Folic Acid, Folinic Acid, 5 Methyl TetraHydroFolate Supplementation for Mutations That Affect Epigenesis through the Folate and One-Carbon Cycles. Biomolecules. 2022.",
+          "journal": "Biomolecules",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Folic Acid, Folinic Acid, 5 Methyl TetraHydroFolate Supplementation for Mutations That Affect Epigenesis through the Folate and One-Carbon Cycles.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35204698/",
+          "verified": true,
+          "year": "2022"
+        },
+        "tier_label": "Foundational Block · Endocrine Optimization & Liver Clearance"
+      },
+      "sha": "604096a6c9b9c021",
+      "summary_sha": "c27cf6e9fa306c31",
+      "tags": [
+        "folate",
+        "5-mthf",
+        "mthfr",
+        "methylation",
+        "estrogen clearance",
+        "dna repair",
+        "b9"
+      ],
+      "title": "Methylated Folate (5-MTHF) — The DNA Repair & Estrogen-Clearance Engine",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "84f99c4d18816cf7",
+      "category": "Alkaline Cellular Cleansing",
+      "id": "vault-036-alkaline-iron-reconstitution",
+      "profile": {
+        "cross_links": "Related Vault topics: alkaline_living, dr sebi, mucus, intracellular cleansing, iron, fluorine iron, sea moss, burdock, sarsaparilla, heavy flow, menstrual, mineral matrix, ferritin, dmt1.",
+        "interventions": "Research on iron status compares dietary haem and non-haem iron, factors that raise or lower absorption (such as vitamin C or tea with meals), and monitoring ferritin during heavy menstrual loss.",
+        "mechanisms": "Dense accumulation of metabolic waste and biological mucus within the cellular matrix creates localised friction and inflammation, suppressing repair cycles. Shifting the nutritional baseline toward non-hybridised, highly alkaline, mineral-dense whole foods supports natural elimination and minimises systemic stress. During the menstrual phase the body drops blood iron sharply, often producing fatigue, cramping and cellular hypoxia. Standard synthetic iron sulfate causes oxidative stress, intestinal inflammation and chronic constipation. Organic plant-guided iron compounds (fluorine iron, iron pyrophosphate, iron-gluconate complexes from wild botanicals) behave as bioavailable cell-feeders absorbed via the divalent metal transporter 1 (DMT1) pathway in the duodenum without generating free-radical hydroxyl species, protecting the mucosal lining while replenishing ferritin.",
+        "philosophy": "Why organic plant-guided iron complexes outperform synthetic iron sulfate during heavy menstrual blood-loss, anchored on the Dr. Sebi alkaline-living repository.",
+        "pill": "academic",
+        "proof": {
+          "authors": "Abbaspour N, Hurrell R, Kelishadi R",
+          "citation": "Abbaspour N, Hurrell R, Kelishadi R. Review on iron and its importance for human health. Journal of research in medical sciences : the official journal of Isfahan University of Medical Sciences. 2014.",
+          "journal": "Journal of research in medical sciences : the official journal of Isfahan University of Medical Sciences",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Review on iron and its importance for human health.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24778671/",
+          "verified": true,
+          "year": "2014"
+        },
+        "tier_label": "Foundational Block · Alkaline Cellular Cleansing"
+      },
+      "sha": "6c219e6abbf82540",
+      "summary_sha": "fbf5ea48ab130d2b",
+      "tags": [
+        "alkaline_living",
+        "dr sebi",
+        "mucus",
+        "intracellular cleansing",
+        "iron",
+        "fluorine iron",
+        "sea moss",
+        "burdock",
+        "sarsaparilla",
+        "heavy flow",
+        "menstrual",
+        "mineral matrix",
+        "ferritin",
+        "dmt1"
+      ],
+      "title": "Alkaline Intracellular Cleansing & Bioavailable Iron Reconstitution",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "2df3629d7fcdf051",
+      "category": "Normal Endocrine Cascades",
+      "id": "vault-039-normal-endocrine-cascades",
+      "profile": {
+        "cross_links": "Related Vault topics: endocrinology, normal cycle, hpo axis, fsh, lh surge, estradiol, progesterone, corpus luteum, endometrium, ovulation, follicular, luteal, bbt.",
+        "interventions": "Reference texts describe charting basal body temperature, LH test results and cycle-day hormone tests as ways the phases of a normal cycle are observed, rather than a treatment.",
+        "mechanisms": "The human menstrual cycle operates through a tightly regulated Hypothalamic-Pituitary-Ovarian feedback loop. The cycle is split into a follicular phase and a luteal phase, separated by ovulation. FSH from the pituitary recruits a dominant follicle, which secretes estradiol to thicken the endometrium. Estradiol crossing a critical threshold triggers a rapid LH surge, rupturing the follicle and releasing the egg. The corpus luteum then secretes progesterone, shifting the body into the luteal phase. Without fertilisation, progesterone and estrogen drop, the functional endometrial layer breaks down, and menstrual bleeding occurs.",
+        "philosophy": "Baseline reference for the HPO axis: FSH, estradiol, LH surge, corpus luteum, progesterone curve, biphasic BBT shift.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Feingold KR, Adler RA, Ahmed SF, Anawalt B, Blackman MR, Chrousos G",
+          "citation": "Feingold KR, Adler RA, Ahmed SF, Anawalt B, Blackman MR, Chrousos G. The Normal Menstrual Cycle and the Control of Ovulation. Endotext (NCBI Bookshelf). 2018.",
+          "journal": "Endotext (NCBI Bookshelf)",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "The Normal Menstrual Cycle and the Control of Ovulation.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25905282/",
+          "verified": true,
+          "year": "2018"
+        },
+        "tier_label": "Foundational Block · Normal Endocrine Cascades"
+      },
+      "sha": "d862628746b7bf37",
+      "summary_sha": "e8962f21449186e7",
+      "tags": [
+        "endocrinology",
+        "normal cycle",
+        "hpo axis",
+        "fsh",
+        "lh surge",
+        "estradiol",
+        "progesterone",
+        "corpus luteum",
+        "endometrium",
+        "ovulation",
+        "follicular",
+        "luteal",
+        "bbt"
+      ],
+      "title": "Normal Endocrine Cascades — The Ovarian and Uterine Axis",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "b3cc6a8bf1d1309d",
+      "category": "Symptom Profiles",
+      "id": "CORPUS_SYMPTOM_HOT_FLASHES_01",
+      "profile": {
+        "cross_links": "Connects with other entries in Symptom Profiles.",
+        "interventions": "Studied approaches for hot flushes include hormone therapy, non-hormonal medicines, cognitive behavioural therapy and herbal preparations such as black cohosh, each compared with placebo for flush frequency.",
+        "mechanisms": "Clinical Symptom Profile: Hot Flashes and Vasomotor Volatility. Vasomotor symptoms (VMS), or hot flashes, originate from acute neuro-endocrine signaling disruptions within the hypothalamic thermoregulatory center. Sudden drops in circulating 17β-estradiol narrow the body's baseline thermoregulatory zone, triggering exaggerated peripheral vasodilation and diaphoresis. For individuals proactively researching future life stages or actively navigating perimenopausal transitions, mitigation relies on stabilizing the neuro-vascular matrix. Adaptation protocols focus explicitly on supporting neuro-vascular tone and stabilizing central serotonin and norepinephrine transporter pathways via targeted dietary phytoestrogen vectors, standardized black cohosh root configurations, and optimal vitamin E balances to buffer the autonomic nervous system against sharp estrogenic drops.",
+        "philosophy": "Clinical Symptom Profile: Hot Flashes and Vasomotor Volatility.",
+        "pill": "traditional",
+        "proof": {
+          "authors": "European Medicines Agency, Committee on Herbal Medicinal Products (HMPC)",
+          "citation": "European Medicines Agency, Committee on Herbal Medicinal Products (HMPC). Cimicifugae rhizoma — herbal medicinal product. EMA herbal monograph. 2018.",
+          "journal": "EMA herbal monograph",
+          "label": "Traditional & Ancestral Methodology — Herbal Monograph (European Medicines Agency)",
+          "note": null,
+          "source_type": "Traditional Text / Botanical Monograph",
+          "title": "Cimicifugae rhizoma — herbal medicinal product",
+          "url": "https://www.ema.europa.eu/en/medicines/herbal/cimicifugae-rhizoma",
+          "verified": true,
+          "year": "2018"
+        },
+        "tier_label": "Foundational Block · Symptom Profiles"
+      },
+      "sha": "80335f35f4a55649",
+      "summary_sha": "12ae32cb1ec02d01",
+      "tags": null,
+      "title": "Hot Flashes & Vasomotor Volatility",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "953331a67505d939",
+      "category": "Specialist Archive",
+      "id": "CORPUS_AYURVEDIC_VASANT_03",
+      "profile": {
+        "cross_links": "Connects with other entries in Specialist Archive.",
+        "interventions": "Cyclical transitions are analyzed through the lens of seasonal and daily elemental stress variables. Remediation routes focus entirely on restoring homeostasis via targeted constitutional nutrition, custom botanical nervous system adaptogens (such as Ashwagandha and Shatavari), and individualized daily lifestyle rhythms (Dinacharya) timed strictly to environmental cues rather than using standardized, clinical generalizations.",
+        "mechanisms": "Ayurvedic Constitutional & Rhythmic Tracking Matrix (Dr. Vasant Lad Methodology): Endocrine and metabolic volatility maps directly to disruptions in internal bio-energetic equilibrium (Dosha imbalances, particularly Pitta and Vata deviations affecting tissue metabolism). Cyclical transitions are analyzed through the lens of seasonal and daily elemental stress variables. When environmental or barometric fluctuations occur, the internal metabolic fire (Agni) undergoes destabilization, manifesting as systemic tissue dryness, heat retention, or acute energetic drops. Remediation routes focus entirely on restoring homeostasis via targeted constitutional nutrition, custom botanical nervous system adaptogens (such as Ashwagandha and Shatavari), and individualized daily lifestyle rhythms (Dinacharya) timed strictly to environmental cues rather than using standardized, clinical generalizations.",
+        "philosophy": "Ayurvedic Constitutional & Rhythmic Tracking Matrix (Dr.",
+        "pill": "traditional",
+        "proof": {
+          "authors": "Vasant Lad",
+          "citation": "Vasant Lad. Ayurveda. Lotus. 1984.",
+          "journal": "Lotus",
+          "label": "Traditional & Ancestral Methodology — Historical Literature Reference",
+          "note": null,
+          "source_type": "Traditional Text / Botanical Monograph",
+          "title": "Ayurveda",
+          "url": "https://openlibrary.org/works/OL2695110W",
+          "verified": true,
+          "year": "1984"
+        },
+        "tier_label": "Foundational Block · Specialist Archive"
+      },
+      "sha": "62680eea95a59c97",
+      "summary_sha": "12ae32cb1ec02d01",
+      "tags": null,
+      "title": "Ayurvedic Constitutional & Rhythmic Tracking",
+      "vault_verified": null
+    },
+    {
+      "body_sha": "7d8f7db0253ee272",
+      "category": "Cycle Systems Physiology",
+      "id": "vault-046-kinanthropometry-skeletal-frame",
+      "profile": {
+        "cross_links": "Related Vault topics: kinanthropometry, skeletal frame, frame size, lean muscle.",
+        "interventions": "Studies use repeated anthropometric and DEXA measurement over time to describe change in lean mass and bone, rather than comparing an individual with a single population norm.",
+        "mechanisms": "Body-composition science separates frame size (bone breadths such as wrist and knee), bone mineral content and lean mass. Standardised measurements, including skinfolds, girths, bone breadths and DEXA, describe how these differ between people of the same height and weight, which changes expected strength, recovery and energy needs.",
+        "philosophy": "Evaluates skeletal frame size, bone density variations, and lean muscle mass distribution to calibrate individualized metabolic, recovery, and strength baselines.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Arthur Stewart, Laura Sutton",
+          "citation": "Arthur Stewart, Laura Sutton. Body composition in sport, exercise, and health. 2012.",
+          "journal": null,
+          "label": "Published Clinical Practice / Textbook",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Published Clinical Practice / Textbook",
+          "title": "Body composition in sport, exercise, and health",
+          "url": "https://openlibrary.org/works/OL16495563W",
+          "verified": true,
+          "year": "2012"
+        },
+        "tier_label": "Foundational Block · Cycle Systems Physiology"
+      },
+      "sha": "139d7213834a3755",
+      "summary_sha": "34c7d031218c0ab5",
+      "tags": [
+        "kinanthropometry",
+        "skeletal frame",
+        "frame size",
+        "lean muscle"
+      ],
+      "title": "Kinanthropometry & Skeletal Frame Composition",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "7d8f7db0253ee272",
+      "category": "Cycle Systems Physiology",
+      "id": "vault-047-bilateral-ovarian-dynamics",
+      "profile": {
+        "cross_links": "Related Vault topics: mittelschmerz, ovarian alternation, left ovary, right ovary, fukuda.",
+        "interventions": "Studies track the ovulating side with ultrasound follicle monitoring and compare it with reported one-sided mid-cycle pain and cycle length over consecutive cycles.",
+        "mechanisms": "Ovulation alternates between ovaries irregularly rather than strictly month by month. Fukuda's data suggest ovulation from the right ovary is associated with higher pregnancy rates than from the left, and one-sided mid-cycle pain (mittelschmerz) often marks the ovulating side.",
+        "philosophy": "Tracks left (Track A) versus right (Track B) ovarian alternation, localizing mittelschmerz pain signals and accounting for side-to-side follicular phase length variance.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Fukuda M, Fukuda K, Andersen CY, Byskov AG",
+          "citation": "Fukuda M, Fukuda K, Andersen CY, Byskov AG. Right-sided ovulation favours pregnancy more than left-sided ovulation. Human reproduction (Oxford, England). 2000.",
+          "journal": "Human reproduction (Oxford, England)",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Right-sided ovulation favours pregnancy more than left-sided ovulation.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10966987/",
+          "verified": true,
+          "year": "2000"
+        },
+        "tier_label": "Foundational Block · Cycle Systems Physiology"
+      },
+      "sha": "5e9764229db3461a",
+      "summary_sha": "171aa352cff1ef66",
+      "tags": [
+        "mittelschmerz",
+        "ovarian alternation",
+        "left ovary",
+        "right ovary",
+        "fukuda"
+      ],
+      "title": "Bilateral Ovarian Dynamics (Dr. Tetsuo Fukuda Framework)",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "7d8f7db0253ee272",
+      "category": "Cycle Systems Physiology",
+      "id": "vault-048-histamine-mast-cell-endocrinology",
+      "profile": {
+        "cross_links": "Related Vault topics: histamine, mast cell, histamine intolerance, allergic flare.",
+        "interventions": "Clinical studies examine low-histamine diets, DAO enzyme measurement and antihistamine trials, tracking symptoms against cycle phase.",
+        "mechanisms": "Mast cells carry estrogen receptors; higher estradiol can increase histamine release, and histamine in turn can stimulate estrogen production. Reduced activity of the enzyme diamine oxidase (DAO), which breaks down dietary histamine, is linked with headaches, flushing and gut symptoms that may cluster around ovulation and before a period.",
+        "philosophy": "Maps peak estrogen levels to mast cell degranulation and histamine release, explaining pre-ovulatory and late-luteal allergic flares, headaches, and tissue sensitivity.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Maintz L, Novak N",
+          "citation": "Maintz L, Novak N. Histamine and histamine intolerance. The American journal of clinical nutrition. 2007.",
+          "journal": "The American journal of clinical nutrition",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Histamine and histamine intolerance.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17490952/",
+          "verified": true,
+          "year": "2007"
+        },
+        "tier_label": "Foundational Block · Cycle Systems Physiology"
+      },
+      "sha": "25b15292077b579e",
+      "summary_sha": "b4db2e20bd0415b6",
+      "tags": [
+        "histamine",
+        "mast cell",
+        "histamine intolerance",
+        "allergic flare"
+      ],
+      "title": "Histamine & Mast Cell Endocrinology",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "7d8f7db0253ee272",
+      "category": "Cycle Systems Physiology",
+      "id": "vault-049-luteal-sleep-architecture",
+      "profile": {
+        "cross_links": "Related Vault topics: luteal insomnia, sleep architecture, rem sleep, slow-wave sleep, thermal shift.",
+        "interventions": "Research examines sleeping studies compare bedroom temperature, the timing of evening light and caffeine, and sleep-schedule regularity across phases, using polysomnography and sleep diaries.",
+        "mechanisms": "After ovulation, progesterone raises core body temperature by roughly 0.3–0.5 °C and changes sleep: EEG studies show more sleep spindles, slightly less REM sleep and more night-time waking in the late luteal phase, even in healthy women with no sleep complaint.",
+        "philosophy": "Analyzes progesterone-induced thermal shift impacts on REM and slow-wave sleep cycles, providing targeted interventions for luteal insomnia.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Driver HS, Dijk DJ, Werth E, Biedermann K, Borbély AA",
+          "citation": "Driver HS, Dijk DJ, Werth E, Biedermann K, Borbély AA. Sleep and the sleep electroencephalogram across the menstrual cycle in young healthy women. The Journal of clinical endocrinology and metabolism. 1996.",
+          "journal": "The Journal of clinical endocrinology and metabolism",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Sleep and the sleep electroencephalogram across the menstrual cycle in young healthy women.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8636295/",
+          "verified": true,
+          "year": "1996"
+        },
+        "tier_label": "Foundational Block · Cycle Systems Physiology"
+      },
+      "sha": "344211c5d484f5fb",
+      "summary_sha": "1385792e9cf9ec89",
+      "tags": [
+        "luteal insomnia",
+        "sleep architecture",
+        "rem sleep",
+        "slow-wave sleep",
+        "thermal shift"
+      ],
+      "title": "Chronobiology & Luteal Sleep Architecture",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "7d8f7db0253ee272",
+      "category": "Cycle Systems Physiology",
+      "id": "vault-050-autonomic-vagal-tone",
+      "profile": {
+        "cross_links": "Related Vault topics: vagal tone, vagus nerve, parasympathetic.",
+        "interventions": "Studies use HRV monitoring alongside slow-breathing practice, stress-management programmes and recovery days, comparing results by cycle phase.",
+        "mechanisms": "Heart-rate variability reflects the balance between the sympathetic and parasympathetic nervous systems. Real-life stress lowers high-frequency (vagal) HRV and raises sympathetic markers; across the cycle, vagal HRV tends to be higher in the follicular phase and lower in the luteal phase.",
+        "philosophy": "Tracks shifting sympathetic and parasympathetic balance across cycle phases via high-frequency HRV metrics to optimize stress resilience and vagal downregulation.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Lucini D, Norbiato G, Clerici M, Pagani M",
+          "citation": "Lucini D, Norbiato G, Clerici M, Pagani M. Hemodynamic and autonomic adjustments to real life stress conditions in humans. Hypertension (Dallas, Tex. : 1979). 2002.",
+          "journal": "Hypertension (Dallas, Tex. : 1979)",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Hemodynamic and autonomic adjustments to real life stress conditions in humans.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11799100/",
+          "verified": true,
+          "year": "2002"
+        },
+        "tier_label": "Foundational Block · Cycle Systems Physiology"
+      },
+      "sha": "91aef241c3403d85",
+      "summary_sha": "c06363608f606132",
+      "tags": [
+        "vagal tone",
+        "vagus nerve",
+        "parasympathetic"
+      ],
+      "title": "Autonomic Nervous System & Vagal Tone Dynamics",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "7d8f7db0253ee272",
+      "category": "Cycle Systems Physiology",
+      "id": "vault-051-glycemic-insulin-phase-mapping",
+      "profile": {
+        "cross_links": "Related Vault topics: insulin resistance, glucose spike, glycemic.",
+        "interventions": "Studies compare glucose responses to the same meals in different phases, measured with continuous glucose monitors, and look at whether movement after meals blunts luteal-phase rises.",
+        "mechanisms": "In the BioCycle study, insulin resistance (HOMA-IR) changed across the cycle, rising in the luteal phase alongside progesterone, while estradiol was associated with better insulin sensitivity in the follicular phase.",
+        "philosophy": "Maps follicular vs. luteal insulin receptor sensitivity, establishing dietary and movement timing protocols to blunt phase-specific glucose spikes.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Yeung EH, Zhang C, Mumford SL, Ye A, Trevisan M, Chen L",
+          "citation": "Yeung EH, Zhang C, Mumford SL, Ye A, Trevisan M, Chen L. Longitudinal study of insulin resistance and sex hormones over the menstrual cycle: the BioCycle Study. The Journal of clinical endocrinology and metabolism. 2010.",
+          "journal": "The Journal of clinical endocrinology and metabolism",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Longitudinal study of insulin resistance and sex hormones over the menstrual cycle: the BioCycle Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20843950/",
+          "verified": true,
+          "year": "2010"
+        },
+        "tier_label": "Foundational Block · Cycle Systems Physiology"
+      },
+      "sha": "585e188a6a2f2e09",
+      "summary_sha": "49d4cb818a630d20",
+      "tags": [
+        "insulin resistance",
+        "glucose spike",
+        "glycemic"
+      ],
+      "title": "Glycemic & Insulin Sensitivity Phase Mapping",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "7d8f7db0253ee272",
+      "category": "Cycle Systems Physiology",
+      "id": "vault-052-gut-estrobolome",
+      "profile": {
+        "cross_links": "Related Vault topics: beta-glucuronidase, gut microbiome, enterohepatic.",
+        "interventions": "Research measures stool beta-glucuronidase activity and microbiome composition, and examines dietary fibre and fermented foods for their effect on estrogen recirculation.",
+        "mechanisms": "The estrobolome is the set of gut bacterial genes that metabolise estrogen. Bacterial beta-glucuronidase reactivates estrogens the liver has packaged for excretion, so they are reabsorbed. Changes in gut bacteria can therefore raise or lower the amount of estrogen circulating.",
+        "philosophy": "Evaluates the gut microbiome's estrobolome capacity (via beta-glucuronidase bacterial production) to ensure optimal conjugated estrogen clearance and prevent enterohepatic recirculation.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Baker JM, Al-Nakkash L, Herbst-Kralovetz MM",
+          "citation": "Baker JM, Al-Nakkash L, Herbst-Kralovetz MM. Estrogen-gut microbiome axis: Physiological and clinical implications. Maturitas. 2017.",
+          "journal": "Maturitas",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Estrogen-gut microbiome axis: Physiological and clinical implications.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28778332/",
+          "verified": true,
+          "year": "2017"
+        },
+        "tier_label": "Foundational Block · Cycle Systems Physiology"
+      },
+      "sha": "81b8fbf66ca4cf83",
+      "summary_sha": "74c1038c1db5b81e",
+      "tags": [
+        "beta-glucuronidase",
+        "gut microbiome",
+        "enterohepatic"
+      ],
+      "title": "Gut Microbiome & Estrobolome Dynamics",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "7d8f7db0253ee272",
+      "category": "Cycle Systems Physiology",
+      "id": "vault-053-oral-periodontal-microbiome",
+      "profile": {
+        "cross_links": "Related Vault topics: gingival, gums, periodontal, oral microbiome.",
+        "interventions": "Dental studies compare gum-bleeding indices across cycle phases and examine routine professional cleaning and oral-hygiene timing against these changes.",
+        "mechanisms": "Gum tissue carries estrogen and progesterone receptors. Progesterone increases small-vessel permeability and changes the local immune response, so gums may bleed or swell more around ovulation and before a period, and some oral bacteria multiply more during these phases.",
+        "philosophy": "Tracks mucosal immune response and oral bacterial proliferation driven by cyclic progesterone surges, addressing perimenstrual gingival sensitivity.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Markou E, Eleana B, Lazaros T, Antonios K",
+          "citation": "Markou E, Eleana B, Lazaros T, Antonios K. The influence of sex steroid hormones on gingiva of women. The open dentistry journal. 2009.",
+          "journal": "The open dentistry journal",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "The influence of sex steroid hormones on gingiva of women.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19812718/",
+          "verified": true,
+          "year": "2009"
+        },
+        "tier_label": "Foundational Block · Cycle Systems Physiology"
+      },
+      "sha": "1f9c73ab3f5f4caf",
+      "summary_sha": "a4de2c1da3b8b4f3",
+      "tags": [
+        "gingival",
+        "gums",
+        "periodontal",
+        "oral microbiome"
+      ],
+      "title": "Oral & Periodontal Microbiome Shifts",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "7d8f7db0253ee272",
+      "category": "Cycle Systems Physiology",
+      "id": "vault-055-renal-aldosterone-fluid",
+      "profile": {
+        "cross_links": "Related Vault topics: aldosterone, fluid retention, water retention, sodium-to-potassium.",
+        "interventions": "Studies measure plasma volume, sodium excretion and body weight across phases, and compare different sodium and fluid intakes for their effect on luteal-phase fluid retention.",
+        "mechanisms": "Estrogen and progesterone affect fluid balance: estrogen lowers the threshold for thirst and vasopressin release, while progesterone competes with aldosterone at the kidney and is followed by a rise in aldosterone. Together these shift sodium and water retention in the luteal phase.",
+        "philosophy": "Tracks late-luteal aldosterone elevation driven by progesterone interaction, providing sodium-to-potassium calibration to prevent premenstrual fluid retention.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Stachenfeld NS",
+          "citation": "Stachenfeld NS. Sex hormone effects on body fluid regulation. Exercise and sport sciences reviews. 2008.",
+          "journal": "Exercise and sport sciences reviews",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Sex hormone effects on body fluid regulation.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18580296/",
+          "verified": true,
+          "year": "2008"
+        },
+        "tier_label": "Foundational Block · Cycle Systems Physiology"
+      },
+      "sha": "b05055ef992790a9",
+      "summary_sha": "2e9ab726fe4c1348",
+      "tags": [
+        "aldosterone",
+        "fluid retention",
+        "water retention",
+        "sodium-to-potassium"
+      ],
+      "title": "Renal-Aldosterone Fluid Dynamics",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "7d8f7db0253ee272",
+      "category": "Cycle Systems Physiology",
+      "id": "vault-056-fitzpatrick-photobiology",
+      "profile": {
+        "cross_links": "Related Vault topics: fitzpatrick, skin type, minimal erythemal dose, sun-reactive.",
+        "interventions": "Studies compare the length of UV exposure needed for vitamin D synthesis across skin types, using measured UV index and blood 25-hydroxyvitamin D levels.",
+        "mechanisms": "The Fitzpatrick scale groups skin into types I–VI by how easily it burns and tans. Skin type predicts how quickly UV causes redness (minimal erythema dose) and how much vitamin D is made: darker skin needs longer sun exposure to make the same amount.",
+        "philosophy": "Maps constitutional melanin baseline and UV reactivity via non-sun-exposed forearm epidermal characteristics, calibrating safe solar exposure duration and Minimal Erythemal Dose (MED) for cutaneous Vitamin D3 synthesis.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Fitzpatrick TB",
+          "citation": "Fitzpatrick TB. The validity and practicality of sun-reactive skin types I through VI. Archives of dermatology. 1988.",
+          "journal": "Archives of dermatology",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "The validity and practicality of sun-reactive skin types I through VI.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3377516/",
+          "verified": true,
+          "year": "1988"
+        },
+        "tier_label": "Foundational Block · Cycle Systems Physiology"
+      },
+      "sha": "5a867ca53870d1fa",
+      "summary_sha": "ab1a52fe863a2fd3",
+      "tags": [
+        "fitzpatrick",
+        "skin type",
+        "minimal erythemal dose",
+        "sun-reactive"
+      ],
+      "title": "Cutaneous Photobiology & Fitzpatrick Phenotyping",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "f28865a701d1cb48",
+      "category": "Maternal & Reproductive Lifecycle",
+      "id": "vault-058-preconception-follicular",
+      "profile": {
+        "cross_links": "Direct biochemical connections to Block 1 (Advanced Female Endocrinology) and Block 8 (Metabolic Health).",
+        "interventions": "Research evaluates optimizing micronutrient density—including methylated folate, CoQ10, and omega-3 fatty acids—during the three months preceding planned conception to support cellular energy dynamics.",
+        "mechanisms": "Mitochondrial ATP synthesis in granulosa cells, follicular fluid antioxidant capacity, and coenzyme Q10-mediated electron transport chain efficiency.",
+        "philosophy": "Pre-conception care focuses on optimizing oocyte microenvironments during the 90-to-120-day follicular maturation window prior to ovulation.",
+        "pill": "academic",
+        "proof": {
+          "authors": "Ben-Meir A, Burstein E, Borrego-Alvarez A, Chong J, Wong E, Yavorska T",
+          "citation": "Ben-Meir A, Burstein E, Borrego-Alvarez A, Chong J, Wong E, Yavorska T. Coenzyme Q10 restores oocyte mitochondrial function and fertility during reproductive aging. Aging cell. 2015.",
+          "journal": "Aging cell",
+          "label": "Peer-Reviewed Research Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Coenzyme Q10 restores oocyte mitochondrial function and fertility during reproductive aging.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26111777/",
+          "verified": true,
+          "year": "2015"
+        },
+        "tier_label": "Foundational Block · Maternal & Reproductive Lifecycle"
+      },
+      "sha": "ddd68b30f335a616",
+      "summary_sha": "427a1d4cd37f33e0",
+      "tags": [
+        "pre-conception",
+        "fertility",
+        "oocyte",
+        "coq10",
+        "folate",
+        "follicular"
+      ],
+      "title": "Pre-Conception Ovulatory & Follicular Health Block",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "da70b679025f1e0f",
+      "category": "Maternal & Reproductive Lifecycle",
+      "id": "vault-059-luteal-implantation",
+      "profile": {
+        "cross_links": "Direct biochemical connections to Block 1 (Advanced Female Endocrinology) and Block 5 (Stress Dynamics).",
+        "interventions": "Studies examine how managing stress-induced cortisol output and evaluating corpus luteum support nutrients (such as Vitamin C and B6) support steady progesterone synthesis during early luteal windows.",
+        "mechanisms": "Corpus luteum vascularization via vascular endothelial growth factor (VEGF), uterine natural killer (uNK) cell modulation, and secretory endometrial transformation.",
+        "philosophy": "Adequate mid-luteal progesterone production is essential for endometrial receptivity, vascularization, and immune tolerance during early blastocyst attachment.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Csapo AI, Pulkkinen MO, Wiest WG",
+          "citation": "Csapo AI, Pulkkinen MO, Wiest WG. Effects of luteectomy and progesterone replacement therapy in early pregnant patients. American journal of obstetrics and gynecology. 1973.",
+          "journal": "American journal of obstetrics and gynecology",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Effects of luteectomy and progesterone replacement therapy in early pregnant patients.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4688578/",
+          "verified": true,
+          "year": "1973"
+        },
+        "tier_label": "Foundational Block · Maternal & Reproductive Lifecycle"
+      },
+      "sha": "87c2566cdc725a33",
+      "summary_sha": "daf806a16470d4fa",
+      "tags": [
+        "luteal phase",
+        "implantation",
+        "progesterone",
+        "corpus luteum",
+        "endometrium"
+      ],
+      "title": "Luteal Phase Implantation & Progesterone Priming Block",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "addae002364d072d",
+      "category": "Maternal & Reproductive Lifecycle",
+      "id": "vault-060-gestational-glucose",
+      "profile": {
+        "cross_links": "Direct biochemical connections to Block 8 (Metabolic Health & Glucose Architecture).",
+        "interventions": "Research indicates prioritizing protein-first meal structures, fiber-rich carbohydrate sources, and post-meal ambulatory movement to assist in stabilizing postprandial glucose excursions.",
+        "mechanisms": "Human placental lactogen (hPL) secretion, peripheral GLUT4 transporter downregulation, and maternal hepatic gluconeogenesis.",
+        "philosophy": "Pregnancy naturally induces progressive insulin resistance to prioritize fetal glucose delivery, requiring active metabolic buffering to maintain optimal glycemic ranges.",
+        "pill": "academic",
+        "proof": {
+          "authors": "Catalano PM",
+          "citation": "Catalano PM. Trying to understand gestational diabetes. Diabetic medicine : a journal of the British Diabetic Association. 2014.",
+          "journal": "Diabetic medicine : a journal of the British Diabetic Association",
+          "label": "Peer-Reviewed Research Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Trying to understand gestational diabetes.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24341419/",
+          "verified": true,
+          "year": "2014"
+        },
+        "tier_label": "Foundational Block · Maternal & Reproductive Lifecycle"
+      },
+      "sha": "84107525a28256f8",
+      "summary_sha": "a47fac4140a8d7c7",
+      "tags": [
+        "pregnancy",
+        "gestational",
+        "insulin resistance",
+        "glucose",
+        "placental lactogen"
+      ],
+      "title": "Gestational Insulin Sensitivity & Glucose Dynamics Block",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "0e1125967d07034f",
+      "category": "Maternal & Reproductive Lifecycle",
+      "id": "vault-061-perinatal-circadian",
+      "profile": {
+        "cross_links": "Direct biochemical connections to Block 6 (Chronobiology & Sleep Architecture).",
+        "interventions": "Clinical frameworks emphasize morning natural light exposure, minimizing bright overhead lighting during late-night feeding windows, and utilizing non-stimulant wind-down protocols.",
+        "mechanisms": "Suprachiasmatic nucleus alignment, nocturnal melatonin transfer across the placenta and breast milk, and autonomic nervous system regulation.",
+        "philosophy": "Maintaining circadian alignment during pregnancy and early motherhood supports maternal melatonin secretion, uterine tone, and infant sleep-wake signaling.",
+        "pill": "lunar",
+        "proof": {
+          "authors": "Reiter RJ, Tan DX, Korkmaz A, Rosales-Corral SA",
+          "citation": "Reiter RJ, Tan DX, Korkmaz A, Rosales-Corral SA. Melatonin and stable circadian rhythms optimize maternal, placental and fetal physiology. Human reproduction update. 2014.",
+          "journal": "Human reproduction update",
+          "label": "Circadian & Chronobiological Research Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Melatonin and stable circadian rhythms optimize maternal, placental and fetal physiology.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24132226/",
+          "verified": true,
+          "year": "2014"
+        },
+        "tier_label": "Foundational Block · Maternal & Reproductive Lifecycle"
+      },
+      "sha": "c924f2895682ee3b",
+      "summary_sha": "3ab25015fe794afd",
+      "tags": [
+        "perinatal",
+        "circadian",
+        "melatonin",
+        "postpartum sleep",
+        "night feeding"
+      ],
+      "title": "Perinatal Circadian Sync & Sleep Architecture Block",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "e0b06ab789cb523d",
+      "category": "Maternal & Reproductive Lifecycle",
+      "id": "vault-062-postpartum-mood",
+      "profile": {
+        "cross_links": "Direct biochemical connections to Block 4 (Neurochemical & Mood Baselines).",
+        "interventions": "Research explores supporting GABAergic stability and neurochemical recovery through targeted glycine, magnesium chelation, and structured peer-level social support systems.",
+        "mechanisms": "Allopregnanolone withdrawal at GABA-A receptors, central serotonin receptor down-regulation, and thyroid peroxidase activity shifts.",
+        "philosophy": "The rapid decline of placental progesterone and estrogen within 48 hours post-delivery creates a distinct neurochemical transition affecting GABAergic pathways.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Schiller CE, Meltzer-Brody S, Rubinow DR",
+          "citation": "Schiller CE, Meltzer-Brody S, Rubinow DR. The role of reproductive hormones in postpartum depression. CNS spectrums. 2015.",
+          "journal": "CNS spectrums",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "The role of reproductive hormones in postpartum depression.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25263255/",
+          "verified": true,
+          "year": "2015"
+        },
+        "tier_label": "Foundational Block · Maternal & Reproductive Lifecycle"
+      },
+      "sha": "ae99cc949c6098ac",
+      "summary_sha": "b72e8020a066c756",
+      "tags": [
+        "postpartum",
+        "mood",
+        "allopregnanolone",
+        "gaba",
+        "progesterone drop"
+      ],
+      "title": "Postpartum Progesterone Drop & Mood Stabilization Block",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "903c690e1b07c278",
+      "category": "Maternal & Reproductive Lifecycle",
+      "id": "vault-063-lactational-amenorrhea",
+      "profile": {
+        "cross_links": "Direct biochemical connections to Block 1 (Advanced Female Endocrinology).",
+        "interventions": "Clinical literature focuses on ensuring adequate caloric and fluid intake to offset the metabolic cost of lactation, alongside monitoring baseline energy markers without forcing early cycle induction.",
+        "mechanisms": "Prolactin-mediated inhibition of LH surges, basal hypoestrogenism during exclusive lactation, and metabolic energy partitioning.",
+        "philosophy": "Suckling stimuli trigger elevated prolactin levels, suppressing gonadotropin-releasing hormone (GnRH) pulsatility and delaying ovulatory cycle resumption.",
+        "pill": "academic",
+        "proof": {
+          "authors": "McNeilly AS",
+          "citation": "McNeilly AS. Lactational control of reproduction. Reproduction, fertility, and development. 2001.",
+          "journal": "Reproduction, fertility, and development",
+          "label": "Peer-Reviewed Research Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Lactational control of reproduction.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11999309/",
+          "verified": true,
+          "year": "2001"
+        },
+        "tier_label": "Foundational Block · Maternal & Reproductive Lifecycle"
+      },
+      "sha": "a551dfb6c9d5bc3b",
+      "summary_sha": "1d87d4daf08bef8d",
+      "tags": [
+        "lactation",
+        "breastfeeding",
+        "prolactin",
+        "amenorrhea",
+        "gnrh"
+      ],
+      "title": "Lactational Amenorrhea & Prolactin-Estrogen Dynamics Block",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "1e4284e700531921",
+      "category": "Maternal & Reproductive Lifecycle",
+      "id": "vault-064-postpartum-ovulation-return",
+      "profile": {
+        "cross_links": "Direct biochemical connections to Block 2 (Cycle Phase Biomarkers & Biometrics).",
+        "interventions": "Evidence supports logging daily cervical fluid pattern shifts, tracking basal body temperature shifts, and monitoring subjective energy markers to identify the initial post-pregnancy ovulatory window.",
+        "mechanisms": "HPO axis reactivation, cervical mucus fluid changes in response to rising estradiol, and basal body temperature shift verification.",
+        "philosophy": "As prolactin levels normalize, the hypothalamic-pituitary-ovarian (HPO) axis re-establishes pulsatile LH/FSH release, signaling the return of fertile ovulatory cycles.",
+        "pill": "clinical",
+        "proof": {
+          "authors": "Jackson E, Glasier A",
+          "citation": "Jackson E, Glasier A. Return of ovulation and menses in postpartum nonlactating women: a systematic review. Obstetrics and gynecology. 2011.",
+          "journal": "Obstetrics and gynecology",
+          "label": "Peer-Reviewed Clinical Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Return of ovulation and menses in postpartum nonlactating women: a systematic review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21343770/",
+          "verified": true,
+          "year": "2011"
+        },
+        "tier_label": "Foundational Block · Maternal & Reproductive Lifecycle"
+      },
+      "sha": "fb774d8b6d8a4798",
+      "summary_sha": "a89e8f4a1c8ca211",
+      "tags": [
+        "postpartum",
+        "return of ovulation",
+        "cervical mucus",
+        "basal body temperature",
+        "hpo axis"
+      ],
+      "title": "Post-Pregnancy Ovulatory Cycle Return Tracking Block",
+      "vault_verified": true
+    },
+    {
+      "body_sha": "cf19152d0b0e7192",
+      "category": "Maternal & Reproductive Lifecycle",
+      "id": "vault-065-postpartum-pelvic-floor",
+      "profile": {
+        "cross_links": "Direct biochemical connections to Block 9 (Musculoskeletal & Movement Systems).",
+        "interventions": "Trials highlight combining progressive pelvic floor activation exercises with collagen-supportive nutrients (such as Vitamin C, proline, and copper) to optimize structural tissue remodeling.",
+        "mechanisms": "Relaxin receptor down-regulation, type I and III collagen synthesis in connective tissues, and neuromuscular re-education of the levator ani complex.",
+        "philosophy": "Connective tissue remodelers, systemic relaxin clearance, and pelvic floor re-education determine long-term structural integrity and physical recovery post-birth.",
+        "pill": "academic",
+        "proof": {
+          "authors": "Woodley SJ, Lawrenson P, Boyle R, Cody JD, Mørkved S, Kernohan A",
+          "citation": "Woodley SJ, Lawrenson P, Boyle R, Cody JD, Mørkved S, Kernohan A. Pelvic floor muscle training for preventing and treating urinary and faecal incontinence in antenatal and postnatal women. The Cochrane database of systematic reviews. 2020.",
+          "journal": "The Cochrane database of systematic reviews",
+          "label": "Peer-Reviewed Research Reference",
+          "note": "Cited-study map: exact record for the study named in the card.",
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Pelvic floor muscle training for preventing and treating urinary and faecal incontinence in antenatal and postnatal women.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32378735/",
+          "verified": true,
+          "year": "2020"
+        },
+        "tier_label": "Foundational Block · Maternal & Reproductive Lifecycle"
+      },
+      "sha": "617644ce1a2e2c7f",
+      "summary_sha": "73d398e3fe775d94",
+      "tags": [
+        "postpartum",
+        "pelvic floor",
+        "relaxin",
+        "collagen",
+        "levator ani"
+      ],
+      "title": "Postpartum Pelvic Floor & Connective Tissue Recovery Block",
+      "vault_verified": true
+    }
+  ],
+  "categories": [
+    "Chronobiology & Lunar Science",
+    "Circadian / Light Mechanics",
+    "Endocrine Optimization",
+    "Pathological Counterbalances",
+    "Neurochemical & Mood Baselines",
+    "Metabolic Recovery & Satiety",
+    "Cellular Inflammation & Pain Mitigation",
+    "Endocrine Optimization & Liver Clearance",
+    "Orthomolecular Medicine · Doctor Yourself",
+    "Alkaline Cellular Cleansing",
+    "Normal Endocrine Cascades",
+    "Symptom Profiles",
+    "Specialist Archive",
+    "Cycle Systems Physiology",
+    "Maternal & Reproductive Lifecycle"
+  ],
+  "version": "2026.07.01.5"
+}

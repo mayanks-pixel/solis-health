@@ -1,0 +1,58 @@
+{
+  "Dr. Alain Stintzi (Butyrate Clinical Application Focus)": {
+    "data": {
+      "block": 22,
+      "block_title": "Cognitive AI Synthesis & Advanced Multi-Omics",
+      "category": "academic",
+      "fields": {
+        "Core Clinical/Traditional Philosophy": "Maximizing short-chain fatty acid (SCFA) production, specifically butyrate, serves as the ultimate clinical tool for managing metabolic syndrome and downregulating liver steatosis.",
+        "Cross-Functional Links": "Links directly to Neuro-Inflammation (Block 12) for sleep architecture and Toxin Elimination.",
+        "Key Mechanisms & Pathways": "High local concentrations of butyrate act as direct biochemical mediators, calming hyperactive immune cell signaling, restoring gut barrier wall tight junctions, and clearing toxic accumulation pathways across the liver and pelvic floor.",
+        "Studied Interventions": "Focusing on precise dietary fiber and targeted SCFA-modulating inputs to systematically raise the baseline cellular repair rate during the late luteal drop."
+      },
+      "name": "Dr. Alain Stintzi (Butyrate Clinical Application Focus)",
+      "pill": "academic",
+      "proof": {
+        "authors": "Palyada K, Sun YQ, Flint A, Butcher J, Naikare H, Stintzi A",
+        "citation": "Palyada K, Sun YQ, Flint A, Butcher J, Naikare H, Stintzi A. Characterization of the oxidative stress stimulon and PerR regulon of Campylobacter jejuni. BMC genomics. 2009.",
+        "journal": "BMC genomics",
+        "label": "Peer-Reviewed Research Reference",
+        "note": null,
+        "source_type": "Peer-Reviewed Journal Study",
+        "title": "Characterization of the oxidative stress stimulon and PerR regulon of Campylobacter jejuni.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19835633/",
+        "verified": true,
+        "year": "2009"
+      }
+    },
+    "status": 200
+  },
+  "Dr. Stacy Sims": {
+    "data": {
+      "block": 1,
+      "block_title": "Advanced Female Endocrinology & Cycle Health",
+      "category": "academic",
+      "fields": {
+        "Core Clinical/Traditional Philosophy": "\"Women are not small men.\" Exercise physiology, athletic performance, and metabolic recovery must be structurally tailored around the shifting hormonal realities of the menstrual cycle, perimenopause, and menopause, rather than relying on male-dominated clinical baselines.",
+        "Cross-Functional Links": "Direct biochemical connections to Block 14 (Sports Performance and Bioenergetics) and Block 8 (Metabolic Health and Energy Balance).",
+        "Key Mechanisms & Pathways": "High-hormone phase (luteal) vs. low-hormone phase (follicular) metabolic shifts. Progesterone-driven protein catabolism, estrogen-mediated glycogen sparing, central nervous system fatigue via elevated core temperature, and down-regulation of anabolic pathways during the luteal drop.",
+        "Studied Interventions": "Utilizing heavy resistance training and plyometrics during the low-hormone follicular phase to maximize neuromuscular power. Shifting to steady-state cardiovascular work and introducing targeted branched-chain amino acid (BCAA) supplementation pre-workout during the luteal phase to counter progesterone-induced muscle breakdown. Adding a studied amount of high-quality protein within 30 minutes post-exercise for optimal recovery."
+      },
+      "name": "Dr. Stacy Sims",
+      "pill": "academic",
+      "proof": {
+        "authors": "Sims ST, Heather AK",
+        "citation": "Sims ST, Heather AK. Myths and Methodologies: Reducing scientific design ambiguity in studies comparing sexes and/or menstrual cycle phases. Experimental physiology. 2018.",
+        "journal": "Experimental physiology",
+        "label": "Peer-Reviewed Research Reference",
+        "note": null,
+        "source_type": "Peer-Reviewed Journal Study",
+        "title": "Myths and Methodologies: Reducing scientific design ambiguity in studies comparing sexes and/or menstrual cycle phases.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30051938/",
+        "verified": true,
+        "year": "2018"
+      }
+    },
+    "status": 200
+  }
+}

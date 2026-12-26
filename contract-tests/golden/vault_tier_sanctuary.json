@@ -1,0 +1,1006 @@
+{
+  "card": {
+    "data": {
+      "detail": {
+        "code": "upgrade_required",
+        "message": "This authority is part of the Vault registry included with Resonance.",
+        "name": "Dr. Stacy Sims"
+      }
+    },
+    "status": 402
+  },
+  "find": {
+    "": {
+      "data": {
+        "detail": "q is required"
+      },
+      "status": 400
+    },
+    "Brighten": {
+      "data": {
+        "detail": {
+          "code": "upgrade_required",
+          "message": "This authority is part of the Vault registry included with Resonance.",
+          "name": "Dr. Jolene Brighten"
+        }
+      },
+      "status": 402
+    },
+    "Dr. Nobody Atall": {
+      "data": {
+        "detail": "Authority not found"
+      },
+      "status": 404
+    },
+    "Dr. Sebi": {
+      "data": {
+        "detail": {
+          "code": "upgrade_required",
+          "message": "This authority is part of the Vault registry included with Resonance.",
+          "name": "Dr. Sebi"
+        }
+      },
+      "status": 402
+    },
+    "Jolene": {
+      "data": {
+        "detail": {
+          "code": "upgrade_required",
+          "message": "This authority is part of the Vault registry included with Resonance.",
+          "name": "Dr. Jolene Brighten"
+        }
+      },
+      "status": 402
+    },
+    "Sebi": {
+      "data": {
+        "detail": {
+          "code": "upgrade_required",
+          "message": "This authority is part of the Vault registry included with Resonance.",
+          "name": "Dr. Sebi"
+        }
+      },
+      "status": 402
+    },
+    "Stacy Sims": {
+      "data": {
+        "detail": {
+          "code": "upgrade_required",
+          "message": "This authority is part of the Vault registry included with Resonance.",
+          "name": "Dr. Stacy Sims"
+        }
+      },
+      "status": 402
+    },
+    "stacy sims": {
+      "data": {
+        "detail": {
+          "code": "upgrade_required",
+          "message": "This authority is part of the Vault registry included with Resonance.",
+          "name": "Dr. Stacy Sims"
+        }
+      },
+      "status": 402
+    }
+  },
+  "list": {
+    "accessible": 0,
+    "count": 0,
+    "locked": 451,
+    "matched": 0,
+    "total": 451
+  },
+  "search_locked": {
+    "Sims": {
+      "locked_matched": 1,
+      "locked_matches": [
+        {
+          "block": 1,
+          "block_title": "Advanced Female Endocrinology & Cycle Health",
+          "name": "Dr. Stacy Sims",
+          "pill": "academic"
+        }
+      ],
+      "matched": 0
+    },
+    "fertility": {
+      "locked_matched": 20,
+      "locked_matches": [
+        {
+          "block": 1,
+          "block_title": "Advanced Female Endocrinology & Cycle Health",
+          "name": "Dr. Nicole Avena",
+          "pill": "academic"
+        },
+        {
+          "block": 1,
+          "block_title": "Advanced Female Endocrinology & Cycle Health",
+          "name": "Dr. Anita Mitra",
+          "pill": "academic"
+        },
+        {
+          "block": 2,
+          "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+          "name": "Dr. Cleopatra Abdou (Kamperveen)",
+          "pill": "clinical"
+        },
+        {
+          "block": 2,
+          "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+          "name": "Dr. Paul Turek",
+          "pill": "clinical"
+        },
+        {
+          "block": 2,
+          "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+          "name": "Dr. Marc Sklar",
+          "pill": "community"
+        },
+        {
+          "block": 2,
+          "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+          "name": "Dr. Natalie Crawford",
+          "pill": "clinical"
+        },
+        {
+          "block": 2,
+          "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+          "name": "Dr. Lora Shahine",
+          "pill": "clinical"
+        },
+        {
+          "block": 2,
+          "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+          "name": "Dr. Aimée Eyvazzadeh",
+          "pill": "clinical"
+        },
+        {
+          "block": 2,
+          "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+          "name": "Dr. Stephanie Beall",
+          "pill": "clinical"
+        },
+        {
+          "block": 2,
+          "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+          "name": "Dr. Thomas Price",
+          "pill": "clinical"
+        },
+        {
+          "block": 2,
+          "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+          "name": "Dr. Kristin Bendikson",
+          "pill": "clinical"
+        },
+        {
+          "block": 3,
+          "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+          "name": "Dr. Angela Wu",
+          "pill": "community"
+        },
+        {
+          "block": 3,
+          "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+          "name": "Dr. Gladys McGarey",
+          "pill": "community"
+        },
+        {
+          "block": 11,
+          "block_title": "Environmental Medicine, Toxicology, and Science Policy",
+          "name": "Dr. Shanna Swan",
+          "pill": "clinical"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Camran Nezhat (Endometriosis)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Mauricio Abrão (Endometriosis)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Hugh Taylor (Endometriosis)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Kimberly Kho (Adenomyosis)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Keith Isaacson (Adenomyosis)",
+          "pill": "academic"
+        },
+        {
+          "block": 22,
+          "block_title": "Cognitive AI Synthesis & Advanced Multi-Omics",
+          "name": "Dr. Erina Kuranaga (Oocyte-Soma Microtubule Communication Focus)",
+          "pill": "academic"
+        }
+      ],
+      "matched": 0
+    },
+    "gut": {
+      "locked_matched": 68,
+      "locked_matches": [
+        {
+          "block": 1,
+          "block_title": "Advanced Female Endocrinology & Cycle Health",
+          "name": "Dr. Jolene Brighten",
+          "pill": "community"
+        },
+        {
+          "block": 1,
+          "block_title": "Advanced Female Endocrinology & Cycle Health",
+          "name": "Dr. Nicole Avena",
+          "pill": "academic"
+        },
+        {
+          "block": 1,
+          "block_title": "Advanced Female Endocrinology & Cycle Health",
+          "name": "Dr. Mary Claire Haver",
+          "pill": "academic"
+        },
+        {
+          "block": 1,
+          "block_title": "Advanced Female Endocrinology & Cycle Health",
+          "name": "Dr. Anita Mitra",
+          "pill": "academic"
+        },
+        {
+          "block": 3,
+          "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+          "name": "Dr. Tasneem Bhatia",
+          "pill": "community"
+        },
+        {
+          "block": 3,
+          "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+          "name": "Dr. Pratima Raichur",
+          "pill": "community"
+        },
+        {
+          "block": 3,
+          "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+          "name": "Sally Fallon Morell",
+          "pill": "community"
+        },
+        {
+          "block": 5,
+          "block_title": "Neuroplasticity, Neurobiology, and Nutritional Psychiatry",
+          "name": "Dr. Dale Bredesen",
+          "pill": "academic"
+        },
+        {
+          "block": 5,
+          "block_title": "Neuroplasticity, Neurobiology, and Nutritional Psychiatry",
+          "name": "Dr. David Perlmutter",
+          "pill": "academic"
+        },
+        {
+          "block": 5,
+          "block_title": "Neuroplasticity, Neurobiology, and Nutritional Psychiatry",
+          "name": "Dr. Uma Naidoo",
+          "pill": "academic"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Frank Scheer",
+          "pill": "lunar"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Alessio Fasano",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Emeran Mayer",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Timothy Spector",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Megan Rossi",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Natasha Campbell-McBride",
+          "pill": "community"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Michael Ruscio",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Robynne Chutkan",
+          "pill": "community"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Gerard Mullin",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Marvin Singh",
+          "pill": "community"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. David Jenkins",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Suzanne Devkota",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Justin Sonnenburg",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Erica Sonnenburg",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Sarkis Mazmanian",
+          "pill": "clinical"
+        },
+        {
+          "block": 8,
+          "block_title": "Metabolic Health, Neuroendocrinology, and Nutrition Science",
+          "name": "Dr. Christopher Gardner",
+          "pill": "clinical"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Alejandro Junger",
+          "pill": "community"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Mark Hyman",
+          "pill": "community"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Josh Axe",
+          "pill": "community"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Amy Myers",
+          "pill": "clinical"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Susan Blum",
+          "pill": "clinical"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Will Cole",
+          "pill": "community"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Datis Kharrazian",
+          "pill": "clinical"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Leo Galland",
+          "pill": "clinical"
+        },
+        {
+          "block": 10,
+          "block_title": "Preventative Cardiology and Endothelial Mechanics",
+          "name": "Dr. William Davis",
+          "pill": "academic"
+        },
+        {
+          "block": 11,
+          "block_title": "Environmental Medicine, Toxicology, and Science Policy",
+          "name": "Dr. Stephanie Seneff",
+          "pill": "clinical"
+        },
+        {
+          "block": 12,
+          "block_title": "Lifestyle Medicine, Behaviour Change, and Public Health",
+          "name": "Dr. Rupy Aujla",
+          "pill": "community"
+        },
+        {
+          "block": 13,
+          "block_title": "Precision Endocrinology, Thyroidology, and Bone Metabolism",
+          "name": "Dr. Izabella Wentz",
+          "pill": "community"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Whitney Bowe",
+          "pill": "academic"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Paul Jarrod Frank",
+          "pill": "academic"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Trevor Cates",
+          "pill": "community"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Keira Barr",
+          "pill": "community"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Alan Dattner",
+          "pill": "academic"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Peter Lio",
+          "pill": "academic"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Nigma Talib",
+          "pill": "community"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Raja Sivamani",
+          "pill": "academic"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Jessica Wu",
+          "pill": "community"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Richard Gallo",
+          "pill": "academic"
+        },
+        {
+          "block": 16,
+          "block_title": "Mind-Body Medicine and Holistic Psychology",
+          "name": "Dr. Mary Bove",
+          "pill": "traditional"
+        },
+        {
+          "block": 16,
+          "block_title": "Mind-Body Medicine and Holistic Psychology",
+          "name": "Dr. Steven Lin",
+          "pill": "community"
+        }
+      ],
+      "matched": 0
+    },
+    "hot flashes": {
+      "locked_matched": 2,
+      "locked_matches": [
+        {
+          "block": 1,
+          "block_title": "Advanced Female Endocrinology & Cycle Health",
+          "name": "Dr. Mary Claire Haver",
+          "pill": "academic"
+        },
+        {
+          "block": 1,
+          "block_title": "Advanced Female Endocrinology & Cycle Health",
+          "name": "Dr. Suzanne Gilberg-Lenz",
+          "pill": "community"
+        }
+      ],
+      "matched": 0
+    },
+    "pcos": {
+      "locked_matched": 5,
+      "locked_matches": [
+        {
+          "block": 1,
+          "block_title": "Advanced Female Endocrinology & Cycle Health",
+          "name": "Dr. Felice Gersh",
+          "pill": "academic"
+        },
+        {
+          "block": 1,
+          "block_title": "Advanced Female Endocrinology & Cycle Health",
+          "name": "Dr. Brooke Kalanick",
+          "pill": "community"
+        },
+        {
+          "block": 2,
+          "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+          "name": "Dr. Natalie Crawford",
+          "pill": "clinical"
+        },
+        {
+          "block": 8,
+          "block_title": "Metabolic Health, Neuroendocrinology, and Nutrition Science",
+          "name": "Dr. Casey Means",
+          "pill": "clinical"
+        },
+        {
+          "block": 22,
+          "block_title": "Cognitive AI Synthesis & Advanced Multi-Omics",
+          "name": "Prof. Elisabet Stener-Victorin (Epigenetic Transgenerational Metabolism Focus)",
+          "pill": "academic"
+        }
+      ],
+      "matched": 0
+    },
+    "problems with my eggs": {
+      "locked_matched": 0,
+      "locked_matches": [],
+      "matched": 0
+    },
+    "sleep": {
+      "locked_matched": 45,
+      "locked_matches": [
+        {
+          "block": 1,
+          "block_title": "Advanced Female Endocrinology & Cycle Health",
+          "name": "Dr. Felice Gersh",
+          "pill": "academic"
+        },
+        {
+          "block": 1,
+          "block_title": "Advanced Female Endocrinology & Cycle Health",
+          "name": "Dr. Louise Newson",
+          "pill": "academic"
+        },
+        {
+          "block": 1,
+          "block_title": "Advanced Female Endocrinology & Cycle Health",
+          "name": "Dr. Anna Cabeca",
+          "pill": "community"
+        },
+        {
+          "block": 3,
+          "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+          "name": "Dr. Tieraona Low Dog",
+          "pill": "academic"
+        },
+        {
+          "block": 4,
+          "block_title": "Cellular Longevity, Epigenetics, and Genetics",
+          "name": "Dr. Elizabeth Blackburn",
+          "pill": "academic"
+        },
+        {
+          "block": 4,
+          "block_title": "Cellular Longevity, Epigenetics, and Genetics",
+          "name": "Dr. Morgan Levine",
+          "pill": "academic"
+        },
+        {
+          "block": 5,
+          "block_title": "Neuroplasticity, Neurobiology, and Nutritional Psychiatry",
+          "name": "Dr. Dale Bredesen",
+          "pill": "academic"
+        },
+        {
+          "block": 5,
+          "block_title": "Neuroplasticity, Neurobiology, and Nutritional Psychiatry",
+          "name": "Dr. Louisa Nicola",
+          "pill": "academic"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Satchin Panda",
+          "pill": "community"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Matthew Walker",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Michael Breus",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Sairam Parthasarathy",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Sara Mednick",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Charles Czeisler",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Till Roenneberg",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Courtney Peterson",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Kenneth Wright",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Phyllis Zee",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Thomas Wehr",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Frank Scheer",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Elizabeth Klerman",
+          "pill": "lunar"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Frank Lipman",
+          "pill": "community"
+        },
+        {
+          "block": 11,
+          "block_title": "Environmental Medicine, Toxicology, and Science Policy",
+          "name": "Dr. Mary Rice",
+          "pill": "clinical"
+        },
+        {
+          "block": 12,
+          "block_title": "Lifestyle Medicine, Behaviour Change, and Public Health",
+          "name": "Dr. Rangan Chatterjee",
+          "pill": "community"
+        },
+        {
+          "block": 12,
+          "block_title": "Lifestyle Medicine, Behaviour Change, and Public Health",
+          "name": "Dr. Padmaja Patel",
+          "pill": "clinical"
+        },
+        {
+          "block": 13,
+          "block_title": "Precision Endocrinology, Thyroidology, and Bone Metabolism",
+          "name": "Dr. Alan Christianson",
+          "pill": "community"
+        },
+        {
+          "block": 14,
+          "block_title": "Sports Endocrinology, Human Performance, and Bioenergetics",
+          "name": "Dr. Luc Van Loon",
+          "pill": "academic"
+        },
+        {
+          "block": 14,
+          "block_title": "Sports Endocrinology, Human Performance, and Bioenergetics",
+          "name": "Dr. John Hawley",
+          "pill": "academic"
+        },
+        {
+          "block": 14,
+          "block_title": "Sports Endocrinology, Human Performance, and Bioenergetics",
+          "name": "Dr. Libby Weaver",
+          "pill": "community"
+        },
+        {
+          "block": 16,
+          "block_title": "Mind-Body Medicine and Holistic Psychology",
+          "name": "Dr. Mary Bove",
+          "pill": "traditional"
+        },
+        {
+          "block": 16,
+          "block_title": "Mind-Body Medicine and Holistic Psychology",
+          "name": "Dr. Steven Lin",
+          "pill": "community"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Professor Andrew Horne (Endometriosis)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Aviva Romm (Adenomyosis Focus)",
+          "pill": "community"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Joseph Furman (Vestibular)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Jeffrey Goldberger (Autonomic)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Mitchell Miglis (Autonomic)",
+          "pill": "academic"
+        },
+        {
+          "block": 19,
+          "block_title": "Biomechanical Posture & Pelvic Integration",
+          "name": "Liz Koch (Core Somatic Focus)",
+          "pill": "community"
+        },
+        {
+          "block": 19,
+          "block_title": "Biomechanical Posture & Pelvic Integration",
+          "name": "Carolyn Vandyken (Pelvic Bio-Behavioral Focus)",
+          "pill": "academic"
+        },
+        {
+          "block": 20,
+          "block_title": "Somatic Trauma & The Neuro-Visceral Emotional Axis",
+          "name": "Dr. Bessel van der Kolk (Somatic Memory Focus)",
+          "pill": "community"
+        },
+        {
+          "block": 20,
+          "block_title": "Somatic Trauma & The Neuro-Visceral Emotional Axis",
+          "name": "Dr. Bruce Lipton (Epigenetic Somatics Focus)",
+          "pill": "community"
+        },
+        {
+          "block": 20,
+          "block_title": "Somatic Trauma & The Neuro-Visceral Emotional Axis",
+          "name": "Dr. Rick Hanson (Wiring Happiness Focus)",
+          "pill": "community"
+        },
+        {
+          "block": 20,
+          "block_title": "Somatic Trauma & The Neuro-Visceral Emotional Axis",
+          "name": "Dr. Bessel van der Kolk (Sensory-Motor Rescripting Focus)",
+          "pill": "community"
+        },
+        {
+          "block": 21,
+          "block_title": "Vaginal Mucosal Immunology & Micro-Ecosystems",
+          "name": "Dr. Sten Vermund (Global Health Epidemiology Focus)",
+          "pill": "academic"
+        },
+        {
+          "block": 21,
+          "block_title": "Vaginal Mucosal Immunology & Micro-Ecosystems",
+          "name": "Dr. Deborah Anderson (Mucosal Virology Focus)",
+          "pill": "academic"
+        },
+        {
+          "block": 22,
+          "block_title": "Cognitive AI Synthesis & Advanced Multi-Omics",
+          "name": "Dr. Alain Stintzi (Butyrate Clinical Application Focus)",
+          "pill": "academic"
+        }
+      ],
+      "matched": 0
+    },
+    "zzzz": {
+      "locked_matched": 0,
+      "locked_matches": [],
+      "matched": 0
+    }
+  },
+  "topic": {
+    "cortisol,stress": {
+      "data": {
+        "count": 0,
+        "items": [],
+        "locked": 104,
+        "query": [
+          "cortisol",
+          "stress"
+        ],
+        "total": 104
+      },
+      "status": 200
+    },
+    "endometriosis,pain": {
+      "data": {
+        "count": 0,
+        "items": [],
+        "locked": 54,
+        "query": [
+          "endometriosis",
+          "pain"
+        ],
+        "total": 54
+      },
+      "status": 200
+    },
+    "fertility": {
+      "data": {
+        "count": 0,
+        "items": [],
+        "locked": 17,
+        "query": [
+          "fertility"
+        ],
+        "total": 17
+      },
+      "status": 200
+    },
+    "gut": {
+      "data": {
+        "count": 0,
+        "items": [],
+        "locked": 62,
+        "query": [
+          "gut"
+        ],
+        "total": 62
+      },
+      "status": 200
+    },
+    "hot flashes": {
+      "data": {
+        "count": 0,
+        "items": [],
+        "locked": 2,
+        "query": [
+          "hot flashes"
+        ],
+        "total": 2
+      },
+      "status": 200
+    },
+    "insulin,pcos": {
+      "data": {
+        "count": 0,
+        "items": [],
+        "locked": 44,
+        "query": [
+          "insulin",
+          "pcos"
+        ],
+        "total": 44
+      },
+      "status": 200
+    },
+    "menopause,bone": {
+      "data": {
+        "count": 0,
+        "items": [],
+        "locked": 31,
+        "query": [
+          "menopause",
+          "bone"
+        ],
+        "total": 31
+      },
+      "status": 200
+    },
+    "sleep": {
+      "data": {
+        "count": 0,
+        "items": [],
+        "locked": 43,
+        "query": [
+          "sleep"
+        ],
+        "total": 43
+      },
+      "status": 200
+    },
+    "thyroid": {
+      "data": {
+        "count": 0,
+        "items": [],
+        "locked": 17,
+        "query": [
+          "thyroid"
+        ],
+        "total": 17
+      },
+      "status": 200
+    },
+    "zzzz-no-match": {
+      "data": {
+        "count": 0,
+        "items": [],
+        "locked": 0,
+        "query": [
+          "zzzz-no-match"
+        ],
+        "total": 0
+      },
+      "status": 200
+    }
+  },
+  "visible": []
+}

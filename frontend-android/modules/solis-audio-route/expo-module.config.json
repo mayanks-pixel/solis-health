@@ -1,0 +1,9 @@
+{
+  "platforms": ["ios", "android"],
+  "ios": {
+    "modules": ["SolisAudioRouteModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.solisaudioroute.SolisAudioRouteModule"]
+  }
+}

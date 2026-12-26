@@ -1,0 +1,12 @@
+{
+  "biometrics_summary": "Overnight, your resting heart rate was 61 bpm, HRV was around 41 ms, and you logged 7.4h of sleep.",
+  "current_phase": "Ovulatory",
+  "cycle_day": 21,
+  "dynamic_sign_off": "<sign-off:ovulatory>",
+  "full_briefing_text": "Good day to you, Priya. You're on Day 21, in your ovulatory phase. Overnight, your resting heart rate was 61 bpm, HRV was around 41 ms, and you logged 7.4h of sleep. <sign-off:ovulatory>",
+  "greeting": "Good day to you, Priya.",
+  "overnight_data": {
+    "hrv_ms": 41,
+    "sleep_hours": 7.4
+  }
+}

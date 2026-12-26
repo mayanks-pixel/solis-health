@@ -1,0 +1,340 @@
+{
+ "ortho-saul-01": {
+  "status": "matched",
+  "changed": false,
+  "cited": "Cathcart RF III. Vitamin C, titration to bowel tolerance, anascorbemia, and acute induced scurvy. Medical Hypotheses. 1981;7(11):1359-1376.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7321921/",
+  "matched_title": "Vitamin C, titrating to bowel tolerance, anascorbemia, and acute induced scurvy.",
+  "previous_url": null
+ },
+ "ortho-saul-02": {
+  "status": "flagged",
+  "cited": "Hoffer A. Vitamin B3 (Niacin) Treatment for the Schizophrenias and Lipid Disorders. Journal of Orthomolecular Medicine. 1998;13(2):78-99.",
+  "current_url": "https://pubmed.ncbi.nlm.nih.gov/14492608/",
+  "reason": "named study not found in PubMed / Open Library / NCBI Bookshelf with matching author, year and title"
+ },
+ "ortho-saul-03": {
+  "status": "matched",
+  "changed": true,
+  "cited": "Dean C. The Magnesium Miracle (Revised 2nd ed.). Ballantine Books. 2017. ISBN 978-0399594441.",
+  "url": "https://openlibrary.org/works/OL19715614W",
+  "matched_title": "The magnesium miracle",
+  "previous_url": "https://openlibrary.org/works/OL9277146W"
+ },
+ "chrono-lunar-02": {
+  "status": "matched",
+  "changed": true,
+  "cited": "(BMJ Digital Health, 2019; n>600,000)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31482137/",
+  "matched_title": "Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles.",
+  "previous_url": "https://pubmed.ncbi.nlm.nih.gov/32514566/",
+  "journal_note": "Card text names 'BMJ Digital Health'; the registry record is in 'NPJ digital medicine'."
+ },
+ "light-01": {
+  "status": "no_reference",
+  "source_title": "High sensitivity of human melatonin, alertness, thermoregulation, and heart rate to short wavelength light.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15585546/"
+ },
+ "light-02": {
+  "status": "no_reference",
+  "source_title": "Can Morning Light Phase Advance Human Melatonin Rhythms in Less Than 24 h?",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41832758/"
+ },
+ "endo-01": {
+  "status": "no_reference",
+  "source_title": "The Normal Menstrual Cycle and the Control of Ovulation.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25905282/",
+  "replaced": "2026 athlete-performance paper (PMID 42751226), off-topic"
+ },
+ "endo-04": {
+  "status": "no_reference",
+  "source_title": "Effects of Follicular and Luteal Phase-Based Menstrual Cycle Resistance Training on Muscle Strength and Mass.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35471634/"
+ },
+ "patho-pcos-01": {
+  "status": "no_reference",
+  "source_title": "Inter-related effects of insulin resistance, hyperandrogenism, sympathetic dysfunction and chronic inflammation in PCOS.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29992612/"
+ },
+ "patho-pcos-02": {
+  "status": "no_reference",
+  "source_title": "Polycystic ovary syndrome and the risk of obstructive sleep apnea: a meta-analysis and review of the literature.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28739562/"
+ },
+ "patho-endo-01": {
+  "status": "no_reference",
+  "source_title": "Reduced vagal tone in women with endometriosis and auricular vagus nerve stimulation as a potential therapeutic approach.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33446725/"
+ },
+ "patho-meno-02": {
+  "status": "no_reference",
+  "source_title": "High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28975661/"
+ },
+ "patho-fibroid-01": {
+  "status": "no_reference",
+  "source_title": "A 41-year-old woman with menorrhagia, anemia, and fibroids: review of treatment of uterine fibroids.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19050179/"
+ },
+ "patho-anticoag-01": {
+  "status": "no_reference",
+  "source_title": "Heavy Menstrual Bleeding in Women Treated with Direct Oral Anticoagulants: Results of the Prospective HEMBLED Registry.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41224211/"
+ },
+ "ortho-mood-01": {
+  "status": "no_reference",
+  "source_title": "Oral magnesium successfully relieves premenstrual mood changes.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2067759/"
+ },
+ "ortho-mood-02": {
+  "status": "no_reference",
+  "source_title": "Kynurenine Pathway of Tryptophan Metabolism: Regulatory and Functional Aspects.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28469468/"
+ },
+ "ortho-metab-01": {
+  "status": "no_reference",
+  "source_title": "Effectiveness of chromium in atypical depression: a placebo-controlled trial.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12559660/"
+ },
+ "ortho-metab-02": {
+  "status": "no_reference",
+  "source_title": "Metabolic and Anti-Inflammatory Effects of Berberine-Rationale for Its Therapeutic Potential in Polycystic Ovary Syndrome.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42653291/"
+ },
+ "ortho-inflam-01": {
+  "status": "no_reference",
+  "source_title": "Effect of Exercise and Omega-3 Supplements on the Quality of Life of Young Female Patients With Primary Dysmenorrhea: A Randomized Controlled Trial.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40821283/"
+ },
+ "ortho-liver-01": {
+  "status": "no_reference",
+  "source_title": "Gut microbial β-glucuronidases reactivate estrogens as components of the estrobolome that reactivate estrogens.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31636122/"
+ },
+ "ortho-mineral-zinc": {
+  "status": "no_reference",
+  "source_title": "Zinc depletion causes multiple defects in ovarian function during the periovulatory period in mice.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22147014/"
+ },
+ "ortho-metab-inositol": {
+  "status": "no_reference",
+  "source_title": "Effect of Myo-Inositol Supplementation in Polycystic Ovary Syndrome-Scoping Review.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42451096/"
+ },
+ "ortho-mood-vitamin-d-k": {
+  "status": "no_reference",
+  "source_title": "Vitamin D: the secosteroid hormone and human reproduction.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17484507/"
+ },
+ "ortho-liver-mthf": {
+  "status": "no_reference",
+  "source_title": "Folic Acid, Folinic Acid, 5 Methyl TetraHydroFolate Supplementation for Mutations That Affect Epigenesis through the Folate and One-Carbon Cycles.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35204698/"
+ },
+ "vault-035-estrogen-clearance-plant-based": {
+  "status": "flagged",
+  "cited": "Barnard, N. D., Scialli, A. R., Hurlock, D., & Bertron, P. (2000). Dietary Interventions for Premenstrual Symptoms and Dysmenorrhea: A Randomized Controlled Trial. Obstetrics & Gynecology, 95(2), 245-250.",
+  "current_url": "https://pubmed.ncbi.nlm.nih.gov/10674588/",
+  "reason": "named study not found in PubMed / Open Library / NCBI Bookshelf with matching author, year and title"
+ },
+ "vault-036-alkaline-iron-reconstitution": {
+  "status": "matched",
+  "changed": true,
+  "cited": "Abbaspour, N., Hurrell, R., & Kelishadi, R. (2014). Review on iron and its importance for human health. Journal of Research in Medical Sciences, 19(2), 164-174.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24778671/",
+  "matched_title": "Review on iron and its importance for human health.",
+  "previous_url": "https://pubmed.ncbi.nlm.nih.gov/36706856/"
+ },
+ "vault-037-botanical-microcirculation": {
+  "status": "flagged",
+  "cited": "Wu, Y., et al. (2020). Ginkgo Biloba Extract Alleviates Premenstrual Syndrome Symptoms: A Double-Blind, Randomized, Placebo-Controlled Trial. Journal of Alternative and Complementary Medicine, 26(4), 312-319.",
+  "current_url": "https://pubmed.ncbi.nlm.nih.gov/2383302/",
+  "reason": "named study not found in PubMed / Open Library / NCBI Bookshelf with matching author, year and title"
+ },
+ "vault-038-gi-endocrine-malabsorption": {
+  "status": "flagged",
+  "cited": "Centanni, M., et al. (2018). Gastrointestinal Disorders and Malabsorption of Essential Micronutrients: Impact on Endocrine Equilibrium. Frontiers in Endocrinology, 9(42), 189-197.",
+  "current_url": "https://pubmed.ncbi.nlm.nih.gov/41889794/",
+  "reason": "named study not found in PubMed / Open Library / NCBI Bookshelf with matching author, year and title"
+ },
+ "vault-039-normal-endocrine-cascades": {
+  "status": "matched",
+  "changed": false,
+  "cited": "Reed, B. G., & Carr, B. R. (2018). The Normal Menstrual Cycle and the Control of Ovulation. Endotext, MDText.com Publishing, Inc. [Registry ID: NBK279054].",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25905282/",
+  "matched_title": "The Normal Menstrual Cycle and the Control of Ovulation.",
+  "previous_url": null
+ },
+ "vault-040-pcrm-shbg-oncology": {
+  "status": "flagged",
+  "cited": "Key, T. J., et al. (2021). Dietary Habits, Sex Hormone-Binding Globulin, and Risk of Hormone-Dependent Internal Pathologies. British Journal of Cancer, 124(7), 1311-1319.",
+  "current_url": "https://pubmed.ncbi.nlm.nih.gov/8312583/",
+  "reason": "named study not found in PubMed / Open Library / NCBI Bookshelf with matching author, year and title"
+ },
+ "CORPUS_SYMPTOM_HOT_FLASHES_01": {
+  "status": "no_reference",
+  "source_title": "Cimicifugae rhizoma — herbal medicinal product",
+  "url": "https://www.ema.europa.eu/en/medicines/herbal/cimicifugae-rhizoma"
+ },
+ "CORPUS_AYURVEDIC_VASANT_03": {
+  "status": "no_reference",
+  "source_title": "Ayurveda",
+  "url": "https://openlibrary.org/works/OL2695110W"
+ },
+ "vault-046-kinanthropometry-skeletal-frame": {
+  "status": "matched",
+  "changed": true,
+  "cited": "Stewart, A., & Sutton, L. (2012). Body Composition in Sport, Exercise and Health. Routledge.",
+  "url": "https://openlibrary.org/works/OL16495563W",
+  "matched_title": "Body composition in sport, exercise, and health",
+  "previous_url": "https://pubmed.ncbi.nlm.nih.gov/10865763/"
+ },
+ "vault-047-bilateral-ovarian-dynamics": {
+  "status": "matched",
+  "changed": false,
+  "cited": "Fukuda, M., Fukuda, K., Andersen, C. Y., & Byskov, A. G. (2000). \"Right-sided ovulation favours pregnancy more than left-sided ovulation.\" Human Reproduction, 15(9), 1921-1926.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10966987/",
+  "matched_title": "Right-sided ovulation favours pregnancy more than left-sided ovulation.",
+  "previous_url": null
+ },
+ "vault-048-histamine-mast-cell-endocrinology": {
+  "status": "matched",
+  "changed": false,
+  "cited": "Maintz, L., & Novak, N. (2007). \"Histamine and histamine intolerance.\" The American Journal of Clinical Nutrition, 85(5), 1185-1196.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17490952/",
+  "matched_title": "Histamine and histamine intolerance.",
+  "previous_url": null
+ },
+ "vault-049-luteal-sleep-architecture": {
+  "status": "matched",
+  "changed": false,
+  "cited": "Driver, H. S., et al. (1996). \"Sleep and the sleep electroencephalogram across the menstrual cycle in young healthy women.\" The Journal of Clinical Endocrinology & Metabolism, 81(2), 728-735.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8636295/",
+  "matched_title": "Sleep and the sleep electroencephalogram across the menstrual cycle in young healthy women.",
+  "previous_url": null
+ },
+ "vault-050-autonomic-vagal-tone": {
+  "status": "matched",
+  "changed": true,
+  "cited": "Lucini, D., Norbiato, G., Clerici, M., & Pagani, M. (2002). Hemodynamic and autonomic adjustments to real life stress in humans. Psychoneuroendocrinology, 27(3), 337–346.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11799100/",
+  "matched_title": "Hemodynamic and autonomic adjustments to real life stress conditions in humans.",
+  "previous_url": "https://pubmed.ncbi.nlm.nih.gov/24942292/"
+ },
+ "vault-051-glycemic-insulin-phase-mapping": {
+  "status": "matched",
+  "changed": false,
+  "cited": "Yeung, E. H., et al. (2010). \"Longitudinal study of insulin resistance and sex hormones over the menstrual cycle.\" The Journal of Clinical Endocrinology & Metabolism, 95(12), 5435-5442.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20843950/",
+  "matched_title": "Longitudinal study of insulin resistance and sex hormones over the menstrual cycle: the BioCycle Study.",
+  "previous_url": null
+ },
+ "vault-052-gut-estrobolome": {
+  "status": "matched",
+  "changed": true,
+  "cited": "Baker, J. M., Al-Nakkash, L., & Herbst-Kralovetz, M. M. (2017). Estrogen–gut microbiome axis: Physiological and clinical implications. Maturitas, 103, 45–53.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28778332/",
+  "matched_title": "Estrogen-gut microbiome axis: Physiological and clinical implications.",
+  "previous_url": "https://pubmed.ncbi.nlm.nih.gov/42942900/"
+ },
+ "vault-053-oral-periodontal-microbiome": {
+  "status": "matched",
+  "changed": true,
+  "cited": "Markou, E., et al. (2009). \"The influence of sex steroid hormones on gingival tissues.\" British Dental Journal, 207(10), 481-485.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19812718/",
+  "matched_title": "The influence of sex steroid hormones on gingiva of women.",
+  "previous_url": "https://pubmed.ncbi.nlm.nih.gov/40462880/"
+ },
+ "vault-054-thyroid-ovarian-axis": {
+  "status": "flagged",
+  "cited": "Markou, K. B., Georgopoulos, N. A., Kyriazopoulou, V., & Vagenakis, A. G. (2009). Thyroid dysfunction and the female reproductive system. Hormones, 8(1), 17–28.",
+  "current_url": "https://pubmed.ncbi.nlm.nih.gov/42929820/",
+  "reason": "named study not found in PubMed / Open Library / NCBI Bookshelf with matching author, year and title"
+ },
+ "vault-055-renal-aldosterone-fluid": {
+  "status": "matched",
+  "changed": true,
+  "cited": "Stachenfeld, N. S. (2008). \"Sex hormone effects on body fluid regulation.\" Exercise and Sport Sciences Reviews, 36(3), 152-159.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18580296/",
+  "matched_title": "Sex hormone effects on body fluid regulation.",
+  "previous_url": "https://pubmed.ncbi.nlm.nih.gov/16868049/"
+ },
+ "vault-056-fitzpatrick-photobiology": {
+  "status": "matched",
+  "changed": true,
+  "cited": "Fitzpatrick, T. B. (1988). \"The validity and practicality of sun-reactive skin types I through VI.\" Archives of Dermatology, 124(6), 869-871.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3377516/",
+  "matched_title": "The validity and practicality of sun-reactive skin types I through VI.",
+  "previous_url": "https://pubmed.ncbi.nlm.nih.gov/29642423/"
+ },
+ "vault-057-stress-hpa-axis": {
+  "status": "flagged",
+  "cited": "Kapoor, A., & Matthews, S. G. (2014). Stress and the hypothalamic-pituitary-adrenal axis in female reproductive health. Journal of Neuroendocrinology, 26(9), 560–572.",
+  "current_url": "https://pubmed.ncbi.nlm.nih.gov/42936501/",
+  "reason": "named study not found in PubMed / Open Library / NCBI Bookshelf with matching author, year and title"
+ },
+ "vault-058-preconception-follicular": {
+  "status": "matched",
+  "changed": false,
+  "cited": "Ben-Meir A, et al. Coenzyme Q10 restores oocyte mitochondrial function and fertility during reproductive aging. Aging Cell. 2015;14(5):887-895.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26111777/",
+  "matched_title": "Coenzyme Q10 restores oocyte mitochondrial function and fertility during reproductive aging.",
+  "previous_url": null
+ },
+ "vault-059-luteal-implantation": {
+  "status": "matched",
+  "changed": true,
+  "cited": "Csapo AI, Pulkkinen MO, Wiest WG. Effects of luteectomy and progesterone replacement therapy in early pregnancy patients. Am J Obstet Gynecol. 1973;115(6):759-765.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/4688578/",
+  "matched_title": "Effects of luteectomy and progesterone replacement therapy in early pregnant patients.",
+  "previous_url": "https://pubmed.ncbi.nlm.nih.gov/35197354/"
+ },
+ "vault-060-gestational-glucose": {
+  "status": "matched",
+  "changed": false,
+  "cited": "Catalano PM. Trying to understand gestational diabetes. Diabet Med. 2014;31(3):273-281.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24341419/",
+  "matched_title": "Trying to understand gestational diabetes.",
+  "previous_url": null
+ },
+ "vault-061-perinatal-circadian": {
+  "status": "matched",
+  "changed": false,
+  "cited": "Reiter RJ, Tan DX, Korkmaz A, Rosales-Corral SA. Melatonin and stable circadian rhythms optimize maternal, placental and fetal physiology. Hum Reprod Update. 2014;20(2):293-307.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24132226/",
+  "matched_title": "Melatonin and stable circadian rhythms optimize maternal, placental and fetal physiology.",
+  "previous_url": null
+ },
+ "vault-062-postpartum-mood": {
+  "status": "matched",
+  "changed": false,
+  "cited": "Schiller CE, Meltzer-Brody S, Rubinow DR. The role of reproductive hormones in postpartum depression. CNS Spectr. 2015;20(1):48-59.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25263255/",
+  "matched_title": "The role of reproductive hormones in postpartum depression.",
+  "previous_url": null
+ },
+ "vault-063-lactational-amenorrhea": {
+  "status": "matched",
+  "changed": false,
+  "cited": "McNeilly AS. Lactational control of reproduction. Reprod Fertil Dev. 2001;13(7-8):583-590.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11999309/",
+  "matched_title": "Lactational control of reproduction.",
+  "previous_url": null
+ },
+ "vault-064-postpartum-ovulation-return": {
+  "status": "matched",
+  "changed": false,
+  "cited": "Jackson E, Glasier A. Return of ovulation and menses in postpartum nonlactating women: a systematic review. Obstet Gynecol. 2011;117(3):657-662.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21343770/",
+  "matched_title": "Return of ovulation and menses in postpartum nonlactating women: a systematic review.",
+  "previous_url": null
+ },
+ "vault-065-postpartum-pelvic-floor": {
+  "status": "matched",
+  "changed": false,
+  "cited": "Woodley SJ, et al. Pelvic floor muscle training for preventing and treating urinary and faecal incontinence in antenatal and postnatal women. Cochrane Database Syst Rev. 2020;5:CD007471.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32378735/",
+  "matched_title": "Pelvic floor muscle training for preventing and treating urinary and faecal incontinence in antenatal and postnatal women.",
+  "previous_url": null
+ }
+}

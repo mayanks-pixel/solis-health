@@ -1,0 +1,166 @@
+{
+  "details": {
+    "brandt_daroff": {
+      "data": {
+        "category": "vestibular_recovery",
+        "description": "A gentle four-position habituation exercise designed by Drs. Brandt and Daroff to settle benign positional vertigo by repositioning displaced inner-ear crystals. Move into each position deliberately and stay until the inner-ear movement settles.",
+        "id": "brandt_daroff",
+        "rest_seconds": 30,
+        "steps": [
+          {
+            "body": "Sit tall on the edge of the bed. Rotate your chin 45 degrees to the left. Breathe.",
+            "duration": 30,
+            "n": 1,
+            "title": "Sit upright, chin to the LEFT"
+          },
+          {
+            "body": "Rapidly lower your torso down onto your right side, keeping the neck rotated so your gaze maps 45 degrees up toward the ceiling. Hold until the inner-ear movement ceases, up to 30 seconds.",
+            "duration": 30,
+            "n": 2,
+            "title": "Lower onto the RIGHT side"
+          },
+          {
+            "body": "Return cleanly to an upright sitting posture for 30 seconds.",
+            "duration": 30,
+            "n": 3,
+            "title": "Return upright"
+          },
+          {
+            "body": "Re-rotate your chin 45 degrees to the right. Quickly drop down onto your left side. Hold for 30 seconds.",
+            "duration": 30,
+            "n": 4,
+            "title": "Mirror to the LEFT side"
+          }
+        ],
+        "subtitle": "Inner-ear alignment · 4 phases · ≈ 2 minutes",
+        "title": "Brandt-Daroff Movement Sequence"
+      },
+      "status": 200
+    },
+    "half_somersault": {
+      "data": {
+        "category": "vestibular_recovery",
+        "description": "Dr. Carol Foster's half-somersault sequence is a gentle, gravity-assisted alternative to the Epley manoeuvre for benign positional vertigo. Move smoothly between positions and pause until any inner-ear movement settles.",
+        "id": "half_somersault",
+        "rest_seconds": 30,
+        "steps": [
+          {
+            "body": "Kneel comfortably on the floor or a large bed. Tilt your head straight upward until you are looking directly at the ceiling. Hold for 10 seconds.",
+            "duration": 10,
+            "n": 1,
+            "title": "Kneel and look up"
+          },
+          {
+            "body": "Lower your head toward the floor, tucking the chin deeply toward the chest so the back of your head rests gently toward the floor. Hold for 30 seconds.",
+            "duration": 30,
+            "n": 2,
+            "title": "Tuck the chin to the floor"
+          },
+          {
+            "body": "Slowly turn your head 45 degrees to face the elbow of the affected side (the side causing the dizziness), centering the elbow in your view. Hold for 30 seconds.",
+            "duration": 30,
+            "n": 3,
+            "title": "Turn 45° to the affected elbow"
+          },
+          {
+            "body": "Keeping the head turned 45 degrees to the side, quickly raise your head and upper body up to back-level — spine and head parallel to the floor. Hold for 30 seconds.",
+            "duration": 30,
+            "n": 4,
+            "title": "Raise to back-level"
+          },
+          {
+            "body": "Quickly bring the head and upper torso fully upright into a neutral kneeling position, maintaining the 45-degree head rotation until you are fully upright.",
+            "duration": 15,
+            "n": 5,
+            "title": "Return fully upright"
+          }
+        ],
+        "subtitle": "Foster manoeuvre · 5 phases · ≈ 2.5 minutes",
+        "title": "Half-Somersault Balance Sequence"
+      },
+      "status": 200
+    }
+  },
+  "list": {
+    "data": {
+      "protocols": [
+        {
+          "category": "vestibular_recovery",
+          "description": "A gentle four-position habituation exercise designed by Drs. Brandt and Daroff to settle benign positional vertigo by repositioning displaced inner-ear crystals. Move into each position deliberately and stay until the inner-ear movement settles.",
+          "id": "brandt_daroff",
+          "rest_seconds": 30,
+          "steps": [
+            {
+              "body": "Sit tall on the edge of the bed. Rotate your chin 45 degrees to the left. Breathe.",
+              "duration": 30,
+              "n": 1,
+              "title": "Sit upright, chin to the LEFT"
+            },
+            {
+              "body": "Rapidly lower your torso down onto your right side, keeping the neck rotated so your gaze maps 45 degrees up toward the ceiling. Hold until the inner-ear movement ceases, up to 30 seconds.",
+              "duration": 30,
+              "n": 2,
+              "title": "Lower onto the RIGHT side"
+            },
+            {
+              "body": "Return cleanly to an upright sitting posture for 30 seconds.",
+              "duration": 30,
+              "n": 3,
+              "title": "Return upright"
+            },
+            {
+              "body": "Re-rotate your chin 45 degrees to the right. Quickly drop down onto your left side. Hold for 30 seconds.",
+              "duration": 30,
+              "n": 4,
+              "title": "Mirror to the LEFT side"
+            }
+          ],
+          "subtitle": "Inner-ear alignment · 4 phases · ≈ 2 minutes",
+          "title": "Brandt-Daroff Movement Sequence"
+        },
+        {
+          "category": "vestibular_recovery",
+          "description": "Dr. Carol Foster's half-somersault sequence is a gentle, gravity-assisted alternative to the Epley manoeuvre for benign positional vertigo. Move smoothly between positions and pause until any inner-ear movement settles.",
+          "id": "half_somersault",
+          "rest_seconds": 30,
+          "steps": [
+            {
+              "body": "Kneel comfortably on the floor or a large bed. Tilt your head straight upward until you are looking directly at the ceiling. Hold for 10 seconds.",
+              "duration": 10,
+              "n": 1,
+              "title": "Kneel and look up"
+            },
+            {
+              "body": "Lower your head toward the floor, tucking the chin deeply toward the chest so the back of your head rests gently toward the floor. Hold for 30 seconds.",
+              "duration": 30,
+              "n": 2,
+              "title": "Tuck the chin to the floor"
+            },
+            {
+              "body": "Slowly turn your head 45 degrees to face the elbow of the affected side (the side causing the dizziness), centering the elbow in your view. Hold for 30 seconds.",
+              "duration": 30,
+              "n": 3,
+              "title": "Turn 45° to the affected elbow"
+            },
+            {
+              "body": "Keeping the head turned 45 degrees to the side, quickly raise your head and upper body up to back-level — spine and head parallel to the floor. Hold for 30 seconds.",
+              "duration": 30,
+              "n": 4,
+              "title": "Raise to back-level"
+            },
+            {
+              "body": "Quickly bring the head and upper torso fully upright into a neutral kneeling position, maintaining the 45-degree head rotation until you are fully upright.",
+              "duration": 15,
+              "n": 5,
+              "title": "Return fully upright"
+            }
+          ],
+          "subtitle": "Foster manoeuvre · 5 phases · ≈ 2.5 minutes",
+          "title": "Half-Somersault Balance Sequence"
+        }
+      ]
+    },
+    "status": 200
+  },
+  "missing": 404
+}

@@ -1,0 +1,2452 @@
+{
+  "card": {
+    "data": {
+      "block": 1,
+      "block_title": "Advanced Female Endocrinology & Cycle Health",
+      "category": "academic",
+      "fields": {
+        "Core Clinical/Traditional Philosophy": "\"Women are not small men.\" Exercise physiology, athletic performance, and metabolic recovery must be structurally tailored around the shifting hormonal realities of the menstrual cycle, perimenopause, and menopause, rather than relying on male-dominated clinical baselines.",
+        "Cross-Functional Links": "Direct biochemical connections to Block 14 (Sports Performance and Bioenergetics) and Block 8 (Metabolic Health and Energy Balance).",
+        "Key Mechanisms & Pathways": "High-hormone phase (luteal) vs. low-hormone phase (follicular) metabolic shifts. Progesterone-driven protein catabolism, estrogen-mediated glycogen sparing, central nervous system fatigue via elevated core temperature, and down-regulation of anabolic pathways during the luteal drop.",
+        "Studied Interventions": "Utilizing heavy resistance training and plyometrics during the low-hormone follicular phase to maximize neuromuscular power. Shifting to steady-state cardiovascular work and introducing targeted branched-chain amino acid (BCAA) supplementation pre-workout during the luteal phase to counter progesterone-induced muscle breakdown. Adding a studied amount of high-quality protein within 30 minutes post-exercise for optimal recovery."
+      },
+      "name": "Dr. Stacy Sims",
+      "pill": "academic",
+      "proof": {
+        "authors": "Sims ST, Heather AK",
+        "citation": "Sims ST, Heather AK. Myths and Methodologies: Reducing scientific design ambiguity in studies comparing sexes and/or menstrual cycle phases. Experimental physiology. 2018.",
+        "journal": "Experimental physiology",
+        "label": "Peer-Reviewed Research Reference",
+        "note": null,
+        "source_type": "Peer-Reviewed Journal Study",
+        "title": "Myths and Methodologies: Reducing scientific design ambiguity in studies comparing sexes and/or menstrual cycle phases.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30051938/",
+        "verified": true,
+        "year": "2018"
+      }
+    },
+    "status": 200
+  },
+  "find": {
+    "": {
+      "data": {
+        "detail": "q is required"
+      },
+      "status": 400
+    },
+    "Brighten": {
+      "data": {
+        "block": 1,
+        "block_title": "Advanced Female Endocrinology & Cycle Health",
+        "category": "academic",
+        "cross_links": "Direct biochemical connections to Block 7 (Advanced Gastroenterology and Microbiome) and Block 9 (Functional Medicine and Autoimmunity).",
+        "interventions": "Implementing target hepatic clearance protocols using cruciferous vegetable extracts (DIM and Calcium D-Glucarate) to support Phase II liver detoxification. Rebuilding the gut mucosal barrier with therapeutic zinc carnosine, L-glutamine, and targeted spore-based probiotics. Supplementing with methylated B-complex vitamins to restore depleted cellular cofactors.",
+        "mechanisms": "Hypothalamic-pituitary-ovary (HPO) axis suppression, hepatic sex hormone-binding globulin (SHBG) overproduction, intestinal dysbiosis, nutrient depletion (specifically vitamins B6, B12, folate, magnesium, and zinc), and temporary insulin resistance following synthetic hormone clearance.",
+        "name": "Dr. Jolene Brighten",
+        "philosophy": "Resolving \"Post-Birth Control Syndrome\" by proactively identifying and treating the systemic endocrine, metabolic, and neurological disruptions that occur following the discontinuation of hormonal contraceptives.",
+        "pill": "community",
+        "proof": {
+          "authors": "Jolene Brighten",
+          "citation": "Jolene Brighten. Beyond the Pill. HarperCollins and Blackstone Audio. 2019.",
+          "journal": "HarperCollins and Blackstone Audio",
+          "label": "Community & Educational Framework — Primary Resource Link",
+          "note": null,
+          "source_type": "Published Book / Primary Resource",
+          "title": "Beyond the Pill",
+          "url": "https://openlibrary.org/works/OL20152682W",
+          "verified": true,
+          "year": "2019"
+        }
+      },
+      "status": 200
+    },
+    "Dr. Nobody Atall": {
+      "data": {
+        "detail": "Authority not found"
+      },
+      "status": 404
+    },
+    "Dr. Sebi": {
+      "data": {
+        "detail": {
+          "code": "upgrade_required",
+          "message": "This authority is part of the Vault registry included with Resonance.",
+          "name": "Dr. Sebi"
+        }
+      },
+      "status": 402
+    },
+    "Jolene": {
+      "data": {
+        "block": 1,
+        "block_title": "Advanced Female Endocrinology & Cycle Health",
+        "category": "academic",
+        "cross_links": "Direct biochemical connections to Block 7 (Advanced Gastroenterology and Microbiome) and Block 9 (Functional Medicine and Autoimmunity).",
+        "interventions": "Implementing target hepatic clearance protocols using cruciferous vegetable extracts (DIM and Calcium D-Glucarate) to support Phase II liver detoxification. Rebuilding the gut mucosal barrier with therapeutic zinc carnosine, L-glutamine, and targeted spore-based probiotics. Supplementing with methylated B-complex vitamins to restore depleted cellular cofactors.",
+        "mechanisms": "Hypothalamic-pituitary-ovary (HPO) axis suppression, hepatic sex hormone-binding globulin (SHBG) overproduction, intestinal dysbiosis, nutrient depletion (specifically vitamins B6, B12, folate, magnesium, and zinc), and temporary insulin resistance following synthetic hormone clearance.",
+        "name": "Dr. Jolene Brighten",
+        "philosophy": "Resolving \"Post-Birth Control Syndrome\" by proactively identifying and treating the systemic endocrine, metabolic, and neurological disruptions that occur following the discontinuation of hormonal contraceptives.",
+        "pill": "community",
+        "proof": {
+          "authors": "Jolene Brighten",
+          "citation": "Jolene Brighten. Beyond the Pill. HarperCollins and Blackstone Audio. 2019.",
+          "journal": "HarperCollins and Blackstone Audio",
+          "label": "Community & Educational Framework — Primary Resource Link",
+          "note": null,
+          "source_type": "Published Book / Primary Resource",
+          "title": "Beyond the Pill",
+          "url": "https://openlibrary.org/works/OL20152682W",
+          "verified": true,
+          "year": "2019"
+        }
+      },
+      "status": 200
+    },
+    "Sebi": {
+      "data": {
+        "detail": {
+          "code": "upgrade_required",
+          "message": "This authority is part of the Vault registry included with Resonance.",
+          "name": "Dr. Sebi"
+        }
+      },
+      "status": 402
+    },
+    "Stacy Sims": {
+      "data": {
+        "block": 1,
+        "block_title": "Advanced Female Endocrinology & Cycle Health",
+        "category": "academic",
+        "cross_links": "Direct biochemical connections to Block 14 (Sports Performance and Bioenergetics) and Block 8 (Metabolic Health and Energy Balance).",
+        "interventions": "Utilizing heavy resistance training and plyometrics during the low-hormone follicular phase to maximize neuromuscular power. Shifting to steady-state cardiovascular work and introducing targeted branched-chain amino acid (BCAA) supplementation pre-workout during the luteal phase to counter progesterone-induced muscle breakdown. Adding a studied amount of high-quality protein within 30 minutes post-exercise for optimal recovery.",
+        "mechanisms": "High-hormone phase (luteal) vs. low-hormone phase (follicular) metabolic shifts. Progesterone-driven protein catabolism, estrogen-mediated glycogen sparing, central nervous system fatigue via elevated core temperature, and down-regulation of anabolic pathways during the luteal drop.",
+        "name": "Dr. Stacy Sims",
+        "philosophy": "\"Women are not small men.\" Exercise physiology, athletic performance, and metabolic recovery must be structurally tailored around the shifting hormonal realities of the menstrual cycle, perimenopause, and menopause, rather than relying on male-dominated clinical baselines.",
+        "pill": "academic",
+        "proof": {
+          "authors": "Sims ST, Heather AK",
+          "citation": "Sims ST, Heather AK. Myths and Methodologies: Reducing scientific design ambiguity in studies comparing sexes and/or menstrual cycle phases. Experimental physiology. 2018.",
+          "journal": "Experimental physiology",
+          "label": "Peer-Reviewed Research Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Myths and Methodologies: Reducing scientific design ambiguity in studies comparing sexes and/or menstrual cycle phases.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30051938/",
+          "verified": true,
+          "year": "2018"
+        }
+      },
+      "status": 200
+    },
+    "stacy sims": {
+      "data": {
+        "block": 1,
+        "block_title": "Advanced Female Endocrinology & Cycle Health",
+        "category": "academic",
+        "cross_links": "Direct biochemical connections to Block 14 (Sports Performance and Bioenergetics) and Block 8 (Metabolic Health and Energy Balance).",
+        "interventions": "Utilizing heavy resistance training and plyometrics during the low-hormone follicular phase to maximize neuromuscular power. Shifting to steady-state cardiovascular work and introducing targeted branched-chain amino acid (BCAA) supplementation pre-workout during the luteal phase to counter progesterone-induced muscle breakdown. Adding a studied amount of high-quality protein within 30 minutes post-exercise for optimal recovery.",
+        "mechanisms": "High-hormone phase (luteal) vs. low-hormone phase (follicular) metabolic shifts. Progesterone-driven protein catabolism, estrogen-mediated glycogen sparing, central nervous system fatigue via elevated core temperature, and down-regulation of anabolic pathways during the luteal drop.",
+        "name": "Dr. Stacy Sims",
+        "philosophy": "\"Women are not small men.\" Exercise physiology, athletic performance, and metabolic recovery must be structurally tailored around the shifting hormonal realities of the menstrual cycle, perimenopause, and menopause, rather than relying on male-dominated clinical baselines.",
+        "pill": "academic",
+        "proof": {
+          "authors": "Sims ST, Heather AK",
+          "citation": "Sims ST, Heather AK. Myths and Methodologies: Reducing scientific design ambiguity in studies comparing sexes and/or menstrual cycle phases. Experimental physiology. 2018.",
+          "journal": "Experimental physiology",
+          "label": "Peer-Reviewed Research Reference",
+          "note": null,
+          "source_type": "Peer-Reviewed Journal Study",
+          "title": "Myths and Methodologies: Reducing scientific design ambiguity in studies comparing sexes and/or menstrual cycle phases.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30051938/",
+          "verified": true,
+          "year": "2018"
+        }
+      },
+      "status": 200
+    }
+  },
+  "list": {
+    "accessible": 45,
+    "count": 45,
+    "locked": 406,
+    "matched": 45,
+    "total": 451
+  },
+  "search_locked": {
+    "Sims": {
+      "locked_matched": 0,
+      "locked_matches": [],
+      "matched": 1
+    },
+    "fertility": {
+      "locked_matched": 7,
+      "locked_matches": [
+        {
+          "block": 11,
+          "block_title": "Environmental Medicine, Toxicology, and Science Policy",
+          "name": "Dr. Shanna Swan",
+          "pill": "clinical"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Camran Nezhat (Endometriosis)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Mauricio Abrão (Endometriosis)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Hugh Taylor (Endometriosis)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Kimberly Kho (Adenomyosis)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Keith Isaacson (Adenomyosis)",
+          "pill": "academic"
+        },
+        {
+          "block": 22,
+          "block_title": "Cognitive AI Synthesis & Advanced Multi-Omics",
+          "name": "Dr. Erina Kuranaga (Oocyte-Soma Microtubule Communication Focus)",
+          "pill": "academic"
+        }
+      ],
+      "matched": 13
+    },
+    "gut": {
+      "locked_matched": 61,
+      "locked_matches": [
+        {
+          "block": 5,
+          "block_title": "Neuroplasticity, Neurobiology, and Nutritional Psychiatry",
+          "name": "Dr. Dale Bredesen",
+          "pill": "academic"
+        },
+        {
+          "block": 5,
+          "block_title": "Neuroplasticity, Neurobiology, and Nutritional Psychiatry",
+          "name": "Dr. David Perlmutter",
+          "pill": "academic"
+        },
+        {
+          "block": 5,
+          "block_title": "Neuroplasticity, Neurobiology, and Nutritional Psychiatry",
+          "name": "Dr. Uma Naidoo",
+          "pill": "academic"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Frank Scheer",
+          "pill": "lunar"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Alessio Fasano",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Emeran Mayer",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Timothy Spector",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Megan Rossi",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Natasha Campbell-McBride",
+          "pill": "community"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Michael Ruscio",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Robynne Chutkan",
+          "pill": "community"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Gerard Mullin",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Marvin Singh",
+          "pill": "community"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. David Jenkins",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Suzanne Devkota",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Justin Sonnenburg",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Erica Sonnenburg",
+          "pill": "clinical"
+        },
+        {
+          "block": 7,
+          "block_title": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+          "name": "Dr. Sarkis Mazmanian",
+          "pill": "clinical"
+        },
+        {
+          "block": 8,
+          "block_title": "Metabolic Health, Neuroendocrinology, and Nutrition Science",
+          "name": "Dr. Christopher Gardner",
+          "pill": "clinical"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Alejandro Junger",
+          "pill": "community"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Mark Hyman",
+          "pill": "community"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Josh Axe",
+          "pill": "community"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Amy Myers",
+          "pill": "clinical"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Susan Blum",
+          "pill": "clinical"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Will Cole",
+          "pill": "community"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Datis Kharrazian",
+          "pill": "clinical"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Leo Galland",
+          "pill": "clinical"
+        },
+        {
+          "block": 10,
+          "block_title": "Preventative Cardiology and Endothelial Mechanics",
+          "name": "Dr. William Davis",
+          "pill": "academic"
+        },
+        {
+          "block": 11,
+          "block_title": "Environmental Medicine, Toxicology, and Science Policy",
+          "name": "Dr. Stephanie Seneff",
+          "pill": "clinical"
+        },
+        {
+          "block": 12,
+          "block_title": "Lifestyle Medicine, Behaviour Change, and Public Health",
+          "name": "Dr. Rupy Aujla",
+          "pill": "community"
+        },
+        {
+          "block": 13,
+          "block_title": "Precision Endocrinology, Thyroidology, and Bone Metabolism",
+          "name": "Dr. Izabella Wentz",
+          "pill": "community"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Whitney Bowe",
+          "pill": "academic"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Paul Jarrod Frank",
+          "pill": "academic"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Trevor Cates",
+          "pill": "community"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Keira Barr",
+          "pill": "community"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Alan Dattner",
+          "pill": "academic"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Peter Lio",
+          "pill": "academic"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Nigma Talib",
+          "pill": "community"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Raja Sivamani",
+          "pill": "academic"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Jessica Wu",
+          "pill": "community"
+        },
+        {
+          "block": 15,
+          "block_title": "Dermatological Science and the Skin-Gut-Brain Axis",
+          "name": "Dr. Richard Gallo",
+          "pill": "academic"
+        },
+        {
+          "block": 16,
+          "block_title": "Mind-Body Medicine and Holistic Psychology",
+          "name": "Dr. Mary Bove",
+          "pill": "traditional"
+        },
+        {
+          "block": 16,
+          "block_title": "Mind-Body Medicine and Holistic Psychology",
+          "name": "Dr. Steven Lin",
+          "pill": "community"
+        },
+        {
+          "block": 17,
+          "block_title": "Traditional Community Advocates & Experiential Ancestral Systems",
+          "name": "Dr. Ann Wigmore",
+          "pill": "traditional"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Katie Edmonds (Endometriosis)",
+          "pill": "community"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Martin Blaser (H. Pylori)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Thomas Borody (H. Pylori)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Amy Myers (H. Pylori)",
+          "pill": "community"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Michael Ruscio (H. Pylori)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Josh Axe (H. Pylori)",
+          "pill": "community"
+        }
+      ],
+      "matched": 7
+    },
+    "hot flashes": {
+      "locked_matched": 0,
+      "locked_matches": [],
+      "matched": 2
+    },
+    "pcos": {
+      "locked_matched": 2,
+      "locked_matches": [
+        {
+          "block": 8,
+          "block_title": "Metabolic Health, Neuroendocrinology, and Nutrition Science",
+          "name": "Dr. Casey Means",
+          "pill": "clinical"
+        },
+        {
+          "block": 22,
+          "block_title": "Cognitive AI Synthesis & Advanced Multi-Omics",
+          "name": "Prof. Elisabet Stener-Victorin (Epigenetic Transgenerational Metabolism Focus)",
+          "pill": "academic"
+        }
+      ],
+      "matched": 3
+    },
+    "problems with my eggs": {
+      "locked_matched": 0,
+      "locked_matches": [],
+      "matched": 0
+    },
+    "sleep": {
+      "locked_matched": 41,
+      "locked_matches": [
+        {
+          "block": 4,
+          "block_title": "Cellular Longevity, Epigenetics, and Genetics",
+          "name": "Dr. Elizabeth Blackburn",
+          "pill": "academic"
+        },
+        {
+          "block": 4,
+          "block_title": "Cellular Longevity, Epigenetics, and Genetics",
+          "name": "Dr. Morgan Levine",
+          "pill": "academic"
+        },
+        {
+          "block": 5,
+          "block_title": "Neuroplasticity, Neurobiology, and Nutritional Psychiatry",
+          "name": "Dr. Dale Bredesen",
+          "pill": "academic"
+        },
+        {
+          "block": 5,
+          "block_title": "Neuroplasticity, Neurobiology, and Nutritional Psychiatry",
+          "name": "Dr. Louisa Nicola",
+          "pill": "academic"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Satchin Panda",
+          "pill": "community"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Matthew Walker",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Michael Breus",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Sairam Parthasarathy",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Sara Mednick",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Charles Czeisler",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Till Roenneberg",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Courtney Peterson",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Kenneth Wright",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Phyllis Zee",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Thomas Wehr",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Frank Scheer",
+          "pill": "lunar"
+        },
+        {
+          "block": 6,
+          "block_title": "Chronobiology, Circadian Biology, and Sleep Architecture",
+          "name": "Dr. Elizabeth Klerman",
+          "pill": "lunar"
+        },
+        {
+          "block": 9,
+          "block_title": "Functional Medicine, Immunology, and Autoimmunity",
+          "name": "Dr. Frank Lipman",
+          "pill": "community"
+        },
+        {
+          "block": 11,
+          "block_title": "Environmental Medicine, Toxicology, and Science Policy",
+          "name": "Dr. Mary Rice",
+          "pill": "clinical"
+        },
+        {
+          "block": 12,
+          "block_title": "Lifestyle Medicine, Behaviour Change, and Public Health",
+          "name": "Dr. Rangan Chatterjee",
+          "pill": "community"
+        },
+        {
+          "block": 12,
+          "block_title": "Lifestyle Medicine, Behaviour Change, and Public Health",
+          "name": "Dr. Padmaja Patel",
+          "pill": "clinical"
+        },
+        {
+          "block": 13,
+          "block_title": "Precision Endocrinology, Thyroidology, and Bone Metabolism",
+          "name": "Dr. Alan Christianson",
+          "pill": "community"
+        },
+        {
+          "block": 14,
+          "block_title": "Sports Endocrinology, Human Performance, and Bioenergetics",
+          "name": "Dr. Luc Van Loon",
+          "pill": "academic"
+        },
+        {
+          "block": 14,
+          "block_title": "Sports Endocrinology, Human Performance, and Bioenergetics",
+          "name": "Dr. John Hawley",
+          "pill": "academic"
+        },
+        {
+          "block": 14,
+          "block_title": "Sports Endocrinology, Human Performance, and Bioenergetics",
+          "name": "Dr. Libby Weaver",
+          "pill": "community"
+        },
+        {
+          "block": 16,
+          "block_title": "Mind-Body Medicine and Holistic Psychology",
+          "name": "Dr. Mary Bove",
+          "pill": "traditional"
+        },
+        {
+          "block": 16,
+          "block_title": "Mind-Body Medicine and Holistic Psychology",
+          "name": "Dr. Steven Lin",
+          "pill": "community"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Professor Andrew Horne (Endometriosis)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Aviva Romm (Adenomyosis Focus)",
+          "pill": "community"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Joseph Furman (Vestibular)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Jeffrey Goldberger (Autonomic)",
+          "pill": "academic"
+        },
+        {
+          "block": 18,
+          "block_title": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+          "name": "Dr. Mitchell Miglis (Autonomic)",
+          "pill": "academic"
+        },
+        {
+          "block": 19,
+          "block_title": "Biomechanical Posture & Pelvic Integration",
+          "name": "Liz Koch (Core Somatic Focus)",
+          "pill": "community"
+        },
+        {
+          "block": 19,
+          "block_title": "Biomechanical Posture & Pelvic Integration",
+          "name": "Carolyn Vandyken (Pelvic Bio-Behavioral Focus)",
+          "pill": "academic"
+        },
+        {
+          "block": 20,
+          "block_title": "Somatic Trauma & The Neuro-Visceral Emotional Axis",
+          "name": "Dr. Bessel van der Kolk (Somatic Memory Focus)",
+          "pill": "community"
+        },
+        {
+          "block": 20,
+          "block_title": "Somatic Trauma & The Neuro-Visceral Emotional Axis",
+          "name": "Dr. Bruce Lipton (Epigenetic Somatics Focus)",
+          "pill": "community"
+        },
+        {
+          "block": 20,
+          "block_title": "Somatic Trauma & The Neuro-Visceral Emotional Axis",
+          "name": "Dr. Rick Hanson (Wiring Happiness Focus)",
+          "pill": "community"
+        },
+        {
+          "block": 20,
+          "block_title": "Somatic Trauma & The Neuro-Visceral Emotional Axis",
+          "name": "Dr. Bessel van der Kolk (Sensory-Motor Rescripting Focus)",
+          "pill": "community"
+        },
+        {
+          "block": 21,
+          "block_title": "Vaginal Mucosal Immunology & Micro-Ecosystems",
+          "name": "Dr. Sten Vermund (Global Health Epidemiology Focus)",
+          "pill": "academic"
+        },
+        {
+          "block": 21,
+          "block_title": "Vaginal Mucosal Immunology & Micro-Ecosystems",
+          "name": "Dr. Deborah Anderson (Mucosal Virology Focus)",
+          "pill": "academic"
+        },
+        {
+          "block": 22,
+          "block_title": "Cognitive AI Synthesis & Advanced Multi-Omics",
+          "name": "Dr. Alain Stintzi (Butyrate Clinical Application Focus)",
+          "pill": "academic"
+        }
+      ],
+      "matched": 4
+    },
+    "zzzz": {
+      "locked_matched": 0,
+      "locked_matches": [],
+      "matched": 0
+    }
+  },
+  "topic": {
+    "cortisol,stress": {
+      "data": {
+        "count": 18,
+        "items": [
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 5 (Neurobiology) and Block 14 (Sports Endocrinology and Performance).",
+            "interventions": "Clinical monitoring of basal body temperature charts to verify true luteal phase duration (aiming for a stable 10-14 days). Therapeutic use of bioidentical micronized progesterone (a studied amount at bedtime) to resolve luteal phase deficiencies, lower systemic night-time cortisol, and reduce cardiovascular flushing.",
+            "mechanisms": "Progesterone-mediated osteoblast differentiation (bone formation), counter-regulation of estrogen-driven cellular proliferation in breast and uterine tissue, and GABA-A receptor modulation in the central nervous system.",
+            "name": "Dr. Jerilynn Prior",
+            "philosophy": "Ovulation and progesterone production are non-negotiable health requirements for long-term systemic inflammation reduction, bone density preservation, and cardiovascular health throughout a woman's reproductive life.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Van Patten CL, Olivotto IA, Chambers GK, Gelmon KA, Hislop TG, Templeton E, Prior JC, et al.",
+              "citation": "Van Patten CL, Olivotto IA, Chambers GK, Gelmon KA, Hislop TG, Templeton E, Prior JC, et al. Effect of soy phytoestrogens on hot flashes in postmenopausal women with breast cancer: a randomized, controlled clinical trial. Journal of clinical oncology : official journal of the American Society of Clinical Oncology. 2002.",
+              "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Effect of soy phytoestrogens on hot flashes in postmenopausal women with breast cancer: a randomized, controlled clinical trial.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/11896091/",
+              "verified": true,
+              "year": "2002"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 8 (Metabolic Health) and Block 13 (Precision Endocrinology).",
+            "interventions": "Restricting fasting protocols strictly to the low-hormone follicular phase (days 1-10 of the cycle). Completely avoiding extended fasting windows (keeping to a conservative 12-14 hour structural break) during the one week prior to menstruation (luteal phase) to preserve the nutrients and energy needed for progesterone production. Maintaining high micronutrient and protein density during eating windows.",
+            "mechanisms": "Kisspeptin neuron sensitivity to caloric deprivation, upregulation of reverse T3 (rT3) during prolonged stress, down-regulation of gonadotropin-releasing hormone (GnRH), and cortisol-mediated suppression of progesterone synthesis.",
+            "name": "Dr. Cynthia Thurlow",
+            "philosophy": "Intermittent fasting protocols cannot be applied uniformly across genders. Fasting windows must be dynamically modified to protect the sensitive female hypothalamic-pituitary-gonadal (HPG) axis and thyroid function.",
+            "pill": "community",
+            "proof": {
+              "authors": "Cynthia Thurlow",
+              "citation": "Cynthia Thurlow. Intermittent Fasting Transformation. Avery. 2022.",
+              "journal": "Avery",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Intermittent Fasting Transformation",
+              "url": "https://openlibrary.org/works/OL26599626W",
+              "verified": true,
+              "year": "2022"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 9 (Functional Medicine) and Block 16 (Mind-Body Medicine).",
+            "interventions": "Consuming high-alkaline green vegetables and mineral infusions to optimize urine pH before introducing low-carbohydrate ketogenic macronutrient ratios. Utilizing targeted botanicals like Maca to support adrenal health and stabilize DHEA levels. Prioritizing daily connection and touch practices to systematically drive oxytocin production, helping to counter the cortisol patterns that disrupt midlife sleep and metabolism.",
+            "mechanisms": "Cortisol-induced progesterone depletion (\"progesterone steal\"), oxytocin-mediated down-regulation of the sympathetic nervous system, cellular acidosis driven by metabolic stress, and its subsequent impact on insulin efficiency.",
+            "name": "Dr. Anna Cabeca",
+            "philosophy": "Managing the major transitions of perimenopause and menopause requires pairing an alkaline-rich, low-glycemic nutritional framework with conscious stress management to balance the opposing relationship between cortisol and oxytocin.",
+            "pill": "community",
+            "proof": {
+              "authors": "Anna Cabeca",
+              "citation": "Anna Cabeca. Keto-Green 16. Random House Publishing Group. 2020.",
+              "journal": "Random House Publishing Group",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Keto-Green 16",
+              "url": "https://openlibrary.org/works/OL20758346W",
+              "verified": true,
+              "year": "2020"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 8 (Metabolic Health) and Block 14 (Sports Endocrinology).",
+            "interventions": "Utilizing fasting windows of 13-15+ hours and low-carbohydrate ketogenic targets during days 1-12 of the cycle (when estrogen is dominant and building). Completely breaking all fasting practices on Day 13-15 (ovulation) and from Day 21 through menstruation (luteal phase), shifting food intake to clean complex carbohydrates (squashes, root vegetables) to supply the raw building blocks required for progesterone synthesis.",
+            "mechanisms": "Estrogen's compatibility with low insulin states and cortisol output vs. progesterone's requirement for higher insulin availability (carbohydrate building blocks) and low-stress, low-cortisol conditions.",
+            "name": "Dr. Mindy Pelz",
+            "philosophy": "Structurally syncing intermittent fasting durations, carbohydrate profiles, and protein loads to the shifting weekly demands of estrogen and progesterone across the menstrual cycle.",
+            "pill": "community",
+            "proof": {
+              "authors": "Mindy Pelz",
+              "citation": "Mindy Pelz. Fast Like a Girl. Hay House, Incorporated. 2022.",
+              "journal": "Hay House, Incorporated",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Fast Like a Girl",
+              "url": "https://openlibrary.org/works/OL27813045W",
+              "verified": true,
+              "year": "2022"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 16 (Mind-Body Medicine) and Block 9 (Functional Medicine).",
+            "interventions": "Integrating somatic stress-release exercises, journal processing, and pelvic mindfulness practices into daily routines to actively lower sympathetic dominance. Using whole-food, plant-enriched nutritional frameworks to improve vascular elasticity and support natural pelvic circulatory flow. Encouraging active documentation of the cycle to identify recurring emotional and physical patterns.",
+            "mechanisms": "Autonomic nervous system regulation of pelvic blood flow, nitric oxide release in reproductive tissues, the impact of emotional trauma on HPA-axis setpoints, and thyroid-ovarian interaction loops.",
+            "name": "Dr. Christiane Northrup",
+            "philosophy": "A foundational pioneer of the mind-body hormone connection, asserting that emotional well-being, intuition, and processing life transitions are physically mirrored in the neuroendocrine networks of the female pelvic floor and reproductive organs.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Northrup C",
+              "citation": "Northrup C. Christiane Northrup, MD: a pioneer in the field of women's health. Alternative therapies in health and medicine. 2007.",
+              "journal": "Alternative therapies in health and medicine",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Christiane Northrup, MD: a pioneer in the field of women's health.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/17515026/",
+              "verified": true,
+              "year": "2007"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 11 (Environmental Medicine and Toxicology) and Block 16 (Mind-Body Medicine).",
+            "interventions": "Systematically replacing plastic food storage containers and toxic household cleaners with glass alternative structures to eliminate daily BPA and phthalate loading. Using targeted volatile organic compounds from pure plant extracts (essential oil chemistry like lavender or clary sage) to stimulate the limbic system, lower heart rate variability, and naturally reduce immediate cortisol production.",
+            "mechanisms": "Xenoestrogen competitive binding at receptor sites, hepatic congestion limiting hormone clearance, olfactory pathway activation of the limbic system, and sympathetic nervous system overdrive.",
+            "name": "Dr. Mariza Snyder",
+            "philosophy": "Protecting perimenopausal and menopausal women from hormone disruption by implementing low-tox lifestyle protocols and utilizing concentrated botanical chemistry to balance the neuroendocrine network.",
+            "pill": "community",
+            "proof": {
+              "authors": "Mariza Snyder",
+              "citation": "Mariza Snyder. Essential Oils Menopause Solution. Rodale Press, Incorporated. 2021.",
+              "journal": "Rodale Press, Incorporated",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Essential Oils Menopause Solution",
+              "url": "https://openlibrary.org/works/OL26336501W",
+              "verified": true,
+              "year": "2021"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 13 (Precision Endocrinology) and Block 9 (Functional Medicine).",
+            "interventions": "Modifying workout intensities to completely avoid overtraining syndromes that spike evening cortisol and suppress thyroid function. Implementing a individualized carbohydrate tolerance test to find the exact daily intake that supports energy without triggering insulin-driven ovarian androgen surges. Utilizing targeted botanicals like Licorice and Ashwagandha to balance unstable cortisol curves.",
+            "mechanisms": "Cortisol-mediated down-regulation of the conversion of thyroxine (T4) to triiodothyronine (T3), insulin-induced elevation of free testosterone, and sympathetic nervous system depletion of progesterone.",
+            "name": "Dr. Brooke Kalanick",
+            "philosophy": "Naturopathic endocrinology focused on treating overlapping hormonal issues (such as simultaneous thyroid stagnation, adrenal fatigue, and PCOS) by fixing the foundational HPA-axis first.",
+            "pill": "community",
+            "proof": {
+              "authors": "Dowdell, Joe, Kalanick, Brooke",
+              "citation": "Dowdell, Joe, Kalanick, Brooke. Ultimate You. Rodale Books. 2010.",
+              "journal": "Rodale Books",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Ultimate You",
+              "url": "https://openlibrary.org/works/OL31551925W",
+              "verified": true,
+              "year": "2010"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 13 (Precision Endocrinology) and Block 9 (Functional Medicine).",
+            "interventions": "Mapping specific symptom patterns and lab biomarkers into personalized hormone profiles. Utilizing targeted, bioidentical hormone replacement therapy when clinically needed, always combining it with foundational lifestyle shifts, liver clearance protocols, and stress reduction strategies to support long-term safety.",
+            "mechanisms": "The balance between estrogen and progesterone, thyroid hormone conversion efficiency, cortisol synthesis rhythms across the HPA axis, and androgen processing pathways.",
+            "name": "Dr. Shawn Tassone",
+            "philosophy": "Medical informatics paired with integrative gynecology, mapping women's unique hormonal imbalances into distinct, recognizable profiles to customize medical, botanical, and lifestyle therapies.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Schuler CB, Sayre AB, Zakaria L, Tassone S, Rinehart A, Harris R",
+              "citation": "Schuler CB, Sayre AB, Zakaria L, Tassone S, Rinehart A, Harris R. Energy Allocation Resilience and Endocrine Integration. International journal of molecular sciences. 2026.",
+              "journal": "International journal of molecular sciences",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Energy Allocation Resilience and Endocrine Integration.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41683768/",
+              "verified": true,
+              "year": "2026"
+            }
+          },
+          {
+            "block": 2,
+            "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+            "category": "academic",
+            "cross_links": "Connects to Block 1 (Female Cycle Health) and Block 11 (Environmental Medicine and Toxicology).",
+            "interventions": "Implementing a strict 120-day pre-conception chronobiological reset, removing microplastics and endocrine-disrupting plastics, and ensuring optimal trace mineral and antioxidant levels to prevent oxidative stress in early follicular development.",
+            "mechanisms": "Primordial follicle maturation pathways, methylation of fetal DNA, mitochondrial energy production within the oocyte, and maternal cortisol suppression of embryonic implantation factors.",
+            "name": "Dr. Cleopatra Abdou (Kamperveen)",
+            "philosophy": "The \"Primesemester\" method — ovarian egg quality and sperm epigenetic expression are highly modifiable in the 120 days leading up to conception through targeted cellular nutrition and stress management.",
+            "pill": "clinical",
+            "proof": {
+              "authors": "Abdou CM",
+              "citation": "Abdou CM. Age-Based Reproductive Healthcare Stereotype Threat (HCST) as a Stressor Affecting Prenatal Mental Health in Pregnant Women of Advanced Maternal Age: Measurement, Process, Outcomes, and Interactions with Ethnicity/Race, SES, and Other Social Identities. Current epidemiology reports. 2017.",
+              "journal": "Current epidemiology reports",
+              "label": "Peer-Reviewed Clinical Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Age-Based Reproductive Healthcare Stereotype Threat (HCST) as a Stressor Affecting Prenatal Mental Health in Pregnant Women of Advanced Maternal Age: Measurement, Process, Outcomes, and Interactions with Ethnicity/Race, SES, and Other Social Identities.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30345220/",
+              "verified": true,
+              "year": "2017"
+            }
+          },
+          {
+            "block": 2,
+            "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+            "category": "academic",
+            "cross_links": "Connects to Block 8 (Metabolic Health) and Block 4 (Cellular Longevity).",
+            "interventions": "Focusing on high-dose targeted antioxidant therapy (including CoQ10 and Lycopene) to systematically lower sperm DNA fragmentation scores. Implementing lifestyle interventions to lower scrotal temperature (avoiding laptops, saunas, and restrictive clothing) and treating clinical varicoceles to restore endogenous testosterone-to-estrogen balance.",
+            "mechanisms": "Sperm DNA fragmentation index (DFI), testicular oxidative stress, blood-testis barrier dynamics, and the impact of systemic metabolic syndrome on spermatogenesis.",
+            "name": "Dr. Paul Turek",
+            "philosophy": "Modern male fertility is a critical indicator of systemic male longevity and metabolic stability, requiring specialized microsurgical and evidence-based lifestyle approaches to optimize sperm DNA integrity.",
+            "pill": "clinical",
+            "proof": {
+              "authors": "Meng MV, Greene KL, Turek PJ",
+              "citation": "Meng MV, Greene KL, Turek PJ. Surgery or assisted reproduction? A decision analysis of treatment costs in male infertility. The Journal of urology. 2005.",
+              "journal": "The Journal of urology",
+              "label": "Peer-Reviewed Clinical Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Surgery or assisted reproduction? A decision analysis of treatment costs in male infertility.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/16217347/",
+              "verified": true,
+              "year": "2005"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 1 (Female Cycle Health) and Block 13 (Precision Endocrinology).",
+            "interventions": "Implementing personalized stress-mitigation protocols alongside targeted whole-food nutrition. Using bioidentical progesterone therapies when necessary, paired with traditional adaptogenic herbs to naturally support the adrenal glands and restore standard ovulatory cycles.",
+            "mechanisms": "Cortisol-DHEA balance, bioidentical progesterone support, and the down-regulation of stress-induced sympathetic nervous system cascades.",
+            "name": "Dr. Sarika Arora",
+            "philosophy": "Merging modern functional medicine with traditional holistic healing systems to restore HPA-axis health and manage complex hormonal transitions without early reliance on synthetic pharmaceuticals.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Arora S, Anubhuti",
+              "citation": "Arora S, Anubhuti. Role of neuropeptides in appetite regulation and obesity--a review. Neuropeptides. 2006.",
+              "journal": "Neuropeptides",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Role of neuropeptides in appetite regulation and obesity--a review.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/16935329/",
+              "verified": true,
+              "year": "2006"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 1 (Female Cycle Health) and Block 9 (Functional Medicine and Immunology).",
+            "interventions": "Implementing evidence-based botanical protocols using Black Cohosh or Chasteberry for cycle and menopausal symptoms, ensuring no negative drug-herb interactions occur. Utilizing traditional botanical teas and extracts to gently regulate sleep architecture and manage chronic low-grade stress pathways.",
+            "mechanisms": "Hepatic Phase I/II enzyme interactions with botanical compounds, central nervous system calming via GABA-ergic herbs, and immunomodulatory pathways of plant polysaccharides.",
+            "name": "Dr. Tieraona Low Dog",
+            "philosophy": "Blending the deep wisdom of Native American herbalism and traditional botanical practices with modern, peer-reviewed clinical safety data to deliver effective integrative care for women's lifecycle phases.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Dog TL, Marles R, Mahady G, Gardiner P, Ko R, Barnes J, Sarma ND, et al.",
+              "citation": "Dog TL, Marles R, Mahady G, Gardiner P, Ko R, Barnes J, Sarma ND, et al. Assessing safety of herbal products for menopausal complaints: an international perspective. Maturitas. 2010.",
+              "journal": "Maturitas",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Assessing safety of herbal products for menopausal complaints: an international perspective.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/20451336/",
+              "verified": true,
+              "year": "2010"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 2 (Reproductive Health and Fertility) and Block 15 (Dermatological and Tissue Science).",
+            "interventions": "Utilizing precise acupuncture protocols to selectively increase blood flow to the uterine arteries during the follicular phase. Focusing on targeted traditional Chinese warming herbal formulas, and enforcing structural lifestyle habits that protect the body from internal dampness and cold stress.",
+            "mechanisms": "Pelvic artery blood flow index, endometrial thickness regulation via qi and blood movement, and the reduction of sympathetic-driven uterine arterial spasms.",
+            "name": "Dr. Angela Wu",
+            "philosophy": "Optimizing female fertility and reproductive cellular health using Traditional Chinese Medicine, centering on pulse diagnosis, meridian therapy, and maximizing vital energy flow to the pelvic organs.",
+            "pill": "community",
+            "proof": {
+              "authors": "Angela C. Wu",
+              "citation": "Angela C. Wu. Fertility wisdom. Rodale Books. 2006.",
+              "journal": "Rodale Books",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Fertility wisdom",
+              "url": "https://openlibrary.org/works/OL16611818W",
+              "verified": true,
+              "year": "2006"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 1 (Female Cycle Health) and Block 16 (Mind-Body Medicine).",
+            "interventions": "Restructuring the daily schedule to prioritize yin-building activities (rest, quiet, steady pacing) over yang-dominant stress patterns. Implementing gentle, whole-food dietary parameters that support liver function and avoid overloading the nervous system with caffeine and refined sugars.",
+            "mechanisms": "The HPA and HPG axes interaction loop, stress-induced autonomic dysregulation, liver qi stagnation affecting estrogen clearance, and thyroid hormone preservation.",
+            "name": "Dr. Claudia Welch",
+            "philosophy": "Hormonal balance achieved by understanding how modern biochemical stress pathways (cortisol, adrenaline) directly impact and deplete Eastern energetic matrices (Yin, Yang, Prana).",
+            "pill": "community",
+            "proof": {
+              "authors": "Claudia Welch",
+              "citation": "Claudia Welch. Balance Your Hormones, Balance Your Life. Hachette Books. 2011.",
+              "journal": "Hachette Books",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Balance Your Hormones, Balance Your Life",
+              "url": "https://openlibrary.org/works/OL27073514W",
+              "verified": true,
+              "year": "2011"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 15 (Dermatological Science) and Block 7 (Advanced Gastroenterology).",
+            "interventions": "Utilizing clinical-grade, pure botanical oil extracts containing neem, turmeric, and sandalwood to regulate topical inflammation. Implementing specific internal detoxification diets to clear the intestinal lining, which directly reduces toxic load formatting on the facial skin matrix.",
+            "mechanisms": "Sebaceous gland inflammation via excess blood toxins (Rakta), collagen matrix degradation driven by elevated stress hormones, and the gut-skin axis.",
+            "name": "Dr. Pratima Raichur",
+            "philosophy": "Ayurvedic botanical chemistry applied to skin and cellular aging, identifying chronic internal inflammation, gut stagnation, and hormonal shifts as the root causes of all outer tissue changes.",
+            "pill": "community",
+            "proof": {
+              "authors": "Pratima Raichur",
+              "citation": "Pratima Raichur. Absolute beauty. Bantam Books. 1997.",
+              "journal": "Bantam Books",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Absolute beauty",
+              "url": "https://openlibrary.org/works/OL2622964W",
+              "verified": true,
+              "year": "1997"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 6 (Chronobiology) and Block 16 (Mind-Body Medicine).",
+            "interventions": "Focusing on structured, clinically validated pranayama and mindfulness sequences to immediately lower a patient's acute stress response. Interlocking these mind-body habits with conventional internal medicine diagnostics to track reductions in inflammatory biomarkers over time.",
+            "mechanisms": "Vagal nerve stimulation index, sympathetic suppression, downregulation of salivary cortisol levels, and the stabilization of inflammatory interleukins via somatic regulation.",
+            "name": "Dr. Chiti Parikh",
+            "philosophy": "Co-founding elite hospital integrative health systems to translate ancient mind-body chronobiology, traditional meditation, and holistic breathing into verifiable vagus nerve and neuroendocrine data.",
+            "pill": "community",
+            "proof": {
+              "authors": "Chiti Parikh",
+              "citation": "Chiti Parikh. Intentional Health. Hay House UK, Limited. 2024.",
+              "journal": "Hay House UK, Limited",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Intentional Health",
+              "url": "https://openlibrary.org/works/OL37564016W",
+              "verified": true,
+              "year": "2024"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 2 (Reproductive Health and Fertility) and Block 16 (Mind-Body Medicine).",
+            "interventions": "Restructuring the birthing environment to minimize unnecessary medical stress triggers, maximizing the mother's natural oxytocin output. Utilizing gentle, lifestyle-first primary care protocols that respect the natural intelligence of the human healing response.",
+            "mechanisms": "Structural autonomic regulation during natural labor, the innate self-healing mechanics of living tissues, and the physiological impact of connection on birth outcomes.",
+            "name": "Dr. Gladys McGarey",
+            "philosophy": "Widely recognized as a co-founder of the American Holistic Medical Association; her foundational work integrates natural, lifestyle-based birthing and cyclical mind-body alignment into conventional clinical practice.",
+            "pill": "community",
+            "proof": {
+              "authors": "Gladys McGarey",
+              "citation": "Gladys McGarey. Born to live. Gabriel Press. 1980.",
+              "journal": "Gabriel Press",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Born to live",
+              "url": "https://openlibrary.org/works/OL3286787W",
+              "verified": true,
+              "year": "1980"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 2 (Reproductive Health and Perinatal Medicine) and Block 12 (Lifestyle Medicine).",
+            "interventions": "Adapting clinical maternal environments to incorporate supportive, culturally relevant ancestral birth models, which lowers delivery intervention rates and optimizes early maternal-infant bonding metrics.",
+            "mechanisms": "Psychological and physiological health links in distinct birth environments, maternal stress impacts on early lactation, and transgenerational health transmission.",
+            "name": "Dr. Beverley Chalmers",
+            "philosophy": "Comprehensive perinatal research and nutritional anthropology, documenting the profound impact that diverse cultural environments and traditional childbirth practices have on global maternal health outcomes.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Chalmers B, Dzakpasu S, Heaman M, Kaczorowski J",
+              "citation": "Chalmers B, Dzakpasu S, Heaman M, Kaczorowski J. The Canadian maternity experiences survey: an overview of findings. Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC. 2008.",
+              "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "The Canadian maternity experiences survey: an overview of findings.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18364099/",
+              "verified": true,
+              "year": "2008"
+            }
+          }
+        ],
+        "locked": 86,
+        "query": [
+          "cortisol",
+          "stress"
+        ],
+        "total": 104
+      },
+      "status": 200
+    },
+    "endometriosis,pain": {
+      "data": {
+        "count": 1,
+        "items": [
+          {
+            "block": 2,
+            "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+            "category": "academic",
+            "cross_links": "Connects to Block 1 (Female Cycle Health) and Block 9 (Functional Medicine).",
+            "interventions": "Utilizing advanced, minimally invasive microsurgery to non-invasive tracking of localized tissue pelvic endometriosis while protecting surrounding ovarian tissue. Implementing post-operative endocrine suppression protocols combined with natural anti-inflammatory diets to systematically halt the recurrence of pelvic scar tissue.",
+            "mechanisms": "Endometriotic lesion proliferation, pelvic adhesion formation, endometrial receptive matrices, and hyperprolactinemia pathways disrupting GnRH.",
+            "name": "Dr. Thomas Price",
+            "philosophy": "Advanced reproductive structural lifestyle and nutritional adjustments to manage localized tissue inflammation and endocrinology must work in tandem to resolve structural pelvic barriers while maintaining the delicate systemic hormonal balance required for successful implantation.",
+            "pill": "clinical",
+            "proof": {
+              "authors": "Price TM, Murphy SK, Younglai EV",
+              "citation": "Price TM, Murphy SK, Younglai EV. Perspectives: the possible influence of assisted reproductive technologies on transgenerational reproductive effects of environmental endocrine disruptors. Toxicological sciences : an official journal of the Society of Toxicology. 2007.",
+              "journal": "Toxicological sciences : an official journal of the Society of Toxicology",
+              "label": "Peer-Reviewed Clinical Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Perspectives: the possible influence of assisted reproductive technologies on transgenerational reproductive effects of environmental endocrine disruptors.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/17190972/",
+              "verified": true,
+              "year": "2007"
+            }
+          }
+        ],
+        "locked": 53,
+        "query": [
+          "endometriosis",
+          "pain"
+        ],
+        "total": 54
+      },
+      "status": 200
+    },
+    "fertility": {
+      "data": {
+        "count": 8,
+        "items": [
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 2 (Fertility and Perinatal Medicine) and Block 5 (Neuroplasticity and Nutritional Psychiatry).",
+            "interventions": "Structural elimination of hyper-palatable, ultra-processed foods during pregnancy to prevent down-regulation of fetal dopamine circuitry. Focusing on targeted DHA/EPA omega-3 essential fatty acid matrices (minimum a studied amount DHA daily) to optimize fetal cortical and retinal development. Ensuring adequate maternal choline intake (a studied amount daily) for hippocampal development.",
+            "mechanisms": "Placental transport of glucose and fatty acids, maternal sugar-consumption-induced dopamine and opioid receptor down-regulation in the developing fetus, and neuro-inflammatory cytokine production via maternal gut dysbiosis.",
+            "name": "Dr. Nicole Avena",
+            "philosophy": "Prenatal, gestational, and postnatal nutrition act as primary epigenetic drivers that physically program fetal brain development, neurotransmitter receptor density, and lifelong metabolic baselines.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Wiss DA, Criscitelli K, Gold M, Avena N",
+              "citation": "Wiss DA, Criscitelli K, Gold M, Avena N. Preclinical evidence for the addiction potential of highly palatable foods: Current developments related to maternal influence. Appetite. 2017.",
+              "journal": "Appetite",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Preclinical evidence for the addiction potential of highly palatable foods: Current developments related to maternal influence.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27989563/",
+              "verified": true,
+              "year": "2017"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 7 (Advanced Gastroenterology and Microbiome) and Block 2 (Reproductive Health and Fertility).",
+            "interventions": "Eliminating douches, commercial soaps, and synthetic personal care products to preserve a low, protective vaginal pH and maintain healthy Lactobacillus colonies. Consuming a diverse array of prebiotic plant fibers to support the systemic gut-mucosal immune balance that helps clear common cervical viral pathogens. Encouraging regular, precise pelvic screening protocols combined with anti-inflammatory lifestyle strategies.",
+            "mechanisms": "Vaginal microbiome stability (Lactobacillus dominance), local immune mucosal defense systems in the cervix, endometrial tissue proliferation mechanics, and pelvic inflammatory pathways.",
+            "name": "Dr. Anita Mitra",
+            "philosophy": "Bridging classical hospital gynaecology with practical, evidence-based lifestyle modifications to support common reproductive pathologies, pelvic screening safety, and general cervical health.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Mitra A, MacIntyre DA, Marchesi JR, Lee YS, Bennett PR, Kyrgiou M",
+              "citation": "Mitra A, MacIntyre DA, Marchesi JR, Lee YS, Bennett PR, Kyrgiou M. The vaginal microbiota, human papillomavirus infection and cervical intraepithelial neoplasia: what do we know and where are we going next?. Microbiome. 2016.",
+              "journal": "Microbiome",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "The vaginal microbiota, human papillomavirus infection and cervical intraepithelial neoplasia: what do we know and where are we going next?",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27802830/",
+              "verified": true,
+              "year": "2016"
+            }
+          },
+          {
+            "block": 2,
+            "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+            "category": "academic",
+            "cross_links": "Connects to Block 8 (Metabolic Health) and Block 4 (Cellular Longevity).",
+            "interventions": "Focusing on high-dose targeted antioxidant therapy (including CoQ10 and Lycopene) to systematically lower sperm DNA fragmentation scores. Implementing lifestyle interventions to lower scrotal temperature (avoiding laptops, saunas, and restrictive clothing) and treating clinical varicoceles to restore endogenous testosterone-to-estrogen balance.",
+            "mechanisms": "Sperm DNA fragmentation index (DFI), testicular oxidative stress, blood-testis barrier dynamics, and the impact of systemic metabolic syndrome on spermatogenesis.",
+            "name": "Dr. Paul Turek",
+            "philosophy": "Modern male fertility is a critical indicator of systemic male longevity and metabolic stability, requiring specialized microsurgical and evidence-based lifestyle approaches to optimize sperm DNA integrity.",
+            "pill": "clinical",
+            "proof": {
+              "authors": "Meng MV, Greene KL, Turek PJ",
+              "citation": "Meng MV, Greene KL, Turek PJ. Surgery or assisted reproduction? A decision analysis of treatment costs in male infertility. The Journal of urology. 2005.",
+              "journal": "The Journal of urology",
+              "label": "Peer-Reviewed Clinical Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Surgery or assisted reproduction? A decision analysis of treatment costs in male infertility.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/16217347/",
+              "verified": true,
+              "year": "2005"
+            }
+          },
+          {
+            "block": 2,
+            "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+            "category": "academic",
+            "cross_links": "Connects to Block 3 (Cultural and Ancestral Systems) and Block 9 (Functional Medicine).",
+            "interventions": "Utilizing specific natural anti-inflammatory diets to normalize active immune markers in the uterine lining. Focusing on targeted botanical formulas to maximize pelvic blood flow during the follicular phase, and using high-potency CoQ10 (Ubiquinol) to support cellular energy pathways within mature follicles.",
+            "mechanisms": "Pelvic blood flow dynamics, advanced endometrial receptivity analysis (ERA), ovarian reserve markers (AMH and FSH ratios), and subclinical autoimmune responses affecting implantation.",
+            "name": "Dr. Marc Sklar",
+            "philosophy": "Integrative fertility management that bridges advanced functional lab testing with classical natural reproductive medicine to optimize uterine environment and ovarian response.",
+            "pill": "community",
+            "proof": {
+              "authors": "Marc Sklar, Sage de Beixedon Breslin",
+              "citation": "Marc Sklar, Sage de Beixedon Breslin. Secret of Conception. CreateSpace Independent Publishing Platform. 2014.",
+              "journal": "CreateSpace Independent Publishing Platform",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Secret of Conception",
+              "url": "https://openlibrary.org/works/OL41130012W",
+              "verified": true,
+              "year": "2014"
+            }
+          },
+          {
+            "block": 2,
+            "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+            "category": "academic",
+            "cross_links": "Connects to Block 1 (Female Cycle Health) and Block 8 (Metabolic Health).",
+            "interventions": "Implementing a low-glycemic, plant-forward nutritional template to lower circulating fasting insulin, which directly reduces follicular androgen toxicity in PCOS patients. Restricting alcohol and smoking to completely safeguard egg quality, and timing clinical ovulation induction alongside optimal lifestyle metrics.",
+            "mechanisms": "Ovarian follicular steroidogenesis, the carbohydrate-insulin axis's direct stimulation of ovarian androgen production, and advanced tubal transport mechanics.",
+            "name": "Dr. Natalie Crawford",
+            "philosophy": "Demystifying reproductive endocrinology through evidence-based medicine, proving that early lifestyle, insulin regulation, and plant-enriched nutrition directly dictate long-term IVF success and natural fertility.",
+            "pill": "clinical",
+            "proof": {
+              "authors": "Crawford NM, Steiner AZ",
+              "citation": "Crawford NM, Steiner AZ. Age-related infertility. Obstetrics and gynecology clinics of North America. 2015.",
+              "journal": "Obstetrics and gynecology clinics of North America",
+              "label": "Peer-Reviewed Clinical Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Age-related infertility.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/25681837/",
+              "verified": true,
+              "year": "2015"
+            }
+          },
+          {
+            "block": 2,
+            "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+            "category": "academic",
+            "cross_links": "Connects to Block 4 (Cellular Longevity and Genetics) and Block 13 (Precision Endocrinology).",
+            "interventions": "Implementing early AMH and genetic screens to map out a clear timeline for freezing eggs or embryos. Recommending high-dose CoQ10, NAD+ precursors, and PQQ to slow down cellular mitochondrial decline in the ovaries, and organizing personalized lifestyle timelines.",
+            "mechanisms": "Age-related oocyte aneuploidy rates, Anti-Müllerian Hormone (AMH) decline kinetics, and antral follicle count (AFC) alignment with biological vs. chronological aging.",
+            "name": "Dr. Aimée Eyvazzadeh",
+            "philosophy": "The \"Egg Whisperer\" methodology — proactive, early assessment of individual fertility metrics (the \"TUSHY\" method: Tubes, Uterus, Sperm, Hormones, The genetic profile) to empower women before entering advanced age brackets.",
+            "pill": "clinical",
+            "proof": {
+              "authors": "Emole A, Sinha N, Aboukhalil D, Gupta S, Eyvazzadeh A",
+              "citation": "Emole A, Sinha N, Aboukhalil D, Gupta S, Eyvazzadeh A. Ovarian hyperstimulation syndrome with pleural effusion after unassisted pregnancy during a luteal-phase stimulation cycle. F&S reports. 2026.",
+              "journal": "F&S reports",
+              "label": "Peer-Reviewed Clinical Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Ovarian hyperstimulation syndrome with pleural effusion after unassisted pregnancy during a luteal-phase stimulation cycle.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42027660/",
+              "verified": true,
+              "year": "2026"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 2 (Reproductive Health and Fertility) and Block 15 (Dermatological and Tissue Science).",
+            "interventions": "Utilizing precise acupuncture protocols to selectively increase blood flow to the uterine arteries during the follicular phase. Focusing on targeted traditional Chinese warming herbal formulas, and enforcing structural lifestyle habits that protect the body from internal dampness and cold stress.",
+            "mechanisms": "Pelvic artery blood flow index, endometrial thickness regulation via qi and blood movement, and the reduction of sympathetic-driven uterine arterial spasms.",
+            "name": "Dr. Angela Wu",
+            "philosophy": "Optimizing female fertility and reproductive cellular health using Traditional Chinese Medicine, centering on pulse diagnosis, meridian therapy, and maximizing vital energy flow to the pelvic organs.",
+            "pill": "community",
+            "proof": {
+              "authors": "Angela C. Wu",
+              "citation": "Angela C. Wu. Fertility wisdom. Rodale Books. 2006.",
+              "journal": "Rodale Books",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Fertility wisdom",
+              "url": "https://openlibrary.org/works/OL16611818W",
+              "verified": true,
+              "year": "2006"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 2 (Reproductive Health and Fertility) and Block 16 (Mind-Body Medicine).",
+            "interventions": "Restructuring the birthing environment to minimize unnecessary medical stress triggers, maximizing the mother's natural oxytocin output. Utilizing gentle, lifestyle-first primary care protocols that respect the natural intelligence of the human healing response.",
+            "mechanisms": "Structural autonomic regulation during natural labor, the innate self-healing mechanics of living tissues, and the physiological impact of connection on birth outcomes.",
+            "name": "Dr. Gladys McGarey",
+            "philosophy": "Widely recognized as a co-founder of the American Holistic Medical Association; her foundational work integrates natural, lifestyle-based birthing and cyclical mind-body alignment into conventional clinical practice.",
+            "pill": "community",
+            "proof": {
+              "authors": "Gladys McGarey",
+              "citation": "Gladys McGarey. Born to live. Gabriel Press. 1980.",
+              "journal": "Gabriel Press",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Born to live",
+              "url": "https://openlibrary.org/works/OL3286787W",
+              "verified": true,
+              "year": "1980"
+            }
+          }
+        ],
+        "locked": 9,
+        "query": [
+          "fertility"
+        ],
+        "total": 17
+      },
+      "status": 200
+    },
+    "gut": {
+      "data": {
+        "count": 7,
+        "items": [
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 7 (Advanced Gastroenterology and Microbiome) and Block 9 (Functional Medicine and Autoimmunity).",
+            "interventions": "Implementing target hepatic clearance protocols using cruciferous vegetable extracts (DIM and Calcium D-Glucarate) to support Phase II liver detoxification. Rebuilding the gut mucosal barrier with therapeutic zinc carnosine, L-glutamine, and targeted spore-based probiotics. Supplementing with methylated B-complex vitamins to restore depleted cellular cofactors.",
+            "mechanisms": "Hypothalamic-pituitary-ovary (HPO) axis suppression, hepatic sex hormone-binding globulin (SHBG) overproduction, intestinal dysbiosis, nutrient depletion (specifically vitamins B6, B12, folate, magnesium, and zinc), and temporary insulin resistance following synthetic hormone clearance.",
+            "name": "Dr. Jolene Brighten",
+            "philosophy": "Resolving \"Post-Birth Control Syndrome\" by proactively identifying and treating the systemic endocrine, metabolic, and neurological disruptions that occur following the discontinuation of hormonal contraceptives.",
+            "pill": "community",
+            "proof": {
+              "authors": "Jolene Brighten",
+              "citation": "Jolene Brighten. Beyond the Pill. HarperCollins and Blackstone Audio. 2019.",
+              "journal": "HarperCollins and Blackstone Audio",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Beyond the Pill",
+              "url": "https://openlibrary.org/works/OL20152682W",
+              "verified": true,
+              "year": "2019"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 2 (Fertility and Perinatal Medicine) and Block 5 (Neuroplasticity and Nutritional Psychiatry).",
+            "interventions": "Structural elimination of hyper-palatable, ultra-processed foods during pregnancy to prevent down-regulation of fetal dopamine circuitry. Focusing on targeted DHA/EPA omega-3 essential fatty acid matrices (minimum a studied amount DHA daily) to optimize fetal cortical and retinal development. Ensuring adequate maternal choline intake (a studied amount daily) for hippocampal development.",
+            "mechanisms": "Placental transport of glucose and fatty acids, maternal sugar-consumption-induced dopamine and opioid receptor down-regulation in the developing fetus, and neuro-inflammatory cytokine production via maternal gut dysbiosis.",
+            "name": "Dr. Nicole Avena",
+            "philosophy": "Prenatal, gestational, and postnatal nutrition act as primary epigenetic drivers that physically program fetal brain development, neurotransmitter receptor density, and lifelong metabolic baselines.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Wiss DA, Criscitelli K, Gold M, Avena N",
+              "citation": "Wiss DA, Criscitelli K, Gold M, Avena N. Preclinical evidence for the addiction potential of highly palatable foods: Current developments related to maternal influence. Appetite. 2017.",
+              "journal": "Appetite",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Preclinical evidence for the addiction potential of highly palatable foods: Current developments related to maternal influence.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27989563/",
+              "verified": true,
+              "year": "2017"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 8 (Metabolic Health) and Block 10 (Preventative Cardiology).",
+            "interventions": "Structuring macronutrients to favor healthy anti-inflammatory fats (extra virgin olive oil, avocados, wild seafood) while keeping daily added sugars below a studied amount. Ensuring a minimum intake of a studied amount of prebiotic fiber daily to stabilize the gut-hormone axis. Incorporating systematic resistance training to preserve bone matrix minerals and maintain lean mass.",
+            "mechanisms": "Interleukin-6 (IL-6) and Tumor Necrosis Factor-alpha (TNF-a) upregulation due to estrogen drops, down-regulation of lean muscle protein synthesis, insulin sensitivity shifts, and the disruption of vascular endothelial integrity.",
+            "name": "Dr. Mary Claire Haver",
+            "philosophy": "Rewriting the clinical standard for menopause care by replacing outdated low-fat restrictions with targeted anti-inflammatory nutritional science to combat midlife visceral fat buildup, hot flashes, and accelerated sarcopenia.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Mary Claire Haver",
+              "citation": "Mary Claire Haver. New Menopause. Rodale Press, Incorporated. 2024.",
+              "journal": "Rodale Press, Incorporated",
+              "label": "Published Book / Primary Resource",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "New Menopause",
+              "url": "https://openlibrary.org/works/OL37588521W",
+              "verified": true,
+              "year": "2024"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 7 (Advanced Gastroenterology and Microbiome) and Block 2 (Reproductive Health and Fertility).",
+            "interventions": "Eliminating douches, commercial soaps, and synthetic personal care products to preserve a low, protective vaginal pH and maintain healthy Lactobacillus colonies. Consuming a diverse array of prebiotic plant fibers to support the systemic gut-mucosal immune balance that helps clear common cervical viral pathogens. Encouraging regular, precise pelvic screening protocols combined with anti-inflammatory lifestyle strategies.",
+            "mechanisms": "Vaginal microbiome stability (Lactobacillus dominance), local immune mucosal defense systems in the cervix, endometrial tissue proliferation mechanics, and pelvic inflammatory pathways.",
+            "name": "Dr. Anita Mitra",
+            "philosophy": "Bridging classical hospital gynaecology with practical, evidence-based lifestyle modifications to support common reproductive pathologies, pelvic screening safety, and general cervical health.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Mitra A, MacIntyre DA, Marchesi JR, Lee YS, Bennett PR, Kyrgiou M",
+              "citation": "Mitra A, MacIntyre DA, Marchesi JR, Lee YS, Bennett PR, Kyrgiou M. The vaginal microbiota, human papillomavirus infection and cervical intraepithelial neoplasia: what do we know and where are we going next?. Microbiome. 2016.",
+              "journal": "Microbiome",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "The vaginal microbiota, human papillomavirus infection and cervical intraepithelial neoplasia: what do we know and where are we going next?",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27802830/",
+              "verified": true,
+              "year": "2016"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 7 (Advanced Gastroenterology) and Block 9 (Functional Medicine).",
+            "interventions": "Personalizing nutrition templates based on a patient's metabolic profile and Ayurvedic dosha. Utilizing acupuncture meridian logic alongside functional supplements (like methylated folate or specific digestive enzymes) to resolve chronic gut dysbiosis and reverse unexplained fatigue loops.",
+            "mechanisms": "Comprehensive lab tracking (complete thyroid, nutrients, gut mapping) linked to Eastern energy channel balances, hepatic detoxification capability, and systemic gut microbiome health.",
+            "name": "Dr. Tasneem Bhatia",
+            "philosophy": "East-West multi-system medicine, integrating the diagnostic precision of Western blood work and functional testing with the constitutional frameworks of Ayurveda and Traditional Chinese Medicine.",
+            "pill": "community",
+            "proof": {
+              "authors": "Tasneem Bhatia",
+              "citation": "Tasneem Bhatia. 21-Day Belly Fix. Random House Publishing Group. 2017.",
+              "journal": "Random House Publishing Group",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "21-Day Belly Fix",
+              "url": "https://openlibrary.org/works/OL21082382W",
+              "verified": true,
+              "year": "2017"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 15 (Dermatological Science) and Block 7 (Advanced Gastroenterology).",
+            "interventions": "Utilizing clinical-grade, pure botanical oil extracts containing neem, turmeric, and sandalwood to regulate topical inflammation. Implementing specific internal detoxification diets to clear the intestinal lining, which directly reduces toxic load formatting on the facial skin matrix.",
+            "mechanisms": "Sebaceous gland inflammation via excess blood toxins (Rakta), collagen matrix degradation driven by elevated stress hormones, and the gut-skin axis.",
+            "name": "Dr. Pratima Raichur",
+            "philosophy": "Ayurvedic botanical chemistry applied to skin and cellular aging, identifying chronic internal inflammation, gut stagnation, and hormonal shifts as the root causes of all outer tissue changes.",
+            "pill": "community",
+            "proof": {
+              "authors": "Pratima Raichur",
+              "citation": "Pratima Raichur. Absolute beauty. Bantam Books. 1997.",
+              "journal": "Bantam Books",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Absolute beauty",
+              "url": "https://openlibrary.org/works/OL2622964W",
+              "verified": true,
+              "year": "1997"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 7 (Advanced Gastroenterology) and Block 8 (Nutrition Science).",
+            "interventions": "Incorporating traditional nutrient-dense fats (butter, tallow, lard from pasture-raised sources) into daily nutrition. Implementing strict soaking and slow-fermentation techniques for all grains, seeds, and legumes to deactivate digestive inhibitors, and prioritizing traditional homemade bone broths to support gut-mucosal matrixes.",
+            "mechanisms": "Fat-soluble vitamin synergy (Vitamins A, D, and K2 active interactions), phytic acid breakdown in grains through fermentation, and cellular membrane stability via saturated fat intake.",
+            "name": "Sally Fallon Morell",
+            "philosophy": "Ancestral nutrition and the complete restoration of traditional fats, pasture-raised animal proteins, and historical food preparation methods (like fermentation and soaking) to counter modern degenerative diseases.",
+            "pill": "community",
+            "proof": {
+              "authors": "Sally Fallon Morell",
+              "citation": "Sally Fallon Morell. Nourishing Fats. Grand Central Publishing. 2017.",
+              "journal": "Grand Central Publishing",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Nourishing Fats",
+              "url": "https://openlibrary.org/works/OL29646051W",
+              "verified": true,
+              "year": "2017"
+            }
+          }
+        ],
+        "locked": 55,
+        "query": [
+          "gut"
+        ],
+        "total": 62
+      },
+      "status": 200
+    },
+    "hot flashes": {
+      "data": {
+        "count": 2,
+        "items": [
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 8 (Metabolic Health) and Block 10 (Preventative Cardiology).",
+            "interventions": "Structuring macronutrients to favor healthy anti-inflammatory fats (extra virgin olive oil, avocados, wild seafood) while keeping daily added sugars below a studied amount. Ensuring a minimum intake of a studied amount of prebiotic fiber daily to stabilize the gut-hormone axis. Incorporating systematic resistance training to preserve bone matrix minerals and maintain lean mass.",
+            "mechanisms": "Interleukin-6 (IL-6) and Tumor Necrosis Factor-alpha (TNF-a) upregulation due to estrogen drops, down-regulation of lean muscle protein synthesis, insulin sensitivity shifts, and the disruption of vascular endothelial integrity.",
+            "name": "Dr. Mary Claire Haver",
+            "philosophy": "Rewriting the clinical standard for menopause care by replacing outdated low-fat restrictions with targeted anti-inflammatory nutritional science to combat midlife visceral fat buildup, hot flashes, and accelerated sarcopenia.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Mary Claire Haver",
+              "citation": "Mary Claire Haver. New Menopause. Rodale Press, Incorporated. 2024.",
+              "journal": "Rodale Press, Incorporated",
+              "label": "Published Book / Primary Resource",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "New Menopause",
+              "url": "https://openlibrary.org/works/OL37588521W",
+              "verified": true,
+              "year": "2024"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 3 (Cultural and Ancestral Systems) and Block 16 (Mind-Body Medicine).",
+            "interventions": "Utilizing cooling pranayama (breathing exercises) and targeted nervous system regulation techniques to reduce the frequency and severity of hot flashes. Incorporating healthy, warming fats (such as ghee or sesame oil) and specific Ayurvedic herbs (like Shatavari) to manage tissue dryness and support endocrine health. Using conventional lab testing alongside holistic evaluations to customize midlife care.",
+            "mechanisms": "The autonomic nervous system's effect on hot flash severity, the relationship between metabolic health and menopausal transitions, and tissue lubrication mechanics via systemic hydration and lipid intake.",
+            "name": "Dr. Suzanne Gilberg-Lenz",
+            "philosophy": "Integrative gynecology that blends Western medical tools with Ayurvedic lifestyle medicine to help women navigate midlife transitions with systemic ease and optimal longevity.",
+            "pill": "community",
+            "proof": {
+              "authors": "Suzanne Gilberg-Lenz",
+              "citation": "Suzanne Gilberg-Lenz. Menopause Bootcamp. HarperCollins Publishers. 2022.",
+              "journal": "HarperCollins Publishers",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Menopause Bootcamp",
+              "url": "https://openlibrary.org/works/OL27413218W",
+              "verified": true,
+              "year": "2022"
+            }
+          }
+        ],
+        "locked": 0,
+        "query": [
+          "hot flashes"
+        ],
+        "total": 2
+      },
+      "status": 200
+    },
+    "insulin,pcos": {
+      "data": {
+        "count": 8,
+        "items": [
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 7 (Advanced Gastroenterology and Microbiome) and Block 9 (Functional Medicine and Autoimmunity).",
+            "interventions": "Implementing target hepatic clearance protocols using cruciferous vegetable extracts (DIM and Calcium D-Glucarate) to support Phase II liver detoxification. Rebuilding the gut mucosal barrier with therapeutic zinc carnosine, L-glutamine, and targeted spore-based probiotics. Supplementing with methylated B-complex vitamins to restore depleted cellular cofactors.",
+            "mechanisms": "Hypothalamic-pituitary-ovary (HPO) axis suppression, hepatic sex hormone-binding globulin (SHBG) overproduction, intestinal dysbiosis, nutrient depletion (specifically vitamins B6, B12, folate, magnesium, and zinc), and temporary insulin resistance following synthetic hormone clearance.",
+            "name": "Dr. Jolene Brighten",
+            "philosophy": "Resolving \"Post-Birth Control Syndrome\" by proactively identifying and treating the systemic endocrine, metabolic, and neurological disruptions that occur following the discontinuation of hormonal contraceptives.",
+            "pill": "community",
+            "proof": {
+              "authors": "Jolene Brighten",
+              "citation": "Jolene Brighten. Beyond the Pill. HarperCollins and Blackstone Audio. 2019.",
+              "journal": "HarperCollins and Blackstone Audio",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Beyond the Pill",
+              "url": "https://openlibrary.org/works/OL20152682W",
+              "verified": true,
+              "year": "2019"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 8 (Metabolic Health) and Block 13 (Precision Endocrinology).",
+            "interventions": "Utilizing therapeutic doses of magnesium (a studied amount daily) to calm the nervous system and stabilize insulin sensitivity. Introducing Myo-inositol (a studied amount daily) to improve ovarian follicular sensitivity and regulate ovulation. Eliminating standard A1 dairy and industrial seed oils to reduce systemic cellular inflammation disrupting LH/FSH balance.",
+            "mechanisms": "Ovulatory health metrics, luteal phase defect pathways, hyperandrogenism driven by insulin-stimulated ovarian cell production, and inflammatory cytokine disruption of the HPO axis.",
+            "name": "Dr. Lara Briden",
+            "philosophy": "The menstrual cycle is a critical alternative vital sign for overall female health and longevity. Ovulation is not merely a mechanism for reproduction, but a fundamental requirements for producing the hormones needed to protect metabolic, bone, and brain health.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Parker J, Briden L, Gersh FL",
+              "citation": "Parker J, Briden L, Gersh FL. Recognizing the Role of Insulin Resistance in Polycystic Ovary Syndrome: A Paradigm Shift from a Glucose-Centric Approach to an Insulin-Centric Model. Journal of clinical medicine. 2025.",
+              "journal": "Journal of clinical medicine",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Recognizing the Role of Insulin Resistance in Polycystic Ovary Syndrome: A Paradigm Shift from a Glucose-Centric Approach to an Insulin-Centric Model.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40565766/",
+              "verified": true,
+              "year": "2025"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 6 (Chronobiology and Sleep Architecture) and Block 10 (Preventative Cardiology).",
+            "interventions": "Enforcing strict sleep-wake hygiene to optimize nocturnal melatonin surges for ovarian health. Implementing early time-restricted feeding (eating a substantial breakfast and finishing meals by 6:00 PM) to align insulin sensitivity with natural circadian pathways. Utilizing targeted supplemental melatonin and morning bright-light exposure to regulate cycle timing.",
+            "mechanisms": "Estrogen receptor alpha and beta distribution in peripheral tissues, circadian control of luteinizing hormone (LH) surges, melatonin-mediated ovarian follicle protection, and the inflammatory pathways of Polycystic Ovary Syndrome (PCOS).",
+            "name": "Dr. Felice Gersh",
+            "philosophy": "Integrated gynecology anchored in circadian biology. The female reproductive system and endocrine outputs are structurally synced to the master clock of the suprachiasmatic nucleus and peripheral cellular clocks.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Parker J, O'Brien C, Hawrelak J, Gersh FL",
+              "citation": "Parker J, O'Brien C, Hawrelak J, Gersh FL. Polycystic Ovary Syndrome: An Evolutionary Adaptation to Lifestyle and the Environment. International journal of environmental research and public health. 2022.",
+              "journal": "International journal of environmental research and public health",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Polycystic Ovary Syndrome: An Evolutionary Adaptation to Lifestyle and the Environment.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/35162359/",
+              "verified": true,
+              "year": "2022"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 9 (Functional Medicine) and Block 16 (Mind-Body Medicine).",
+            "interventions": "Consuming high-alkaline green vegetables and mineral infusions to optimize urine pH before introducing low-carbohydrate ketogenic macronutrient ratios. Utilizing targeted botanicals like Maca to support adrenal health and stabilize DHEA levels. Prioritizing daily connection and touch practices to systematically drive oxytocin production, helping to counter the cortisol patterns that disrupt midlife sleep and metabolism.",
+            "mechanisms": "Cortisol-induced progesterone depletion (\"progesterone steal\"), oxytocin-mediated down-regulation of the sympathetic nervous system, cellular acidosis driven by metabolic stress, and its subsequent impact on insulin efficiency.",
+            "name": "Dr. Anna Cabeca",
+            "philosophy": "Managing the major transitions of perimenopause and menopause requires pairing an alkaline-rich, low-glycemic nutritional framework with conscious stress management to balance the opposing relationship between cortisol and oxytocin.",
+            "pill": "community",
+            "proof": {
+              "authors": "Anna Cabeca",
+              "citation": "Anna Cabeca. Keto-Green 16. Random House Publishing Group. 2020.",
+              "journal": "Random House Publishing Group",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Keto-Green 16",
+              "url": "https://openlibrary.org/works/OL20758346W",
+              "verified": true,
+              "year": "2020"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 8 (Metabolic Health) and Block 14 (Sports Endocrinology).",
+            "interventions": "Utilizing fasting windows of 13-15+ hours and low-carbohydrate ketogenic targets during days 1-12 of the cycle (when estrogen is dominant and building). Completely breaking all fasting practices on Day 13-15 (ovulation) and from Day 21 through menstruation (luteal phase), shifting food intake to clean complex carbohydrates (squashes, root vegetables) to supply the raw building blocks required for progesterone synthesis.",
+            "mechanisms": "Estrogen's compatibility with low insulin states and cortisol output vs. progesterone's requirement for higher insulin availability (carbohydrate building blocks) and low-stress, low-cortisol conditions.",
+            "name": "Dr. Mindy Pelz",
+            "philosophy": "Structurally syncing intermittent fasting durations, carbohydrate profiles, and protein loads to the shifting weekly demands of estrogen and progesterone across the menstrual cycle.",
+            "pill": "community",
+            "proof": {
+              "authors": "Mindy Pelz",
+              "citation": "Mindy Pelz. Fast Like a Girl. Hay House, Incorporated. 2022.",
+              "journal": "Hay House, Incorporated",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Fast Like a Girl",
+              "url": "https://openlibrary.org/works/OL27813045W",
+              "verified": true,
+              "year": "2022"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 8 (Metabolic Health) and Block 10 (Preventative Cardiology).",
+            "interventions": "Structuring macronutrients to favor healthy anti-inflammatory fats (extra virgin olive oil, avocados, wild seafood) while keeping daily added sugars below a studied amount. Ensuring a minimum intake of a studied amount of prebiotic fiber daily to stabilize the gut-hormone axis. Incorporating systematic resistance training to preserve bone matrix minerals and maintain lean mass.",
+            "mechanisms": "Interleukin-6 (IL-6) and Tumor Necrosis Factor-alpha (TNF-a) upregulation due to estrogen drops, down-regulation of lean muscle protein synthesis, insulin sensitivity shifts, and the disruption of vascular endothelial integrity.",
+            "name": "Dr. Mary Claire Haver",
+            "philosophy": "Rewriting the clinical standard for menopause care by replacing outdated low-fat restrictions with targeted anti-inflammatory nutritional science to combat midlife visceral fat buildup, hot flashes, and accelerated sarcopenia.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Mary Claire Haver",
+              "citation": "Mary Claire Haver. New Menopause. Rodale Press, Incorporated. 2024.",
+              "journal": "Rodale Press, Incorporated",
+              "label": "Published Book / Primary Resource",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "New Menopause",
+              "url": "https://openlibrary.org/works/OL37588521W",
+              "verified": true,
+              "year": "2024"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 13 (Precision Endocrinology) and Block 9 (Functional Medicine).",
+            "interventions": "Modifying workout intensities to completely avoid overtraining syndromes that spike evening cortisol and suppress thyroid function. Implementing a individualized carbohydrate tolerance test to find the exact daily intake that supports energy without triggering insulin-driven ovarian androgen surges. Utilizing targeted botanicals like Licorice and Ashwagandha to balance unstable cortisol curves.",
+            "mechanisms": "Cortisol-mediated down-regulation of the conversion of thyroxine (T4) to triiodothyronine (T3), insulin-induced elevation of free testosterone, and sympathetic nervous system depletion of progesterone.",
+            "name": "Dr. Brooke Kalanick",
+            "philosophy": "Naturopathic endocrinology focused on treating overlapping hormonal issues (such as simultaneous thyroid stagnation, adrenal fatigue, and PCOS) by fixing the foundational HPA-axis first.",
+            "pill": "community",
+            "proof": {
+              "authors": "Dowdell, Joe, Kalanick, Brooke",
+              "citation": "Dowdell, Joe, Kalanick, Brooke. Ultimate You. Rodale Books. 2010.",
+              "journal": "Rodale Books",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Ultimate You",
+              "url": "https://openlibrary.org/works/OL31551925W",
+              "verified": true,
+              "year": "2010"
+            }
+          },
+          {
+            "block": 2,
+            "block_title": "Reproductive Health, Fertility, and Perinatal Medicine",
+            "category": "academic",
+            "cross_links": "Connects to Block 1 (Female Cycle Health) and Block 8 (Metabolic Health).",
+            "interventions": "Implementing a low-glycemic, plant-forward nutritional template to lower circulating fasting insulin, which directly reduces follicular androgen toxicity in PCOS patients. Restricting alcohol and smoking to completely safeguard egg quality, and timing clinical ovulation induction alongside optimal lifestyle metrics.",
+            "mechanisms": "Ovarian follicular steroidogenesis, the carbohydrate-insulin axis's direct stimulation of ovarian androgen production, and advanced tubal transport mechanics.",
+            "name": "Dr. Natalie Crawford",
+            "philosophy": "Demystifying reproductive endocrinology through evidence-based medicine, proving that early lifestyle, insulin regulation, and plant-enriched nutrition directly dictate long-term IVF success and natural fertility.",
+            "pill": "clinical",
+            "proof": {
+              "authors": "Crawford NM, Steiner AZ",
+              "citation": "Crawford NM, Steiner AZ. Age-related infertility. Obstetrics and gynecology clinics of North America. 2015.",
+              "journal": "Obstetrics and gynecology clinics of North America",
+              "label": "Peer-Reviewed Clinical Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Age-related infertility.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/25681837/",
+              "verified": true,
+              "year": "2015"
+            }
+          }
+        ],
+        "locked": 36,
+        "query": [
+          "insulin",
+          "pcos"
+        ],
+        "total": 44
+      },
+      "status": 200
+    },
+    "menopause,bone": {
+      "data": {
+        "count": 9,
+        "items": [
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 14 (Sports Performance and Bioenergetics) and Block 8 (Metabolic Health and Energy Balance).",
+            "interventions": "Utilizing heavy resistance training and plyometrics during the low-hormone follicular phase to maximize neuromuscular power. Shifting to steady-state cardiovascular work and introducing targeted branched-chain amino acid (BCAA) supplementation pre-workout during the luteal phase to counter progesterone-induced muscle breakdown. Adding a studied amount of high-quality protein within 30 minutes post-exercise for optimal recovery.",
+            "mechanisms": "High-hormone phase (luteal) vs. low-hormone phase (follicular) metabolic shifts. Progesterone-driven protein catabolism, estrogen-mediated glycogen sparing, central nervous system fatigue via elevated core temperature, and down-regulation of anabolic pathways during the luteal drop.",
+            "name": "Dr. Stacy Sims",
+            "philosophy": "\"Women are not small men.\" Exercise physiology, athletic performance, and metabolic recovery must be structurally tailored around the shifting hormonal realities of the menstrual cycle, perimenopause, and menopause, rather than relying on male-dominated clinical baselines.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Sims ST, Heather AK",
+              "citation": "Sims ST, Heather AK. Myths and Methodologies: Reducing scientific design ambiguity in studies comparing sexes and/or menstrual cycle phases. Experimental physiology. 2018.",
+              "journal": "Experimental physiology",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Myths and Methodologies: Reducing scientific design ambiguity in studies comparing sexes and/or menstrual cycle phases.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30051938/",
+              "verified": true,
+              "year": "2018"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 8 (Metabolic Health) and Block 13 (Precision Endocrinology).",
+            "interventions": "Utilizing therapeutic doses of magnesium (a studied amount daily) to calm the nervous system and stabilize insulin sensitivity. Introducing Myo-inositol (a studied amount daily) to improve ovarian follicular sensitivity and regulate ovulation. Eliminating standard A1 dairy and industrial seed oils to reduce systemic cellular inflammation disrupting LH/FSH balance.",
+            "mechanisms": "Ovulatory health metrics, luteal phase defect pathways, hyperandrogenism driven by insulin-stimulated ovarian cell production, and inflammatory cytokine disruption of the HPO axis.",
+            "name": "Dr. Lara Briden",
+            "philosophy": "The menstrual cycle is a critical alternative vital sign for overall female health and longevity. Ovulation is not merely a mechanism for reproduction, but a fundamental requirements for producing the hormones needed to protect metabolic, bone, and brain health.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Parker J, Briden L, Gersh FL",
+              "citation": "Parker J, Briden L, Gersh FL. Recognizing the Role of Insulin Resistance in Polycystic Ovary Syndrome: A Paradigm Shift from a Glucose-Centric Approach to an Insulin-Centric Model. Journal of clinical medicine. 2025.",
+              "journal": "Journal of clinical medicine",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Recognizing the Role of Insulin Resistance in Polycystic Ovary Syndrome: A Paradigm Shift from a Glucose-Centric Approach to an Insulin-Centric Model.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40565766/",
+              "verified": true,
+              "year": "2025"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 4 (Cellular Longevity) and Block 5 (Neuroplasticity and Brain Health).",
+            "interventions": "Utilizing transdermal bioidentical estradiol to bypass first-pass hepatic metabolism and protect vascular endothelial integrity. Introducing oral micronized progesterone to provide neuroprotection, support deep sleep architecture, and ensure endometrial safety. Implementing resistance training to counter the accelerated sarcopenia that follows midlife estrogen drops.",
+            "mechanisms": "Estrogen withdrawal pathways in endothelial tissues, down-regulation of brain glucose metabolism due to loss of estradiol protection, osteoclast overactivity in bone matrices, and systemic macrophage polarization into pro-inflammatory states.",
+            "name": "Dr. Louise Newson",
+            "philosophy": "Evidence-based perimenopause and menopause management centered on treating systemic hormone deficiency as a long-term cardiovascular, metabolic, and neuro-inflammatory health risk rather than an isolated aging transition.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Glynne S, Reisel D, Kamal A, Neville A, McColl L, Lewis R, Newson L, et al.",
+              "citation": "Glynne S, Reisel D, Kamal A, Neville A, McColl L, Lewis R, Newson L, et al. The range and variation in serum estradiol concentration in perimenopausal and postmenopausal women treated with transdermal estradiol in a real-world setting: a cross-sectional study. Menopause (New York, N.Y.). 2025.",
+              "journal": "Menopause (New York, N.Y.)",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "The range and variation in serum estradiol concentration in perimenopausal and postmenopausal women treated with transdermal estradiol in a real-world setting: a cross-sectional study.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39689249/",
+              "verified": true,
+              "year": "2025"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 5 (Neurobiology) and Block 14 (Sports Endocrinology and Performance).",
+            "interventions": "Clinical monitoring of basal body temperature charts to verify true luteal phase duration (aiming for a stable 10-14 days). Therapeutic use of bioidentical micronized progesterone (a studied amount at bedtime) to resolve luteal phase deficiencies, lower systemic night-time cortisol, and reduce cardiovascular flushing.",
+            "mechanisms": "Progesterone-mediated osteoblast differentiation (bone formation), counter-regulation of estrogen-driven cellular proliferation in breast and uterine tissue, and GABA-A receptor modulation in the central nervous system.",
+            "name": "Dr. Jerilynn Prior",
+            "philosophy": "Ovulation and progesterone production are non-negotiable health requirements for long-term systemic inflammation reduction, bone density preservation, and cardiovascular health throughout a woman's reproductive life.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Van Patten CL, Olivotto IA, Chambers GK, Gelmon KA, Hislop TG, Templeton E, Prior JC, et al.",
+              "citation": "Van Patten CL, Olivotto IA, Chambers GK, Gelmon KA, Hislop TG, Templeton E, Prior JC, et al. Effect of soy phytoestrogens on hot flashes in postmenopausal women with breast cancer: a randomized, controlled clinical trial. Journal of clinical oncology : official journal of the American Society of Clinical Oncology. 2002.",
+              "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Effect of soy phytoestrogens on hot flashes in postmenopausal women with breast cancer: a randomized, controlled clinical trial.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/11896091/",
+              "verified": true,
+              "year": "2002"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 9 (Functional Medicine) and Block 16 (Mind-Body Medicine).",
+            "interventions": "Consuming high-alkaline green vegetables and mineral infusions to optimize urine pH before introducing low-carbohydrate ketogenic macronutrient ratios. Utilizing targeted botanicals like Maca to support adrenal health and stabilize DHEA levels. Prioritizing daily connection and touch practices to systematically drive oxytocin production, helping to counter the cortisol patterns that disrupt midlife sleep and metabolism.",
+            "mechanisms": "Cortisol-induced progesterone depletion (\"progesterone steal\"), oxytocin-mediated down-regulation of the sympathetic nervous system, cellular acidosis driven by metabolic stress, and its subsequent impact on insulin efficiency.",
+            "name": "Dr. Anna Cabeca",
+            "philosophy": "Managing the major transitions of perimenopause and menopause requires pairing an alkaline-rich, low-glycemic nutritional framework with conscious stress management to balance the opposing relationship between cortisol and oxytocin.",
+            "pill": "community",
+            "proof": {
+              "authors": "Anna Cabeca",
+              "citation": "Anna Cabeca. Keto-Green 16. Random House Publishing Group. 2020.",
+              "journal": "Random House Publishing Group",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Keto-Green 16",
+              "url": "https://openlibrary.org/works/OL20758346W",
+              "verified": true,
+              "year": "2020"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 8 (Metabolic Health) and Block 10 (Preventative Cardiology).",
+            "interventions": "Structuring macronutrients to favor healthy anti-inflammatory fats (extra virgin olive oil, avocados, wild seafood) while keeping daily added sugars below a studied amount. Ensuring a minimum intake of a studied amount of prebiotic fiber daily to stabilize the gut-hormone axis. Incorporating systematic resistance training to preserve bone matrix minerals and maintain lean mass.",
+            "mechanisms": "Interleukin-6 (IL-6) and Tumor Necrosis Factor-alpha (TNF-a) upregulation due to estrogen drops, down-regulation of lean muscle protein synthesis, insulin sensitivity shifts, and the disruption of vascular endothelial integrity.",
+            "name": "Dr. Mary Claire Haver",
+            "philosophy": "Rewriting the clinical standard for menopause care by replacing outdated low-fat restrictions with targeted anti-inflammatory nutritional science to combat midlife visceral fat buildup, hot flashes, and accelerated sarcopenia.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Mary Claire Haver",
+              "citation": "Mary Claire Haver. New Menopause. Rodale Press, Incorporated. 2024.",
+              "journal": "Rodale Press, Incorporated",
+              "label": "Published Book / Primary Resource",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "New Menopause",
+              "url": "https://openlibrary.org/works/OL37588521W",
+              "verified": true,
+              "year": "2024"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 8 (Metabolic Health) and Block 12 (Lifestyle Medicine).",
+            "interventions": "Ensuring total daily energy availability never drops below a studied ratio relative to body weight fat-free mass per day to prevent functional hypothalamic amenorrhea. Adjusting macronutrient profiles to provide sufficient complex carbohydrates on workout days to support the high metabolic demands of the follicular phase. Using resistance training as a primary clinical studied protocols for long-term skeleton preservation.",
+            "mechanisms": "Hypothalamic-pituitary activation via caloric availability, glucose disposal mechanics in muscle tissue during distinct cycle phases, and the relationship between physical loading and bone mineral density retention.",
+            "name": "Dr. Hazel Wallace",
+            "philosophy": "Clinical medicine and diagnostic frameworks must integrate targeted exercise science and functional nutrition as foundational therapies to stabilize the menstrual cycle, prevent lifestyle diseases, and protect bone density.",
+            "pill": "community",
+            "proof": {
+              "authors": "Hazel Wallace",
+              "citation": "Hazel Wallace. Female Factor. Hodder & Stoughton. 2022.",
+              "journal": "Hodder & Stoughton",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Female Factor",
+              "url": "https://openlibrary.org/works/OL26868894W",
+              "verified": true,
+              "year": "2022"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 7 (Advanced Gastroenterology) and Block 8 (Nutrition Science).",
+            "interventions": "Incorporating traditional nutrient-dense fats (butter, tallow, lard from pasture-raised sources) into daily nutrition. Implementing strict soaking and slow-fermentation techniques for all grains, seeds, and legumes to deactivate digestive inhibitors, and prioritizing traditional homemade bone broths to support gut-mucosal matrixes.",
+            "mechanisms": "Fat-soluble vitamin synergy (Vitamins A, D, and K2 active interactions), phytic acid breakdown in grains through fermentation, and cellular membrane stability via saturated fat intake.",
+            "name": "Sally Fallon Morell",
+            "philosophy": "Ancestral nutrition and the complete restoration of traditional fats, pasture-raised animal proteins, and historical food preparation methods (like fermentation and soaking) to counter modern degenerative diseases.",
+            "pill": "community",
+            "proof": {
+              "authors": "Sally Fallon Morell",
+              "citation": "Sally Fallon Morell. Nourishing Fats. Grand Central Publishing. 2017.",
+              "journal": "Grand Central Publishing",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Nourishing Fats",
+              "url": "https://openlibrary.org/works/OL29646051W",
+              "verified": true,
+              "year": "2017"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 16 (Biological Dentistry) and Block 8 (Nutrition Science).",
+            "interventions": "Structurally eliminating all refined sugars, white flours, and industrial vegetable oils from the diet. Maximizing foods containing exceptionally high concentrations of fat-soluble vitamins (organ meats, wild fish eggs, and high-vitamin grass-fed butter) to preserve the dental arch and protect systemic bone matrices.",
+            "mechanisms": "Activator X (Vitamin K2) regulation of calcium deposition, bone matrix mineralization, and dental pulp immunity driven by fat-soluble vitamin concentrations.",
+            "name": "Dr. Weston A. Price",
+            "philosophy": "Dental health and facial architecture are structural reflections of full-body nutrition. Isolated indigenous populations consuming non-industrialized, nutrient-dense diets display perfect dental arches and complete immunity to chronic disease.",
+            "pill": "community",
+            "proof": {
+              "authors": "Weston A. Price, Weston Andrew Price",
+              "citation": "Weston A. Price, Weston Andrew Price. Nutrition and physical degeneration. Price Pottenger Nutrition; 8th edition J. 1938.",
+              "journal": "Price Pottenger Nutrition; 8th edition J",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Nutrition and physical degeneration",
+              "url": "https://openlibrary.org/works/OL98980W",
+              "verified": true,
+              "year": "1938"
+            }
+          }
+        ],
+        "locked": 22,
+        "query": [
+          "menopause",
+          "bone"
+        ],
+        "total": 31
+      },
+      "status": 200
+    },
+    "sleep": {
+      "data": {
+        "count": 4,
+        "items": [
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 6 (Chronobiology and Sleep Architecture) and Block 10 (Preventative Cardiology).",
+            "interventions": "Enforcing strict sleep-wake hygiene to optimize nocturnal melatonin surges for ovarian health. Implementing early time-restricted feeding (eating a substantial breakfast and finishing meals by 6:00 PM) to align insulin sensitivity with natural circadian pathways. Utilizing targeted supplemental melatonin and morning bright-light exposure to regulate cycle timing.",
+            "mechanisms": "Estrogen receptor alpha and beta distribution in peripheral tissues, circadian control of luteinizing hormone (LH) surges, melatonin-mediated ovarian follicle protection, and the inflammatory pathways of Polycystic Ovary Syndrome (PCOS).",
+            "name": "Dr. Felice Gersh",
+            "philosophy": "Integrated gynecology anchored in circadian biology. The female reproductive system and endocrine outputs are structurally synced to the master clock of the suprachiasmatic nucleus and peripheral cellular clocks.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Parker J, O'Brien C, Hawrelak J, Gersh FL",
+              "citation": "Parker J, O'Brien C, Hawrelak J, Gersh FL. Polycystic Ovary Syndrome: An Evolutionary Adaptation to Lifestyle and the Environment. International journal of environmental research and public health. 2022.",
+              "journal": "International journal of environmental research and public health",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Polycystic Ovary Syndrome: An Evolutionary Adaptation to Lifestyle and the Environment.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/35162359/",
+              "verified": true,
+              "year": "2022"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 4 (Cellular Longevity) and Block 5 (Neuroplasticity and Brain Health).",
+            "interventions": "Utilizing transdermal bioidentical estradiol to bypass first-pass hepatic metabolism and protect vascular endothelial integrity. Introducing oral micronized progesterone to provide neuroprotection, support deep sleep architecture, and ensure endometrial safety. Implementing resistance training to counter the accelerated sarcopenia that follows midlife estrogen drops.",
+            "mechanisms": "Estrogen withdrawal pathways in endothelial tissues, down-regulation of brain glucose metabolism due to loss of estradiol protection, osteoclast overactivity in bone matrices, and systemic macrophage polarization into pro-inflammatory states.",
+            "name": "Dr. Louise Newson",
+            "philosophy": "Evidence-based perimenopause and menopause management centered on treating systemic hormone deficiency as a long-term cardiovascular, metabolic, and neuro-inflammatory health risk rather than an isolated aging transition.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Glynne S, Reisel D, Kamal A, Neville A, McColl L, Lewis R, Newson L, et al.",
+              "citation": "Glynne S, Reisel D, Kamal A, Neville A, McColl L, Lewis R, Newson L, et al. The range and variation in serum estradiol concentration in perimenopausal and postmenopausal women treated with transdermal estradiol in a real-world setting: a cross-sectional study. Menopause (New York, N.Y.). 2025.",
+              "journal": "Menopause (New York, N.Y.)",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "The range and variation in serum estradiol concentration in perimenopausal and postmenopausal women treated with transdermal estradiol in a real-world setting: a cross-sectional study.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39689249/",
+              "verified": true,
+              "year": "2025"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 9 (Functional Medicine) and Block 16 (Mind-Body Medicine).",
+            "interventions": "Consuming high-alkaline green vegetables and mineral infusions to optimize urine pH before introducing low-carbohydrate ketogenic macronutrient ratios. Utilizing targeted botanicals like Maca to support adrenal health and stabilize DHEA levels. Prioritizing daily connection and touch practices to systematically drive oxytocin production, helping to counter the cortisol patterns that disrupt midlife sleep and metabolism.",
+            "mechanisms": "Cortisol-induced progesterone depletion (\"progesterone steal\"), oxytocin-mediated down-regulation of the sympathetic nervous system, cellular acidosis driven by metabolic stress, and its subsequent impact on insulin efficiency.",
+            "name": "Dr. Anna Cabeca",
+            "philosophy": "Managing the major transitions of perimenopause and menopause requires pairing an alkaline-rich, low-glycemic nutritional framework with conscious stress management to balance the opposing relationship between cortisol and oxytocin.",
+            "pill": "community",
+            "proof": {
+              "authors": "Anna Cabeca",
+              "citation": "Anna Cabeca. Keto-Green 16. Random House Publishing Group. 2020.",
+              "journal": "Random House Publishing Group",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Keto-Green 16",
+              "url": "https://openlibrary.org/works/OL20758346W",
+              "verified": true,
+              "year": "2020"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 1 (Female Cycle Health) and Block 9 (Functional Medicine and Immunology).",
+            "interventions": "Implementing evidence-based botanical protocols using Black Cohosh or Chasteberry for cycle and menopausal symptoms, ensuring no negative drug-herb interactions occur. Utilizing traditional botanical teas and extracts to gently regulate sleep architecture and manage chronic low-grade stress pathways.",
+            "mechanisms": "Hepatic Phase I/II enzyme interactions with botanical compounds, central nervous system calming via GABA-ergic herbs, and immunomodulatory pathways of plant polysaccharides.",
+            "name": "Dr. Tieraona Low Dog",
+            "philosophy": "Blending the deep wisdom of Native American herbalism and traditional botanical practices with modern, peer-reviewed clinical safety data to deliver effective integrative care for women's lifecycle phases.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Dog TL, Marles R, Mahady G, Gardiner P, Ko R, Barnes J, Sarma ND, et al.",
+              "citation": "Dog TL, Marles R, Mahady G, Gardiner P, Ko R, Barnes J, Sarma ND, et al. Assessing safety of herbal products for menopausal complaints: an international perspective. Maturitas. 2010.",
+              "journal": "Maturitas",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Assessing safety of herbal products for menopausal complaints: an international perspective.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/20451336/",
+              "verified": true,
+              "year": "2010"
+            }
+          }
+        ],
+        "locked": 39,
+        "query": [
+          "sleep"
+        ],
+        "total": 43
+      },
+      "status": 200
+    },
+    "thyroid": {
+      "data": {
+        "count": 6,
+        "items": [
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 8 (Metabolic Health) and Block 13 (Precision Endocrinology).",
+            "interventions": "Restricting fasting protocols strictly to the low-hormone follicular phase (days 1-10 of the cycle). Completely avoiding extended fasting windows (keeping to a conservative 12-14 hour structural break) during the one week prior to menstruation (luteal phase) to preserve the nutrients and energy needed for progesterone production. Maintaining high micronutrient and protein density during eating windows.",
+            "mechanisms": "Kisspeptin neuron sensitivity to caloric deprivation, upregulation of reverse T3 (rT3) during prolonged stress, down-regulation of gonadotropin-releasing hormone (GnRH), and cortisol-mediated suppression of progesterone synthesis.",
+            "name": "Dr. Cynthia Thurlow",
+            "philosophy": "Intermittent fasting protocols cannot be applied uniformly across genders. Fasting windows must be dynamically modified to protect the sensitive female hypothalamic-pituitary-gonadal (HPG) axis and thyroid function.",
+            "pill": "community",
+            "proof": {
+              "authors": "Cynthia Thurlow",
+              "citation": "Cynthia Thurlow. Intermittent Fasting Transformation. Avery. 2022.",
+              "journal": "Avery",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Intermittent Fasting Transformation",
+              "url": "https://openlibrary.org/works/OL26599626W",
+              "verified": true,
+              "year": "2022"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 16 (Mind-Body Medicine) and Block 9 (Functional Medicine).",
+            "interventions": "Integrating somatic stress-release exercises, journal processing, and pelvic mindfulness practices into daily routines to actively lower sympathetic dominance. Using whole-food, plant-enriched nutritional frameworks to improve vascular elasticity and support natural pelvic circulatory flow. Encouraging active documentation of the cycle to identify recurring emotional and physical patterns.",
+            "mechanisms": "Autonomic nervous system regulation of pelvic blood flow, nitric oxide release in reproductive tissues, the impact of emotional trauma on HPA-axis setpoints, and thyroid-ovarian interaction loops.",
+            "name": "Dr. Christiane Northrup",
+            "philosophy": "A foundational pioneer of the mind-body hormone connection, asserting that emotional well-being, intuition, and processing life transitions are physically mirrored in the neuroendocrine networks of the female pelvic floor and reproductive organs.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Northrup C",
+              "citation": "Northrup C. Christiane Northrup, MD: a pioneer in the field of women's health. Alternative therapies in health and medicine. 2007.",
+              "journal": "Alternative therapies in health and medicine",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Christiane Northrup, MD: a pioneer in the field of women's health.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/17515026/",
+              "verified": true,
+              "year": "2007"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 13 (Precision Endocrinology) and Block 9 (Functional Medicine).",
+            "interventions": "Modifying workout intensities to completely avoid overtraining syndromes that spike evening cortisol and suppress thyroid function. Implementing a individualized carbohydrate tolerance test to find the exact daily intake that supports energy without triggering insulin-driven ovarian androgen surges. Utilizing targeted botanicals like Licorice and Ashwagandha to balance unstable cortisol curves.",
+            "mechanisms": "Cortisol-mediated down-regulation of the conversion of thyroxine (T4) to triiodothyronine (T3), insulin-induced elevation of free testosterone, and sympathetic nervous system depletion of progesterone.",
+            "name": "Dr. Brooke Kalanick",
+            "philosophy": "Naturopathic endocrinology focused on treating overlapping hormonal issues (such as simultaneous thyroid stagnation, adrenal fatigue, and PCOS) by fixing the foundational HPA-axis first.",
+            "pill": "community",
+            "proof": {
+              "authors": "Dowdell, Joe, Kalanick, Brooke",
+              "citation": "Dowdell, Joe, Kalanick, Brooke. Ultimate You. Rodale Books. 2010.",
+              "journal": "Rodale Books",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Ultimate You",
+              "url": "https://openlibrary.org/works/OL31551925W",
+              "verified": true,
+              "year": "2010"
+            }
+          },
+          {
+            "block": 1,
+            "block_title": "Advanced Female Endocrinology & Cycle Health",
+            "category": "academic",
+            "cross_links": "Direct biochemical connections to Block 13 (Precision Endocrinology) and Block 9 (Functional Medicine).",
+            "interventions": "Mapping specific symptom patterns and lab biomarkers into personalized hormone profiles. Utilizing targeted, bioidentical hormone replacement therapy when clinically needed, always combining it with foundational lifestyle shifts, liver clearance protocols, and stress reduction strategies to support long-term safety.",
+            "mechanisms": "The balance between estrogen and progesterone, thyroid hormone conversion efficiency, cortisol synthesis rhythms across the HPA axis, and androgen processing pathways.",
+            "name": "Dr. Shawn Tassone",
+            "philosophy": "Medical informatics paired with integrative gynecology, mapping women's unique hormonal imbalances into distinct, recognizable profiles to customize medical, botanical, and lifestyle therapies.",
+            "pill": "academic",
+            "proof": {
+              "authors": "Schuler CB, Sayre AB, Zakaria L, Tassone S, Rinehart A, Harris R",
+              "citation": "Schuler CB, Sayre AB, Zakaria L, Tassone S, Rinehart A, Harris R. Energy Allocation Resilience and Endocrine Integration. International journal of molecular sciences. 2026.",
+              "journal": "International journal of molecular sciences",
+              "label": "Peer-Reviewed Research Reference",
+              "note": null,
+              "source_type": "Peer-Reviewed Journal Study",
+              "title": "Energy Allocation Resilience and Endocrine Integration.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41683768/",
+              "verified": true,
+              "year": "2026"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 7 (Advanced Gastroenterology) and Block 9 (Functional Medicine).",
+            "interventions": "Personalizing nutrition templates based on a patient's metabolic profile and Ayurvedic dosha. Utilizing acupuncture meridian logic alongside functional supplements (like methylated folate or specific digestive enzymes) to resolve chronic gut dysbiosis and reverse unexplained fatigue loops.",
+            "mechanisms": "Comprehensive lab tracking (complete thyroid, nutrients, gut mapping) linked to Eastern energy channel balances, hepatic detoxification capability, and systemic gut microbiome health.",
+            "name": "Dr. Tasneem Bhatia",
+            "philosophy": "East-West multi-system medicine, integrating the diagnostic precision of Western blood work and functional testing with the constitutional frameworks of Ayurveda and Traditional Chinese Medicine.",
+            "pill": "community",
+            "proof": {
+              "authors": "Tasneem Bhatia",
+              "citation": "Tasneem Bhatia. 21-Day Belly Fix. Random House Publishing Group. 2017.",
+              "journal": "Random House Publishing Group",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "21-Day Belly Fix",
+              "url": "https://openlibrary.org/works/OL21082382W",
+              "verified": true,
+              "year": "2017"
+            }
+          },
+          {
+            "block": 3,
+            "block_title": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+            "category": "academic",
+            "cross_links": "Connects to Block 1 (Female Cycle Health) and Block 16 (Mind-Body Medicine).",
+            "interventions": "Restructuring the daily schedule to prioritize yin-building activities (rest, quiet, steady pacing) over yang-dominant stress patterns. Implementing gentle, whole-food dietary parameters that support liver function and avoid overloading the nervous system with caffeine and refined sugars.",
+            "mechanisms": "The HPA and HPG axes interaction loop, stress-induced autonomic dysregulation, liver qi stagnation affecting estrogen clearance, and thyroid hormone preservation.",
+            "name": "Dr. Claudia Welch",
+            "philosophy": "Hormonal balance achieved by understanding how modern biochemical stress pathways (cortisol, adrenaline) directly impact and deplete Eastern energetic matrices (Yin, Yang, Prana).",
+            "pill": "community",
+            "proof": {
+              "authors": "Claudia Welch",
+              "citation": "Claudia Welch. Balance Your Hormones, Balance Your Life. Hachette Books. 2011.",
+              "journal": "Hachette Books",
+              "label": "Community & Educational Framework — Primary Resource Link",
+              "note": null,
+              "source_type": "Published Book / Primary Resource",
+              "title": "Balance Your Hormones, Balance Your Life",
+              "url": "https://openlibrary.org/works/OL27073514W",
+              "verified": true,
+              "year": "2011"
+            }
+          }
+        ],
+        "locked": 11,
+        "query": [
+          "thyroid"
+        ],
+        "total": 17
+      },
+      "status": 200
+    },
+    "zzzz-no-match": {
+      "data": {
+        "count": 0,
+        "items": [],
+        "locked": 0,
+        "query": [
+          "zzzz-no-match"
+        ],
+        "total": 0
+      },
+      "status": 200
+    }
+  },
+  "visible": [
+    "Dr. Stacy Sims",
+    "Dr. Jolene Brighten",
+    "Dr. Lara Briden",
+    "Dr. Felice Gersh",
+    "Dr. Louise Newson",
+    "Dr. Jerilynn Prior",
+    "Dr. Nicole Avena",
+    "Dr. Alyson McGregor",
+    "Dr. Cynthia Thurlow",
+    "Dr. Fatima Cody Stanford",
+    "Dr. Anna Cabeca",
+    "Dr. Mindy Pelz",
+    "Dr. Stephanie Estima",
+    "Dr. Christiane Northrup",
+    "Dr. Mary Claire Haver",
+    "Dr. Anita Mitra",
+    "Dr. Mariza Snyder",
+    "Dr. Hazel Wallace",
+    "Dr. Brooke Kalanick",
+    "Dr. Suzanne Gilberg-Lenz",
+    "Dr. Shawn Tassone",
+    "Dr. Alyssa Dweck",
+    "Dr. Cleopatra Abdou (Kamperveen)",
+    "Dr. Paul Turek",
+    "Dr. Marc Sklar",
+    "Dr. Natalie Crawford",
+    "Dr. Lora Shahine",
+    "Dr. Aimée Eyvazzadeh",
+    "Dr. Stephanie Beall",
+    "Dr. Thomas Price",
+    "Dr. Kristin Bendikson",
+    "Dr. Llaila Afrika",
+    "Dr. Vasant Lad",
+    "Dr. Sarika Arora",
+    "Dr. Tieraona Low Dog",
+    "Dr. Tasneem Bhatia",
+    "Dr. Angela Wu",
+    "Dr. Claudia Welch",
+    "Dr. Pratima Raichur",
+    "Dr. Chiti Parikh",
+    "Dr. Gail Harrison",
+    "Dr. Gladys McGarey",
+    "Dr. Beverley Chalmers",
+    "Sally Fallon Morell",
+    "Dr. Weston A. Price"
+  ]
+}

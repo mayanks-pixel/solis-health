@@ -1,0 +1,49 @@
+{
+ "_about": "Hand-written Section 2 / Section 3 text for Foundational cards whose generated text repeated Section 2 or used a placeholder. Keys are card ids (unchanged). Applied by vault_schema.article_profile. Educational, non-prescriptive.",
+ "ortho-saul-01": {"interventions": "Studied approaches describe ascorbic acid given in divided amounts and adjusted to individual bowel tolerance during acute illness, documented in clinical case series rather than controlled trials."},
+ "ortho-saul-03": {"interventions": "Studied approaches compare dietary magnesium sources with supplemental forms that differ in absorption, and track symptom change alongside serum and red-cell magnesium as markers of status."},
+ "chrono-lunar-02": {"interventions": "Large app-based studies describe logging bleed start dates over several cycles, so that a personal average and normal range can be read instead of comparing against a fixed 28-day template."},
+ "light-01": {"interventions": "Laboratory studies compare evening light of different wavelengths and brightness, and look at dimmer, warmer light or screen filters before bed as ways to reduce melatonin delay."},
+ "light-02": {"interventions": "Circadian studies examine outdoor daylight soon after waking, and compare its effect on the body clock with indoor lighting of the same duration."},
+ "endo-01": {"interventions": "Studies of cycle phases track hormones across the follicular, ovulatory and luteal phases and compare glucose response, recovery and sleep between phases, rather than testing a single intervention."},
+ "endo-04": {"interventions": "Training studies compare programmes that put more volume in the follicular phase with evenly spread programmes, measuring strength, muscle size and perceived recovery across the cycle."},
+ "patho-pcos-01": {"interventions": "Studied approaches in PCOS include the order in which foods are eaten at a meal, regular resistance exercise, and inositol trials, each measured against glucose and insulin responses."},
+ "patho-pcos-02": {"interventions": "Clinical studies describe screening for obstructive sleep apnoea in PCOS with questionnaires and overnight sleep studies, and follow insulin resistance once apnoea is treated."},
+ "patho-endo-01": {"interventions": "Studies in endometriosis-related pain examine slow-paced breathing, vagus-nerve stimulation and other parasympathetic approaches, measuring heart-rate variability and reported pain."},
+ "patho-meno-02": {"interventions": "Trials after menopause compare supervised high-intensity resistance and impact training with lower-intensity programmes, measuring bone mineral density, muscle strength and physical function."},
+ "patho-fibroid-01": {"interventions": "Clinical guidance describes measuring menstrual blood loss (pad or cup counts, pictorial charts) and checking ferritin and haemoglobin to decide when heavy bleeding needs medical assessment."},
+ "patho-anticoag-01": {"interventions": "Studies of women taking anticoagulants describe recording flow duration and volume against a pre-treatment baseline, and coordinating with the prescribing clinician when bleeding changes."},
+ "vault-036-alkaline-iron-reconstitution": {"interventions": "Research on iron status compares dietary haem and non-haem iron, factors that raise or lower absorption (such as vitamin C or tea with meals), and monitoring ferritin during heavy menstrual loss."},
+ "vault-039-normal-endocrine-cascades": {"interventions": "Reference texts describe charting basal body temperature, LH test results and cycle-day hormone tests as ways the phases of a normal cycle are observed, rather than a treatment."},
+ "CORPUS_SYMPTOM_HOT_FLASHES_01": {"interventions": "Studied approaches for hot flushes include hormone therapy, non-hormonal medicines, cognitive behavioural therapy and herbal preparations such as black cohosh, each compared with placebo for flush frequency."},
+ "vault-046-kinanthropometry-skeletal-frame": {
+   "mechanisms": "Body-composition science separates frame size (bone breadths such as wrist and knee), bone mineral content and lean mass. Standardised measurements, including skinfolds, girths, bone breadths and DEXA, describe how these differ between people of the same height and weight, which changes expected strength, recovery and energy needs.",
+   "interventions": "Studies use repeated anthropometric and DEXA measurement over time to describe change in lean mass and bone, rather than comparing an individual with a single population norm."},
+ "vault-047-bilateral-ovarian-dynamics": {
+   "mechanisms": "Ovulation alternates between ovaries irregularly rather than strictly month by month. Fukuda's data suggest ovulation from the right ovary is associated with higher pregnancy rates than from the left, and one-sided mid-cycle pain (mittelschmerz) often marks the ovulating side.",
+   "interventions": "Studies track the ovulating side with ultrasound follicle monitoring and compare it with reported one-sided mid-cycle pain and cycle length over consecutive cycles."},
+ "vault-048-histamine-mast-cell-endocrinology": {
+   "mechanisms": "Mast cells carry estrogen receptors; higher estradiol can increase histamine release, and histamine in turn can stimulate estrogen production. Reduced activity of the enzyme diamine oxidase (DAO), which breaks down dietary histamine, is linked with headaches, flushing and gut symptoms that may cluster around ovulation and before a period.",
+   "interventions": "Clinical studies examine low-histamine diets, DAO enzyme measurement and antihistamine trials, tracking symptoms against cycle phase."},
+ "vault-049-luteal-sleep-architecture": {
+   "mechanisms": "After ovulation, progesterone raises core body temperature by roughly 0.3–0.5 °C and changes sleep: EEG studies show more sleep spindles, slightly less REM sleep and more night-time waking in the late luteal phase, even in healthy women with no sleep complaint.",
+   "interventions": "Sleep studies compare bedroom temperature, the timing of evening light and caffeine, and sleep-schedule regularity across phases, using polysomnography and sleep diaries."},
+ "vault-050-autonomic-vagal-tone": {
+   "mechanisms": "Heart-rate variability reflects the balance between the sympathetic and parasympathetic nervous systems. Real-life stress lowers high-frequency (vagal) HRV and raises sympathetic markers; across the cycle, vagal HRV tends to be higher in the follicular phase and lower in the luteal phase.",
+   "interventions": "Studies use HRV monitoring alongside slow-breathing practice, stress-management programmes and recovery days, comparing results by cycle phase."},
+ "vault-051-glycemic-insulin-phase-mapping": {
+   "mechanisms": "In the BioCycle study, insulin resistance (HOMA-IR) changed across the cycle, rising in the luteal phase alongside progesterone, while estradiol was associated with better insulin sensitivity in the follicular phase.",
+   "interventions": "Studies compare glucose responses to the same meals in different phases, measured with continuous glucose monitors, and look at whether movement after meals blunts luteal-phase rises."},
+ "vault-052-gut-estrobolome": {
+   "mechanisms": "The estrobolome is the set of gut bacterial genes that metabolise estrogen. Bacterial beta-glucuronidase reactivates estrogens the liver has packaged for excretion, so they are reabsorbed. Changes in gut bacteria can therefore raise or lower the amount of estrogen circulating.",
+   "interventions": "Research measures stool beta-glucuronidase activity and microbiome composition, and examines dietary fibre and fermented foods for their effect on estrogen recirculation."},
+ "vault-053-oral-periodontal-microbiome": {
+   "mechanisms": "Gum tissue carries estrogen and progesterone receptors. Progesterone increases small-vessel permeability and changes the local immune response, so gums may bleed or swell more around ovulation and before a period, and some oral bacteria multiply more during these phases.",
+   "interventions": "Dental studies compare gum-bleeding indices across cycle phases and examine routine professional cleaning and oral-hygiene timing against these changes."},
+ "vault-055-renal-aldosterone-fluid": {
+   "mechanisms": "Estrogen and progesterone affect fluid balance: estrogen lowers the threshold for thirst and vasopressin release, while progesterone competes with aldosterone at the kidney and is followed by a rise in aldosterone. Together these shift sodium and water retention in the luteal phase.",
+   "interventions": "Studies measure plasma volume, sodium excretion and body weight across phases, and compare different sodium and fluid intakes for their effect on luteal-phase fluid retention."},
+ "vault-056-fitzpatrick-photobiology": {
+   "mechanisms": "The Fitzpatrick scale groups skin into types I–VI by how easily it burns and tans. Skin type predicts how quickly UV causes redness (minimal erythema dose) and how much vitamin D is made: darker skin needs longer sun exposure to make the same amount.",
+   "interventions": "Studies compare the length of UV exposure needed for vitamin D synthesis across skin types, using measured UV index and blood 25-hydroxyvitamin D levels."}
+}

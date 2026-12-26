@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "day_of_month",
+    "kind",
+    "text"
+  ],
+  "kind": "daily_opening"
+}

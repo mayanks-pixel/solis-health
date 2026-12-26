@@ -1,0 +1,252 @@
+{
+  "forecast": {
+    "confidence_band": "moderate",
+    "d_past": {
+      "mean": 35.0,
+      "n": 0,
+      "std": 2.5
+    },
+    "identity_mode": "default",
+    "points": [
+      {
+        "date": "{D0}",
+        "day_of_cycle": 21,
+        "p_menstrual": 0.0,
+        "p_ovulatory": 0.94
+      },
+      {
+        "date": "{D+1}",
+        "day_of_cycle": 22,
+        "p_menstrual": 0.0,
+        "p_ovulatory": 1.0
+      },
+      {
+        "date": "{D+2}",
+        "day_of_cycle": 23,
+        "p_menstrual": 0.001,
+        "p_ovulatory": 0.94
+      },
+      {
+        "date": "{D+3}",
+        "day_of_cycle": 24,
+        "p_menstrual": 0.002,
+        "p_ovulatory": 0.78
+      },
+      {
+        "date": "{D+4}",
+        "day_of_cycle": 25,
+        "p_menstrual": 0.004,
+        "p_ovulatory": 0.572
+      },
+      {
+        "date": "{D+5}",
+        "day_of_cycle": 26,
+        "p_menstrual": 0.011,
+        "p_ovulatory": 0.371
+      },
+      {
+        "date": "{D+6}",
+        "day_of_cycle": 27,
+        "p_menstrual": 0.027,
+        "p_ovulatory": 0.212
+      },
+      {
+        "date": "{D+7}",
+        "day_of_cycle": 28,
+        "p_menstrual": 0.057,
+        "p_ovulatory": 0.107
+      },
+      {
+        "date": "{D+8}",
+        "day_of_cycle": 29,
+        "p_menstrual": 0.111,
+        "p_ovulatory": 0.048
+      },
+      {
+        "date": "{D+9}",
+        "day_of_cycle": 30,
+        "p_menstrual": 0.199,
+        "p_ovulatory": 0.019
+      },
+      {
+        "date": "{D+10}",
+        "day_of_cycle": 31,
+        "p_menstrual": 0.326,
+        "p_ovulatory": 0.007
+      },
+      {
+        "date": "{D+11}",
+        "day_of_cycle": 32,
+        "p_menstrual": 0.488,
+        "p_ovulatory": 0.002
+      },
+      {
+        "date": "{D+12}",
+        "day_of_cycle": 33,
+        "p_menstrual": 0.668,
+        "p_ovulatory": 0.001
+      },
+      {
+        "date": "{D+13}",
+        "day_of_cycle": 34,
+        "p_menstrual": 0.836,
+        "p_ovulatory": 0.0
+      },
+      {
+        "date": "{D+14}",
+        "day_of_cycle": 35,
+        "p_menstrual": 0.956,
+        "p_ovulatory": 0.0
+      },
+      {
+        "date": "{D+15}",
+        "day_of_cycle": 1,
+        "p_menstrual": 1.0,
+        "p_ovulatory": 0.0
+      },
+      {
+        "date": "{D+16}",
+        "day_of_cycle": 2,
+        "p_menstrual": 0.956,
+        "p_ovulatory": 0.0
+      },
+      {
+        "date": "{D+17}",
+        "day_of_cycle": 3,
+        "p_menstrual": 0.836,
+        "p_ovulatory": 0.0
+      },
+      {
+        "date": "{D+18}",
+        "day_of_cycle": 4,
+        "p_menstrual": 0.668,
+        "p_ovulatory": 0.0
+      },
+      {
+        "date": "{D+19}",
+        "day_of_cycle": 5,
+        "p_menstrual": 0.488,
+        "p_ovulatory": 0.0
+      },
+      {
+        "date": "{D+20}",
+        "day_of_cycle": 6,
+        "p_menstrual": 0.326,
+        "p_ovulatory": 0.0
+      }
+    ],
+    "s_acute": {
+      "flags": [],
+      "magnitude": 0.24
+    },
+    "sigma_days": 3.34,
+    "suppress_fertility": false,
+    "w_wearable": {
+      "hrv_delta": 0.0,
+      "linked": true,
+      "magnitude": 0.0,
+      "rhr_delta": 0.0
+    }
+  },
+  "summary": {
+    "ancestry": "prefer_not_say",
+    "bbt_shift_verification": {
+      "baseline_bbt_c": 36.32,
+      "confidence": "verified",
+      "delta_c": 0.31,
+      "luteal_entry_date": "{D-5}",
+      "shift_bbt_c": 36.63,
+      "sustained_days": 3
+    },
+    "biometrics_linked": true,
+    "briefing": "Good day to you, Priya. You're on Day 21, in your ovulatory phase. Overnight, your resting heart rate was 61 bpm, HRV was around 41 ms, and you logged 7.4h of sleep. <sign-off:ovulatory>",
+    "cycle_index": 1,
+    "cycle_length": 35,
+    "cycle_length_estimating": false,
+    "cycle_uninitialized": false,
+    "day_of_cycle": 21,
+    "high_strain": false,
+    "hrt_type": null,
+    "latest_biometric": {
+      "bbt": 36.65,
+      "date": "{D-1}",
+      "daylight_minutes": null,
+      "diastolic": null,
+      "hrv": 41.0,
+      "id": "<id>",
+      "resp_rate": 14.5,
+      "rhr": 61,
+      "screen_time_pre_bed": null,
+      "sleep_deep": 1.2,
+      "sleep_light": 4.0,
+      "sleep_rem": 1.6,
+      "sleep_total": 7.4,
+      "source": "health_connect",
+      "systolic": null,
+      "user_id": "<uid>",
+      "weight_kg": null
+    },
+    "life_stage": "active_reproductive",
+    "moon": {
+      "age_days": 2.58,
+      "illumination": 7,
+      "phase": "Waxing Crescent"
+    },
+    "next_period": "{D+15}",
+    "next_period_window": {
+      "end": "{D+16}",
+      "half_width_days": 1,
+      "start": "{D+14}"
+    },
+    "non_bleeding": false,
+    "on_hrt": false,
+    "ovulation_day": 21,
+    "ovulation_side": {
+      "cycles_logged": 0,
+      "lean": null,
+      "p_left": 0.5,
+      "p_right": 0.5
+    },
+    "parallel_index": null,
+    "phase": {
+      "color": "#D4AF37",
+      "description": "Peak vitality. Communication, collaboration, and confidence are amplified.",
+      "label": "Ovulatory",
+      "phase": "ovulatory"
+    },
+    "related_articles": [
+      {
+        "category": "Endocrine Optimization",
+        "id": "endo-01",
+        "summary": "Hormonal phases create predictable changes in glucose tolerance, recovery, and cognition.",
+        "title": "Estrogen-progesterone phase mapping"
+      },
+      {
+        "category": "Pathological Counterbalances",
+        "id": "patho-pcos-02",
+        "summary": "PCOS triples the risk of obstructive sleep apnea — and apnea worsens insulin resistance.",
+        "title": "PCOS and sleep apnea screening"
+      },
+      {
+        "category": "Orthomolecular Medicine · Doctor Yourself",
+        "id": "ortho-saul-03",
+        "summary": "Dean's clinical work on magnesium deficiency symptomatology.",
+        "title": "Magnesium repletion and somatic tension dispersal"
+      }
+    ],
+    "rolling_cycle_baseline": {
+      "confidence": "fallback",
+      "cycles_used": 0,
+      "mean_days": 35,
+      "raw_mean": 35.0,
+      "stddev_days": 0.0,
+      "variance_days": 0.0
+    },
+    "suppress_cycle_ui": false,
+    "suppress_numerical_metrics": false,
+    "tier": "premium",
+    "today": "{D0}",
+    "track": null,
+    "vulnerability_flags": []
+  }
+}

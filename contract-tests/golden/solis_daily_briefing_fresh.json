@@ -1,0 +1,12 @@
+{
+  "biometrics_summary": "",
+  "current_phase": "Awaiting Entry",
+  "cycle_day": null,
+  "dynamic_sign_off": "Whenever you're ready, tap 'Log Today' on your dashboard so we can accurately map out your unique biological rhythm together.",
+  "full_briefing_text": "Good day to you. Since we haven't set your last cycle date yet, I'm waiting for your signal. Whenever you're ready, tap 'Log Today' on your dashboard so we can accurately map out your unique biological rhythm together.",
+  "greeting": "Good day to you.",
+  "overnight_data": {
+    "hrv_ms": null,
+    "sleep_hours": null
+  }
+}

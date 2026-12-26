@@ -1,0 +1,17 @@
+# Solis API v2 (Android). Python 3.11+
+fastapi==0.110.1
+python-multipart==0.0.33   # Form/File endpoints
+uvicorn==0.25.0
+motor==3.3.1
+pymongo==4.5.0
+pydantic==2.13.4
+python-dotenv
+httpx==0.28.1
+mongomock-motor==0.0.36  # request-scoped phone store (app/services/phone_store.py)
+mongomock==4.3.0
+reportlab==5.1.0   # /export/report.pdf
+anthropic>=0.40       # used when ANTHROPIC_API_KEY is set
+openai>=1.40          # used when OPENAI_API_KEY is set
+# emergentintegrations  # fallback when only EMERGENT_LLM_KEY is set (Emergent's private index)
+# tests
+pytest

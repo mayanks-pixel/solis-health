@@ -1,0 +1,84 @@
+{
+  "forecast": {
+    "confidence_band": "low",
+    "d_past": {
+      "mean": 28.0,
+      "n": 0,
+      "std": 2.5
+    },
+    "identity_mode": "default",
+    "note": "Tracking systemic baselines only — no cycle anchor on file.",
+    "points": [],
+    "s_acute": {
+      "flags": [],
+      "magnitude": 0.0
+    },
+    "suppress_fertility": false,
+    "w_wearable": {
+      "hrv_delta": null,
+      "linked": false,
+      "magnitude": 0.0,
+      "rhr_delta": null
+    }
+  },
+  "summary": {
+    "ancestry": "prefer_not_say",
+    "bbt_shift_verification": null,
+    "biometrics_linked": false,
+    "briefing": "Good day to you. Since we haven't set your last cycle date yet, I'm waiting for your signal. Whenever you're ready, tap 'Log Today' on your dashboard so we can accurately map out your unique biological rhythm together.",
+    "cycle_index": null,
+    "cycle_length": 28,
+    "cycle_length_estimating": false,
+    "cycle_uninitialized": true,
+    "day_of_cycle": null,
+    "high_strain": false,
+    "hrt_type": null,
+    "latest_biometric": null,
+    "life_stage": "active_reproductive",
+    "moon": {
+      "age_days": 2.58,
+      "illumination": 7,
+      "phase": "Waxing Crescent"
+    },
+    "next_period": null,
+    "next_period_window": null,
+    "non_bleeding": false,
+    "on_hrt": false,
+    "ovulation_day": null,
+    "ovulation_side": {
+      "cycles_logged": 0,
+      "lean": null,
+      "p_left": 0.5,
+      "p_right": 0.5
+    },
+    "parallel_index": null,
+    "phase": {
+      "color": "#A39E99",
+      "description": "Log your last period to begin tracking.",
+      "label": "Awaiting Entry",
+      "phase": "uninitialized"
+    },
+    "related_articles": [
+      {
+        "category": "Circadian / Light Mechanics",
+        "id": "light-02",
+        "summary": "10 minutes of outdoor light within 60 minutes of waking is the strongest free intervention you have.",
+        "title": "Morning sunlight anchors the cycle"
+      }
+    ],
+    "rolling_cycle_baseline": {
+      "confidence": "fallback",
+      "cycles_used": 0,
+      "mean_days": 28,
+      "raw_mean": 28.0,
+      "stddev_days": 0.0,
+      "variance_days": 0.0
+    },
+    "suppress_cycle_ui": false,
+    "suppress_numerical_metrics": false,
+    "tier": "free",
+    "today": "{D0}",
+    "track": null,
+    "vulnerability_flags": []
+  }
+}

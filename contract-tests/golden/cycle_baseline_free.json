@@ -1,0 +1,227 @@
+{
+  "forecast": {
+    "confidence_band": "tight",
+    "d_past": {
+      "mean": 28.0,
+      "n": 0,
+      "std": 2.5
+    },
+    "identity_mode": "default",
+    "points": [
+      {
+        "date": "{D0}",
+        "day_of_cycle": 10,
+        "p_menstrual": 0.009,
+        "p_ovulatory": 0.131
+      },
+      {
+        "date": "{D+1}",
+        "day_of_cycle": 11,
+        "p_menstrual": 0.003,
+        "p_ovulatory": 0.273
+      },
+      {
+        "date": "{D+2}",
+        "day_of_cycle": 12,
+        "p_menstrual": 0.001,
+        "p_ovulatory": 0.482
+      },
+      {
+        "date": "{D+3}",
+        "day_of_cycle": 13,
+        "p_menstrual": 0.0,
+        "p_ovulatory": 0.723
+      },
+      {
+        "date": "{D+4}",
+        "day_of_cycle": 14,
+        "p_menstrual": 0.0,
+        "p_ovulatory": 0.922
+      },
+      {
+        "date": "{D+5}",
+        "day_of_cycle": 15,
+        "p_menstrual": 0.0,
+        "p_ovulatory": 1.0
+      },
+      {
+        "date": "{D+6}",
+        "day_of_cycle": 16,
+        "p_menstrual": 0.0,
+        "p_ovulatory": 0.922
+      },
+      {
+        "date": "{D+7}",
+        "day_of_cycle": 17,
+        "p_menstrual": 0.0,
+        "p_ovulatory": 0.723
+      },
+      {
+        "date": "{D+8}",
+        "day_of_cycle": 18,
+        "p_menstrual": 0.001,
+        "p_ovulatory": 0.482
+      },
+      {
+        "date": "{D+9}",
+        "day_of_cycle": 19,
+        "p_menstrual": 0.003,
+        "p_ovulatory": 0.273
+      },
+      {
+        "date": "{D+10}",
+        "day_of_cycle": 20,
+        "p_menstrual": 0.009,
+        "p_ovulatory": 0.131
+      },
+      {
+        "date": "{D+11}",
+        "day_of_cycle": 21,
+        "p_menstrual": 0.023,
+        "p_ovulatory": 0.054
+      },
+      {
+        "date": "{D+12}",
+        "day_of_cycle": 22,
+        "p_menstrual": 0.057,
+        "p_ovulatory": 0.019
+      },
+      {
+        "date": "{D+13}",
+        "day_of_cycle": 23,
+        "p_menstrual": 0.121,
+        "p_ovulatory": 0.006
+      },
+      {
+        "date": "{D+14}",
+        "day_of_cycle": 24,
+        "p_menstrual": 0.231,
+        "p_ovulatory": 0.001
+      },
+      {
+        "date": "{D+15}",
+        "day_of_cycle": 25,
+        "p_menstrual": 0.391,
+        "p_ovulatory": 0.0
+      },
+      {
+        "date": "{D+16}",
+        "day_of_cycle": 26,
+        "p_menstrual": 0.59,
+        "p_ovulatory": 0.0
+      },
+      {
+        "date": "{D+17}",
+        "day_of_cycle": 27,
+        "p_menstrual": 0.791,
+        "p_ovulatory": 0.0
+      },
+      {
+        "date": "{D+18}",
+        "day_of_cycle": 28,
+        "p_menstrual": 0.943,
+        "p_ovulatory": 0.0
+      },
+      {
+        "date": "{D+19}",
+        "day_of_cycle": 1,
+        "p_menstrual": 1.0,
+        "p_ovulatory": 0.0
+      },
+      {
+        "date": "{D+20}",
+        "day_of_cycle": 2,
+        "p_menstrual": 0.943,
+        "p_ovulatory": 0.0
+      }
+    ],
+    "s_acute": {
+      "flags": [],
+      "magnitude": 0.12
+    },
+    "sigma_days": 2.92,
+    "suppress_fertility": false,
+    "w_wearable": {
+      "hrv_delta": null,
+      "linked": false,
+      "magnitude": 0.0,
+      "rhr_delta": null
+    }
+  },
+  "summary": {
+    "ancestry": "prefer_not_say",
+    "bbt_shift_verification": null,
+    "biometrics_linked": false,
+    "briefing": "Good day to you, Jane. You're on Day 10, in your follicular phase. To increase the biometric accuracy of your daily briefing by up to 80%, link your wearable device telemetry -- until then, Solis works from your logged inputs and cycle baseline only. <sign-off:follicular>",
+    "cycle_index": 1,
+    "cycle_length": 28,
+    "cycle_length_estimating": false,
+    "cycle_uninitialized": false,
+    "day_of_cycle": 10,
+    "high_strain": false,
+    "hrt_type": null,
+    "latest_biometric": null,
+    "life_stage": "active_reproductive",
+    "moon": {
+      "age_days": 2.58,
+      "illumination": 7,
+      "phase": "Waxing Crescent"
+    },
+    "next_period": "{D+19}",
+    "next_period_window": {
+      "end": "{D+20}",
+      "half_width_days": 1,
+      "start": "{D+18}"
+    },
+    "non_bleeding": false,
+    "on_hrt": false,
+    "ovulation_day": 14,
+    "ovulation_side": {
+      "cycles_logged": 0,
+      "lean": null,
+      "p_left": 0.5,
+      "p_right": 0.5
+    },
+    "parallel_index": null,
+    "phase": {
+      "color": "#E0E4CE",
+      "description": "Estrogen rising. Optimal window for high-intensity training and creative collaboration.",
+      "label": "Follicular",
+      "phase": "follicular"
+    },
+    "related_articles": [
+      {
+        "category": "Endocrine Optimization",
+        "id": "endo-01",
+        "summary": "Hormonal phases create predictable changes in glucose tolerance, recovery, and cognition.",
+        "title": "Estrogen-progesterone phase mapping"
+      },
+      {
+        "category": "Endocrine Optimization",
+        "id": "endo-04",
+        "summary": "Strength gains are not 'better' in any one phase — but recovery is.",
+        "title": "Resistance training across the cycle"
+      },
+      {
+        "category": "Normal Endocrine Cascades",
+        "id": "vault-039-normal-endocrine-cascades",
+        "summary": "Baseline reference for the HPO axis: FSH, estradiol, LH surge, corpus luteum, progesterone curve, biphasic BBT shift.",
+        "title": "Normal Endocrine Cascades — The Ovarian and Uterine Axis"
+      }
+    ],
+    "rolling_cycle_baseline": {
+      "confidence": "fallback",
+      "cycles_used": 0,
+      "mean_days": 28,
+      "raw_mean": 28.0,
+      "stddev_days": 0.0,
+      "variance_days": 0.0
+    },
+    "suppress_cycle_ui": false,
+    "suppress_numerical_metrics": false,
+    "tier": "free",
+    "today": "{D0}",
+    "track": null,
+    "vulnerability_flags": []
+  }
+}

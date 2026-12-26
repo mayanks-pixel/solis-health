@@ -1,0 +1,33 @@
+{
+  "bad": {
+    "data": {
+      "energy": 3,
+      "flow": "none",
+      "mood": 3,
+      "notes": null,
+      "pain": 1,
+      "raw_text": "something vague",
+      "saved": false,
+      "symptoms": []
+    },
+    "status": 200
+  },
+  "good": {
+    "data": {
+      "energy": 1,
+      "flow": "heavy",
+      "mood": 2,
+      "notes": "bad day",
+      "pain": 4,
+      "raw_text": "Heavy flow, awful cramps and a headache, energy is gone",
+      "saved": false,
+      "symptoms": [
+        "Cramps",
+        "Headache"
+      ]
+    },
+    "status": 200
+  },
+  "session_prefix": "parse",
+  "system_prompt": "You parse short, natural-language menstrual cycle log entries into strict JSON.\n\nOutput a SINGLE JSON object with these fields only:\n- flow: one of \"none\",\"light\",\"medium\",\"heavy\"\n- mood: integer 1..5\n- energy: integer 1..5\n- pain: integer 1..5\n- symptoms: array of short strings (Title Case), e.g. [\"Cramps\",\"Headache\"]\n- notes: short string or null\n\nRules:\n- If the user does not mention a field, use sensible defaults: flow=\"none\", mood=3, energy=3, pain=1, symptoms=[], notes=null.\n- Map intensity language: \"exhausted\"→energy=1, \"tired\"→energy=2, \"okay\"→energy=3, \"good\"→energy=4, \"amazing\"→energy=5. Same scale for mood. For pain: \"none\"=1, \"mild\"=2, \"moderate\"=3, \"severe\"=4, \"unbearable\"=5.\n- Map flow: \"spotting\"→light, \"light\"→light, \"medium\"/\"normal\"→medium, \"heavy\"/\"flooding\"→heavy.\n- Respond with ONLY the JSON object. No preamble, no markdown fences.\n"
+}

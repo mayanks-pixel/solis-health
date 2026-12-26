@@ -1,0 +1,261 @@
+{
+  "dtx": {
+    "data": {
+      "protocols": [
+        {
+          "duration_min": 8,
+          "framework": "DBT",
+          "id": "dbt_tipp",
+          "steps": [
+            {
+              "body": "Splash cold water on your face or hold an ice cube against your wrist for 30 seconds. This activates the mammalian dive reflex and drops heart rate quickly.",
+              "title": "Temperature"
+            },
+            {
+              "body": "60 seconds of jumping jacks, stair sprints, or shadow-boxing. Burn the cortisol surge.",
+              "title": "Intense exercise"
+            },
+            {
+              "body": "Inhale 4 seconds, exhale 8 seconds. Do 8 rounds. Longer exhales engage the vagal brake.",
+              "title": "Paced breathing"
+            },
+            {
+              "body": "Tense every muscle for 5 seconds, then release fully. Repeat 3 times. Notice the contrast.",
+              "title": "Paired muscle relaxation"
+            }
+          ],
+          "subtitle": "Use when emotions feel above 80/100.",
+          "title": "TIPP — Distress Tolerance for Acute Spikes"
+        },
+        {
+          "duration_min": 6,
+          "framework": "DBT",
+          "id": "dbt_radical_acceptance",
+          "steps": [
+            {
+              "body": "Out loud or silently: 'This is my body doing exactly what it is built to do. The pain is real and so is its end.'",
+              "title": "Name it"
+            },
+            {
+              "body": "Pain comes in waves. Set a 90-second timer and observe — most cramp peaks subside within that window.",
+              "title": "Observe the wave"
+            },
+            {
+              "body": "Soften your forehead, jaw, and hands. Open palms upward. The body cannot brace and accept at the same time.",
+              "title": "Half-smile + open palms"
+            },
+            {
+              "body": "Heat pad, warm tea, dim light, a soft text to a friend. Do exactly one thing.",
+              "title": "Choose one kindness"
+            }
+          ],
+          "subtitle": "Use when premenstrual or menstrual pain is the source of suffering.",
+          "title": "Radical Acceptance — Cycle-Phase Pain"
+        },
+        {
+          "duration_min": 30,
+          "framework": "CBT-I",
+          "id": "cbti_sleep_routine",
+          "steps": [
+            {
+              "body": "Two hours before target sleep time: overhead lights off, all screens to warmest filter or off entirely.",
+              "title": "Hard light cutoff"
+            },
+            {
+              "body": "Bedroom temperature ≤19°C. Cool sleep environment is the strongest free intervention for REM.",
+              "title": "Cool the room"
+            },
+            {
+              "body": "Write tomorrow's top 3 tasks on paper. Naming the load tells the brain it can stop rehearsing.",
+              "title": "Mental offload"
+            },
+            {
+              "body": "If you're not asleep in 20 minutes, get up, sit in dim light, read a paper book. Return only when sleepy. This is the core CBT-I rule.",
+              "title": "Bed = sleep only"
+            }
+          ],
+          "subtitle": "Use the same 4-step routine for two weeks to retrain sleep onset.",
+          "title": "The Pre-Sleep Routine — Stimulus Control"
+        },
+        {
+          "duration_min": 15,
+          "framework": "CBT-I",
+          "id": "cbti_morning_anchor",
+          "steps": [
+            {
+              "body": "Including weekends. Variable wake time is the #1 cause of insomnia perpetuation.",
+              "title": "Same wake time daily"
+            },
+            {
+              "body": "Even on overcast mornings — outdoor light is 10–100× brighter than indoor.",
+              "title": "10 minutes outdoor light"
+            },
+            {
+              "body": "Caffeine has an 8-hour half-life. A 10am cup is still 25% active at 6pm.",
+              "title": "Caffeine cutoff at 10am"
+            },
+            {
+              "body": "If you nap, keep it under 20 minutes and before 3pm.",
+              "title": "No napping past 3pm"
+            }
+          ],
+          "subtitle": "10 minutes of outdoor light within 60 minutes of waking, consistent wake time.",
+          "title": "Morning Anchor — Circadian Tightening"
+        }
+      ]
+    },
+    "status": 200
+  },
+  "dtx_details": {
+    "cbti_morning_anchor": {
+      "data": {
+        "duration_min": 15,
+        "framework": "CBT-I",
+        "id": "cbti_morning_anchor",
+        "steps": [
+          {
+            "body": "Including weekends. Variable wake time is the #1 cause of insomnia perpetuation.",
+            "title": "Same wake time daily"
+          },
+          {
+            "body": "Even on overcast mornings — outdoor light is 10–100× brighter than indoor.",
+            "title": "10 minutes outdoor light"
+          },
+          {
+            "body": "Caffeine has an 8-hour half-life. A 10am cup is still 25% active at 6pm.",
+            "title": "Caffeine cutoff at 10am"
+          },
+          {
+            "body": "If you nap, keep it under 20 minutes and before 3pm.",
+            "title": "No napping past 3pm"
+          }
+        ],
+        "subtitle": "10 minutes of outdoor light within 60 minutes of waking, consistent wake time.",
+        "title": "Morning Anchor — Circadian Tightening"
+      },
+      "status": 200
+    },
+    "cbti_sleep_routine": {
+      "data": {
+        "duration_min": 30,
+        "framework": "CBT-I",
+        "id": "cbti_sleep_routine",
+        "steps": [
+          {
+            "body": "Two hours before target sleep time: overhead lights off, all screens to warmest filter or off entirely.",
+            "title": "Hard light cutoff"
+          },
+          {
+            "body": "Bedroom temperature ≤19°C. Cool sleep environment is the strongest free intervention for REM.",
+            "title": "Cool the room"
+          },
+          {
+            "body": "Write tomorrow's top 3 tasks on paper. Naming the load tells the brain it can stop rehearsing.",
+            "title": "Mental offload"
+          },
+          {
+            "body": "If you're not asleep in 20 minutes, get up, sit in dim light, read a paper book. Return only when sleepy. This is the core CBT-I rule.",
+            "title": "Bed = sleep only"
+          }
+        ],
+        "subtitle": "Use the same 4-step routine for two weeks to retrain sleep onset.",
+        "title": "The Pre-Sleep Routine — Stimulus Control"
+      },
+      "status": 200
+    },
+    "dbt_radical_acceptance": {
+      "data": {
+        "duration_min": 6,
+        "framework": "DBT",
+        "id": "dbt_radical_acceptance",
+        "steps": [
+          {
+            "body": "Out loud or silently: 'This is my body doing exactly what it is built to do. The pain is real and so is its end.'",
+            "title": "Name it"
+          },
+          {
+            "body": "Pain comes in waves. Set a 90-second timer and observe — most cramp peaks subside within that window.",
+            "title": "Observe the wave"
+          },
+          {
+            "body": "Soften your forehead, jaw, and hands. Open palms upward. The body cannot brace and accept at the same time.",
+            "title": "Half-smile + open palms"
+          },
+          {
+            "body": "Heat pad, warm tea, dim light, a soft text to a friend. Do exactly one thing.",
+            "title": "Choose one kindness"
+          }
+        ],
+        "subtitle": "Use when premenstrual or menstrual pain is the source of suffering.",
+        "title": "Radical Acceptance — Cycle-Phase Pain"
+      },
+      "status": 200
+    },
+    "dbt_tipp": {
+      "data": {
+        "duration_min": 8,
+        "framework": "DBT",
+        "id": "dbt_tipp",
+        "steps": [
+          {
+            "body": "Splash cold water on your face or hold an ice cube against your wrist for 30 seconds. This activates the mammalian dive reflex and drops heart rate quickly.",
+            "title": "Temperature"
+          },
+          {
+            "body": "60 seconds of jumping jacks, stair sprints, or shadow-boxing. Burn the cortisol surge.",
+            "title": "Intense exercise"
+          },
+          {
+            "body": "Inhale 4 seconds, exhale 8 seconds. Do 8 rounds. Longer exhales engage the vagal brake.",
+            "title": "Paced breathing"
+          },
+          {
+            "body": "Tense every muscle for 5 seconds, then release fully. Repeat 3 times. Notice the contrast.",
+            "title": "Paired muscle relaxation"
+          }
+        ],
+        "subtitle": "Use when emotions feel above 80/100.",
+        "title": "TIPP — Distress Tolerance for Acute Spikes"
+      },
+      "status": 200
+    }
+  },
+  "insights": {
+    "data": {
+      "life_stage": "active_reproductive",
+      "phase": {
+        "color": "#E0E4CE",
+        "description": "Estrogen rising. Optimal window for high-intensity training and creative collaboration.",
+        "label": "Follicular",
+        "phase": "follicular"
+      },
+      "protocols": {
+        "cognitive": "Creative collaboration, brainstorming, launching new projects.",
+        "nutrition": "Carbohydrate tolerance is high -- fermented foods support estrogen-clearance pathways. PCOS: order protein (≥30 g) before carbs to blunt glucose spikes.",
+        "training": "Top of your high-intensity window. Heavy resistance and Zone 4–5 intervals are well-tolerated. Prioritize resistance training to improve insulin sensitivity."
+      },
+      "related_articles": [
+        {
+          "category": "Endocrine Optimization",
+          "id": "endo-01",
+          "summary": "Hormonal phases create predictable changes in glucose tolerance, recovery, and cognition.",
+          "title": "Estrogen-progesterone phase mapping"
+        },
+        {
+          "category": "Pathological Counterbalances",
+          "id": "patho-pcos-01",
+          "summary": "Order meals protein-first; resistance training 3-4×/week; consider myo+d-chiro inositol.",
+          "title": "PCOS: blunting glucose spikes"
+        },
+        {
+          "category": "Metabolic Recovery & Satiety",
+          "id": "ortho-metab-02",
+          "summary": "500 mg berberine, taken with meals, performs comparably to metformin on insulin sensitivity in PCOS and luteal-phase glucose excursions.",
+          "title": "Berberine and luteal-phase glucose stability"
+        }
+      ],
+      "safety_notes": []
+    },
+    "status": 200
+  }
+}

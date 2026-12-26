@@ -1,0 +1,122 @@
+{
+ "Dr. Shefali Kalyani": {
+  "kind": "authority",
+  "pill": "academic",
+  "reason": "hidden until verified: no paper or book of her own in PubMed/Europe PMC or Open Library; search hits are namesakes (nanoparticles, COVID)"
+ },
+ "Dr. Xavier de Radiguès (International Reproductive Health Focus)": {
+  "kind": "authority",
+  "pill": "academic",
+  "reason": "hidden until verified: not an author of the supplied eLife paper (Crossref lists Munday, Rosello, Edmunds, Funk); his own papers are on cholera/Ebola epidemiology"
+ },
+ "Dr. Sally Moorcroft": {
+  "kind": "authority",
+  "pill": "academic",
+  "reason": "hidden until verified: her only own source is a 2024 careers web article (Medic Footprints), not a book or clinical text"
+ },
+ "Dr. Gerard Dunne (Endometriosis)": {
+  "kind": "authority",
+  "pill": "academic",
+  "reason": "hidden until verified: no endometriosis paper or book under this name"
+ },
+ "Dr. Geetha Venkatesh": {
+  "kind": "authority",
+  "pill": "academic",
+  "reason": "hidden until verified: no Ayurveda paper or book under this name"
+ },
+ "Dr. Sarita Shrestha": {
+  "kind": "authority",
+  "pill": "academic",
+  "reason": "hidden until verified: no book of hers in Open Library; PubMed hits are namesakes"
+ },
+ "Dr. Hitoshi Naruse (Adenomyosis)": {
+  "kind": "authority",
+  "pill": "academic",
+  "reason": "hidden until verified: no paper of his on adenomyosis or uterine imaging found"
+ },
+ "Dr. Carrie Jones": {
+  "kind": "authority",
+  "pill": "community",
+  "reason": "hidden until verified: only namesake books found (Civil War history); no publication of her own on file"
+ },
+ "Dr. Helen Nuñez": {
+  "kind": "authority",
+  "pill": "academic",
+  "reason": "hidden until verified: only a namesake nursing paper found; nothing on her card's topic"
+ },
+ "Dr. Karen Coffee": {
+  "kind": "authority",
+  "pill": "community",
+  "reason": "hidden until verified: only a namesake religious book found"
+ },
+ "Dr. Lixin Huang": {
+  "kind": "authority",
+  "pill": "community",
+  "reason": "hidden until verified: only a namesake travel memoir found"
+ },
+ "Dr. Zach Bush": {
+  "kind": "authority",
+  "pill": "clinical",
+  "reason": "hidden until verified: only a namesake C. elegans genetics paper found; no book in Open Library"
+ },
+ "Dr. Alka Patel": {
+  "kind": "authority",
+  "pill": "clinical",
+  "reason": "hidden until verified: only namesake papers found"
+ },
+ "Dr. Robert Kelly": {
+  "kind": "authority",
+  "pill": "community",
+  "reason": "hidden until verified: only a namesake anthropology book found"
+ },
+ "Dr. Kelly Freeman": {
+  "kind": "authority",
+  "pill": "community",
+  "reason": "hidden until verified: textbook is by David Goldstein; her own authorship not shown in the registry"
+ },
+ "Dr. Ben Johnson": {
+  "kind": "authority",
+  "pill": "community",
+  "reason": "hidden until verified: only a namesake religious book found"
+ },
+ "Dr. Amanda Havard (Endometriosis)": {
+  "kind": "authority",
+  "pill": "community",
+  "reason": "hidden until verified: only a namesake fiction anthology found"
+ },
+ "Dr. Sven Petersen (Autonomic)": {
+  "kind": "authority",
+  "pill": "community",
+  "reason": "hidden until verified: only a namesake spine-trauma paper found"
+ },
+ "Dr. Kristina Kendall (Autonomic)": {
+  "kind": "authority",
+  "pill": "academic",
+  "reason": "hidden until verified: only a namesake spaceflight paper found"
+ },
+ "Dr. Julie Wiebe (Diaphragm-Pelvic Piston Focus)": {
+  "kind": "authority",
+  "pill": "clinical",
+  "reason": "hidden until verified: supplied book (ISBN 9781786784865) and earlier textbook are by other authors (Kim Vopni, Craig Liebenson)"
+ },
+ "Susan Belsinger (Local Tissue Inflammation Focus)": {
+  "kind": "authority",
+  "pill": "traditional",
+  "reason": "hidden until verified: her book is on herb gardening; the card describes vaginal cytokines, which is not her work"
+ },
+ "Dr. Teresa de los Santos (Mucosal Cellular Immunology Focus)": {
+  "kind": "authority",
+  "pill": "academic",
+  "reason": "hidden until verified: only a namesake T-cell signalling paper found"
+ },
+ "Dr. John Lykoudis (H. Pylori)": {
+  "kind": "authority",
+  "pill": "academic",
+  "reason": "hidden until verified: no paper of his own is indexed; the only source is a review written about him"
+ },
+ "Dr. Prosper Ménière (Vestibular)": {
+  "kind": "authority",
+  "pill": "academic",
+  "reason": "hidden until verified: his own 1861 paper is not indexed in PubMed or Open Library; the only source is a review about him"
+ }
+}

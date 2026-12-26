@@ -1,0 +1,58 @@
+{
+  "after_upgrade": {
+    "assistant_text": "Answer.",
+    "catch_up": [
+      "Answering what you asked on 12 Nov — “Why am I so tired before my period?”\n\nAnswer.",
+      "Answering what you asked on 12 Nov — “Is magnesium useful for cramps?”\n\nAnswer."
+    ],
+    "related_articles": [
+      {
+        "category": "Orthomolecular Medicine · Doctor Yourself",
+        "id": "ortho-saul-03",
+        "summary": "Dean's clinical work on magnesium deficiency symptomatology.",
+        "title": "Magnesium repletion and somatic tension dispersal"
+      },
+      {
+        "category": "Circadian / Light Mechanics",
+        "id": "light-01",
+        "summary": "A 2-hour window of bright 480nm-rich exposure shifts dim-light melatonin onset by 30–90 minutes.",
+        "title": "Pre-bed blue light suppresses melatonin onset"
+      },
+      {
+        "category": "Neurochemical & Mood Baselines",
+        "id": "ortho-mood-01",
+        "summary": "300–400 mg glycinated magnesium supports GABA-A receptor tone, calming late-luteal mood and improving sleep onset.",
+        "title": "Magnesium glycinate for GABA-tone & PMDD"
+      }
+    ],
+    "status": 200,
+    "vault_cards": []
+  },
+  "catch_up_prompt_tails": [
+    "puts.\n  verified source (shown on its card) [Peer-Reviewed Journal Study]: DNA methylation age of human tissues and cell types. — Horvath S · Genome biology 2013 · PMID 24138928 · https://pubmed.ncbi.nlm.nih.gov/24138928/\n- Dr. Aly Cohen [Environmental Medicine, Toxicology, and Science Policy]\n  mechanisms: Immune system hyper-reactivity loops, chemical-induced inflammatory cytokine release, bioaccumulation metrics, and endocrine disruptor pathways.\n  verified source (shown on its card) [Published Book / Primary Resource]: Integrative Environmental Medicine — Aly Cohen, Frederick S. vom Saal, Andrew Weil · Oxford University Press, Incorporated 2017 · https://openlibrary.org/works/OL21147427W",
+    "lton S · Sexual medicine reviews 2017 · PMID 27498209 · https://pubmed.ncbi.nlm.nih.gov/27498209/\n- Dr. Jon Kabat-Zinn (Sensory Body Awareness Focus) [Somatic Trauma & The Neuro-Visceral Emotional Axis]\n  mechanisms: Mindful sensory awareness reduces the hyper-amplification of pain pathways in the central nervous system, helping the user navigate severe cramps with far less mental exhaustion.\n  verified source (shown on its card) [Peer-Reviewed Journal Study]: The power of the human heart: a story of trauma and recovery and its implications for rehabilitation and healing. — Meili T, Kabat-Zinn J · Advances in mind-body medicine 2004 · PMID 15068105 · https://pubmed.ncbi.nlm.nih.gov/15068105/",
+    "der your reply shows the exact verified source listed with that entry here. When you discuss an entry, reference that same source (title, year, PMID when given) and never say there is no reference for it. Never cite a different paper for that entry, and never invent sources.\nVAULT ANSWER RULE (overrides any instinct to ask first): when the material above matches the question, the reply MUST open with the science: name the Vault card, explain its mechanism in plain words and cite its source. Do not open with clarifying questions; at most one short follow-up question may come at the end. Any safety line or urgent-care redirect required by the rules above always comes first, before the science."
+  ],
+  "catch_up_user_texts": [
+    "Why am I so tired before my period?",
+    "Is magnesium useful for cramps?",
+    "Thanks, and what about sleep?"
+  ],
+  "llm_calls_while_silent": 0,
+  "while_silent": [
+    {
+      "assistant_text": "Saved in your Vault — I'm holding this question for you. My voice returns next month, and answering it is the first thing I'll do.",
+      "catch_up": [],
+      "related_articles": [],
+      "status": 200,
+      "vault_cards": []
+    },
+    {
+      "assistant_text": "Saved in your Vault — that's 2 questions I'm holding for you now. My voice returns next month, and I'll work through every one of them then.",
+      "catch_up": [],
+      "related_articles": [],
+      "status": 200,
+      "vault_cards": []
+    }
+  ]
+}

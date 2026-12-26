@@ -1,0 +1,157 @@
+{
+  "answer": {
+    "assistant_text": "Dr. Stacy Sims points out that women are not small men, and Dr. Jolene Brighten describes post-birth-control patterns. Show me the proof.",
+    "catch_up": [],
+    "related_articles": [],
+    "status": 200,
+    "vault_cards": [
+      {
+        "name": "Dr. Stacy Sims",
+        "sha": "6ab97b86421eb14a"
+      },
+      {
+        "name": "Dr. Jolene Brighten",
+        "sha": "cc767f826f3d7fc7"
+      },
+      {
+        "name": "Dr. Dale Bredesen",
+        "sha": "93569b30e4a68975"
+      },
+      {
+        "name": "Dr. David Gems",
+        "sha": "5e8f035c2475b0c3"
+      },
+      {
+        "name": "Dr. Elissa Epel",
+        "sha": "5830f4cf45a7fd98"
+      }
+    ]
+  },
+  "cards_full": [
+    {
+      "block": 1,
+      "block_title": "Advanced Female Endocrinology & Cycle Health",
+      "category": "academic",
+      "fields": {
+        "Core Clinical/Traditional Philosophy": "\"Women are not small men.\" Exercise physiology, athletic performance, and metabolic recovery must be structurally tailored around the shifting hormonal realities of the menstrual cycle, perimenopause, and menopause, rather than relying on male-dominated clinical baselines.",
+        "Cross-Functional Links": "Direct biochemical connections to Block 14 (Sports Performance and Bioenergetics) and Block 8 (Metabolic Health and Energy Balance).",
+        "Key Mechanisms & Pathways": "High-hormone phase (luteal) vs. low-hormone phase (follicular) metabolic shifts. Progesterone-driven protein catabolism, estrogen-mediated glycogen sparing, central nervous system fatigue via elevated core temperature, and down-regulation of anabolic pathways during the luteal drop.",
+        "Studied Interventions": "Utilizing heavy resistance training and plyometrics during the low-hormone follicular phase to maximize neuromuscular power. Shifting to steady-state cardiovascular work and introducing targeted branched-chain amino acid (BCAA) supplementation pre-workout during the luteal phase to counter progesterone-induced muscle breakdown. Adding a studied amount of high-quality protein within 30 minutes post-exercise for optimal recovery."
+      },
+      "name": "Dr. Stacy Sims",
+      "pill": "academic",
+      "proof": {
+        "authors": "Sims ST, Heather AK",
+        "citation": "Sims ST, Heather AK. Myths and Methodologies: Reducing scientific design ambiguity in studies comparing sexes and/or menstrual cycle phases. Experimental physiology. 2018.",
+        "journal": "Experimental physiology",
+        "label": "Peer-Reviewed Research Reference",
+        "note": null,
+        "source_type": "Peer-Reviewed Journal Study",
+        "title": "Myths and Methodologies: Reducing scientific design ambiguity in studies comparing sexes and/or menstrual cycle phases.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30051938/",
+        "verified": true,
+        "year": "2018"
+      }
+    },
+    {
+      "block": 1,
+      "block_title": "Advanced Female Endocrinology & Cycle Health",
+      "category": "academic",
+      "fields": {
+        "Core Clinical/Traditional Philosophy": "Resolving \"Post-Birth Control Syndrome\" by proactively identifying and treating the systemic endocrine, metabolic, and neurological disruptions that occur following the discontinuation of hormonal contraceptives.",
+        "Cross-Functional Links": "Direct biochemical connections to Block 7 (Advanced Gastroenterology and Microbiome) and Block 9 (Functional Medicine and Autoimmunity).",
+        "Key Mechanisms & Pathways": "Hypothalamic-pituitary-ovary (HPO) axis suppression, hepatic sex hormone-binding globulin (SHBG) overproduction, intestinal dysbiosis, nutrient depletion (specifically vitamins B6, B12, folate, magnesium, and zinc), and temporary insulin resistance following synthetic hormone clearance.",
+        "Studied Interventions": "Implementing target hepatic clearance protocols using cruciferous vegetable extracts (DIM and Calcium D-Glucarate) to support Phase II liver detoxification. Rebuilding the gut mucosal barrier with therapeutic zinc carnosine, L-glutamine, and targeted spore-based probiotics. Supplementing with methylated B-complex vitamins to restore depleted cellular cofactors."
+      },
+      "name": "Dr. Jolene Brighten",
+      "pill": "community",
+      "proof": {
+        "authors": "Jolene Brighten",
+        "citation": "Jolene Brighten. Beyond the Pill. HarperCollins and Blackstone Audio. 2019.",
+        "journal": "HarperCollins and Blackstone Audio",
+        "label": "Community & Educational Framework — Primary Resource Link",
+        "note": null,
+        "source_type": "Published Book / Primary Resource",
+        "title": "Beyond the Pill",
+        "url": "https://openlibrary.org/works/OL20152682W",
+        "verified": true,
+        "year": "2019"
+      }
+    },
+    {
+      "block": 5,
+      "block_title": "Neuroplasticity, Neurobiology, and Nutritional Psychiatry",
+      "category": "academic",
+      "fields": {
+        "Core Clinical/Traditional Philosophy": "Neurodegenerative prevention and neuroplasticity; cognitive decline and early Alzheimer's disease are multi-factorial, systemic conditions driven by a mismatch in brain synaptoblastic (building) vs. synaptoclastic (destroying) signaling, which can be safely reversed using a comprehensive lifestyle protocol (ReCODE).",
+        "Cross-Functional Links": "Connects to Block 7 (Advanced Gastroenterology) and Block 8 (Metabolic Health).",
+        "Key Mechanisms & Pathways": "Amyloid precursor protein (APP) cleavage genetics, insulin resistance in the brain (Type 3 Diabetes), chronic neuro-inflammation via gut permeability, and blood-brain barrier vascular integrity.",
+        "Studied Interventions": "Implementing the \"KetoFLEX 12/3\" diet — a plant-forward, nutrient-dense ketogenic architecture with a minimum 12-hour fast daily and finishing food 3 hours before sleep to reverse brain insulin resistance. Enhancing brain-derived neurotrophic factor (BDNF) via targeted resistance exercise, and correcting chronic subclinical gut dysbiosis to lower neuro-inflammatory cytokine production."
+      },
+      "name": "Dr. Dale Bredesen",
+      "pill": "academic",
+      "proof": {
+        "authors": "Galvan V, Gorostiza OF, Banwait S, Ataie M, Logvinova AV, Sitaraman S, Bredesen DE, et al.",
+        "citation": "Galvan V, Gorostiza OF, Banwait S, Ataie M, Logvinova AV, Sitaraman S, Bredesen DE, et al. Reversal of Alzheimer's-like pathology and behavior in human APP transgenic mice by mutation of Asp664. Proceedings of the National Academy of Sciences of the United States of America. 2006.",
+        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "label": "Peer-Reviewed Research Reference",
+        "note": null,
+        "source_type": "Peer-Reviewed Journal Study",
+        "title": "Reversal of Alzheimer's-like pathology and behavior in human APP transgenic mice by mutation of Asp664.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16641106/",
+        "verified": true,
+        "year": "2006"
+      }
+    },
+    {
+      "block": 4,
+      "block_title": "Cellular Longevity, Epigenetics, and Genetics",
+      "category": "academic",
+      "fields": {
+        "Core Clinical/Traditional Philosophy": "Biogerontology and evolutionary genetics of aging, critiquing simplistic \"wear-and-tear\" aging models and identifying aging as a consequence of hyper-functional, non-optimized developmental genetic programs.",
+        "Cross-Functional Links": "Connects to Block 8 (Metabolic Health) and Block 4 (Genetics).",
+        "Key Mechanisms & Pathways": "Insulin/IGF-1 signaling cascades, vitellogenin-mediated autophagic death pathways, and genetic constraints on late-life longevity expansion.",
+        "Studied Interventions": "Implementing specialized nutritional and environmental strategies that safely down-regulate hyper-functional, overactive nutrient signaling pathways (such as overstimulated insulin and growth axes), which helps delay the onset of late-life chronic pathology."
+      },
+      "name": "Dr. David Gems",
+      "pill": "academic",
+      "proof": {
+        "authors": "Gems D, Partridge L",
+        "citation": "Gems D, Partridge L. Genetics of longevity in model organisms: debates and paradigm shifts. Annual review of physiology. 2013.",
+        "journal": "Annual review of physiology",
+        "label": "Peer-Reviewed Research Reference",
+        "note": null,
+        "source_type": "Peer-Reviewed Journal Study",
+        "title": "Genetics of longevity in model organisms: debates and paradigm shifts.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23190075/",
+        "verified": true,
+        "year": "2013"
+      }
+    },
+    {
+      "block": 4,
+      "block_title": "Cellular Longevity, Epigenetics, and Genetics",
+      "category": "academic",
+      "fields": {
+        "Core Clinical/Traditional Philosophy": "Psychoneuroendocrinology — the exact biological mechanisms of how psychological stress translates into accelerated cellular aging, metabolic fat storage, and telomere shortening within the human body.",
+        "Cross-Functional Links": "Connects to Block 16 (Mind-Body Medicine) and Block 5 (Neurobiology and Nutritional Psychiatry).",
+        "Key Mechanisms & Pathways": "HPA-axis hyper-reactivity, chronic high-cortisol suppression of telomerase, pro-inflammatory cytokine cascades, and insulin resistance driven by stress-induced visceral fat distribution.",
+        "Studied Interventions": "Implementing daily, structured mindfulness-based stress reduction (MBSR) and somatic emotional regulation protocols to lower baseline HPA-axis reactivity, which safely preserves telomerase function and stops stress-induced cellular damage."
+      },
+      "name": "Dr. Elissa Epel",
+      "pill": "academic",
+      "proof": {
+        "authors": "Epel ES",
+        "citation": "Epel ES. Psychological and metabolic stress: a recipe for accelerated cellular aging?. Hormones (Athens, Greece). 2009.",
+        "journal": "Hormones (Athens, Greece)",
+        "label": "Peer-Reviewed Research Reference",
+        "note": null,
+        "source_type": "Peer-Reviewed Journal Study",
+        "title": "Psychological and metabolic stress: a recipe for accelerated cellular aging?",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19269917/",
+        "verified": true,
+        "year": "2009"
+      }
+    }
+  ]
+}

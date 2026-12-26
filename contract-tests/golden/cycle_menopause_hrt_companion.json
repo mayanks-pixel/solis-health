@@ -1,0 +1,114 @@
+{
+  "forecast": {
+    "confidence_band": "low",
+    "d_past": {
+      "mean": 28.0,
+      "n": 0,
+      "std": 2.5
+    },
+    "identity_mode": "default",
+    "note": "Tracking systemic baselines only — no cycle anchor on file.",
+    "points": [],
+    "s_acute": {
+      "flags": [],
+      "magnitude": 0.0
+    },
+    "suppress_fertility": false,
+    "w_wearable": {
+      "hrv_delta": 0.25,
+      "linked": true,
+      "magnitude": 0.0,
+      "rhr_delta": 0.0
+    }
+  },
+  "summary": {
+    "ancestry": "prefer_not_say",
+    "bbt_shift_verification": null,
+    "biometrics_linked": true,
+    "briefing": "Good day to you, Mrs. Jones. You're on HRT -- Solis is monitoring medication response, sleep architecture, temperature regulation, and metabolic stability rather than a natural cycle. Overnight, your resting heart rate was 61 bpm, HRV was around 41 ms, and you logged 7.4h of sleep. Let's prioritize gentle, intentional choices today.",
+    "cycle_index": null,
+    "cycle_length": 28,
+    "cycle_length_estimating": false,
+    "cycle_uninitialized": false,
+    "day_of_cycle": 1,
+    "high_strain": false,
+    "hrt_type": null,
+    "latest_biometric": {
+      "bbt": 36.65,
+      "date": "{D-1}",
+      "daylight_minutes": null,
+      "diastolic": null,
+      "hrv": 41.0,
+      "id": "<id>",
+      "resp_rate": 14.5,
+      "rhr": 61,
+      "screen_time_pre_bed": null,
+      "sleep_deep": 1.2,
+      "sleep_light": 4.0,
+      "sleep_rem": 1.6,
+      "sleep_total": 7.4,
+      "source": "health_connect",
+      "systolic": null,
+      "user_id": "<uid>",
+      "weight_kg": null
+    },
+    "life_stage": "menopause",
+    "moon": {
+      "age_days": 2.58,
+      "illumination": 7,
+      "phase": "Waxing Crescent"
+    },
+    "next_period": null,
+    "next_period_window": null,
+    "non_bleeding": true,
+    "on_hrt": true,
+    "ovulation_day": 14,
+    "ovulation_side": {
+      "cycles_logged": 0,
+      "lean": null,
+      "p_left": 0.5,
+      "p_right": 0.5
+    },
+    "parallel_index": null,
+    "phase": {
+      "color": "#A39E99",
+      "description": "Cycle prediction is disabled. Focus on longevity, sleep, and symptom tracking.",
+      "label": "Baseline Tracking",
+      "phase": "baseline"
+    },
+    "related_articles": [
+      {
+        "category": "Orthomolecular Medicine · Doctor Yourself",
+        "id": "ortho-saul-03",
+        "summary": "Dean's clinical work on magnesium deficiency symptomatology.",
+        "title": "Magnesium repletion and somatic tension dispersal"
+      },
+      {
+        "category": "Circadian / Light Mechanics",
+        "id": "light-01",
+        "summary": "A 2-hour window of bright 480nm-rich exposure shifts dim-light melatonin onset by 30–90 minutes.",
+        "title": "Pre-bed blue light suppresses melatonin onset"
+      },
+      {
+        "category": "Pathological Counterbalances",
+        "id": "patho-pcos-02",
+        "summary": "PCOS triples the risk of obstructive sleep apnea — and apnea worsens insulin resistance.",
+        "title": "PCOS and sleep apnea screening"
+      }
+    ],
+    "rolling_cycle_baseline": {
+      "confidence": "fallback",
+      "cycles_used": 0,
+      "mean_days": 28,
+      "raw_mean": 28.0,
+      "stddev_days": 0.0,
+      "variance_days": 0.0
+    },
+    "suppress_cycle_ui": true,
+    "suppress_numerical_metrics": false,
+    "tier": "premium",
+    "today": "{D0}",
+    "track": null,
+    "vulnerability_flags": []
+  }
+}

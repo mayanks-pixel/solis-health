@@ -1,0 +1,123 @@
+{
+  "count": {
+    "data": {
+      "foundational": 45,
+      "professionals": 451
+    },
+    "status": 200
+  },
+  "summary": {
+    "data": {
+      "academic": 432,
+      "block_titles": {
+        "1": "Advanced Female Endocrinology & Cycle Health",
+        "10": "Preventative Cardiology and Endothelial Mechanics",
+        "11": "Environmental Medicine, Toxicology, and Science Policy",
+        "12": "Lifestyle Medicine, Behaviour Change, and Public Health",
+        "13": "Precision Endocrinology, Thyroidology, and Bone Metabolism",
+        "14": "Sports Endocrinology, Human Performance, and Bioenergetics",
+        "15": "Dermatological Science and the Skin-Gut-Brain Axis",
+        "16": "Mind-Body Medicine and Holistic Psychology",
+        "17": "Traditional Community Advocates & Experiential Ancestral Systems",
+        "18": "Specialized Pathologies & Vestibular Mechanics (Endometriosis, Adenomyosis, H. Pylori, Vertigo, Autonomic)",
+        "19": "Biomechanical Posture & Pelvic Integration",
+        "2": "Reproductive Health, Fertility, and Perinatal Medicine",
+        "20": "Somatic Trauma & The Neuro-Visceral Emotional Axis",
+        "21": "Vaginal Mucosal Immunology & Micro-Ecosystems",
+        "22": "Cognitive AI Synthesis & Advanced Multi-Omics",
+        "3": "Cultural, Ancestral, and Peer-Reviewed Eastern/Indigenous Systems",
+        "4": "Cellular Longevity, Epigenetics, and Genetics",
+        "5": "Neuroplasticity, Neurobiology, and Nutritional Psychiatry",
+        "6": "Chronobiology, Circadian Biology, and Sleep Architecture",
+        "7": "Advanced Gastroenterology, Mucosal Biology, and the Microbiome",
+        "8": "Metabolic Health, Neuroendocrinology, and Nutrition Science",
+        "9": "Functional Medicine, Immunology, and Autoimmunity"
+      },
+      "by_block": {
+        "1": 22,
+        "10": 17,
+        "11": 10,
+        "12": 8,
+        "13": 5,
+        "14": 11,
+        "15": 10,
+        "16": 6,
+        "17": 19,
+        "18": 100,
+        "19": 33,
+        "2": 9,
+        "20": 33,
+        "21": 27,
+        "22": 8,
+        "3": 16,
+        "4": 20,
+        "5": 22,
+        "6": 13,
+        "7": 16,
+        "8": 25,
+        "9": 21
+      },
+      "total": 451,
+      "traditional": 19
+    },
+    "status": 200
+  },
+  "tags": {
+    "data": {
+      "authorities_indexed": 451,
+      "distinct_tags": 59,
+      "top_shared_tags": [
+        {
+          "count": 43,
+          "tag": "GutMicrobiome"
+        },
+        {
+          "count": 37,
+          "tag": "AutonomicNervous"
+        },
+        {
+          "count": 37,
+          "tag": "HPAAxis"
+        },
+        {
+          "count": 35,
+          "tag": "BiomechanicalPosture"
+        },
+        {
+          "count": 33,
+          "tag": "CircadianRhythm"
+        },
+        {
+          "count": 30,
+          "tag": "CytokineCascade"
+        },
+        {
+          "count": 30,
+          "tag": "PelvicFloor"
+        },
+        {
+          "count": 26,
+          "tag": "EndothelialNO"
+        },
+        {
+          "count": 26,
+          "tag": "MitochondrialATP"
+        },
+        {
+          "count": 21,
+          "tag": "MucosalBarrier_Vag"
+        },
+        {
+          "count": 18,
+          "tag": "PosturalTachycardia"
+        },
+        {
+          "count": 17,
+          "tag": "InsulinResistance"
+        }
+      ],
+      "total_tag_assignments": 622
+    },
+    "status": 200
+  }
+}
