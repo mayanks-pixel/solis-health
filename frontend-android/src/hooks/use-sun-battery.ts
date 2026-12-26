@@ -3,9 +3,10 @@
  *
  * Foreground location poller for the silent Sun Battery logger.  Follows
  * the project-wide `<handle_permissions_contract>`:
- *   - checks permissions before requesting,
- *   - respects `canAskAgain`,
- *   - never re-prompts after a hard deny,
+ *   - runs on launch, so it NEVER shows a system dialog: no permission
+ *     request and no "turn on Location" prompt. Both belong to the
+ *     "Share location" button (LocationShareCard), which then calls
+ *     `requestSunBatterySample()`,
  *   - falls back to the user's `climate_archetype` if permissions are off,
  *   - degrades silently if `OPENWEATHER_API_KEY` is missing server-side
  *     (the endpoint returns 503 `weather_unconfigured`).
@@ -73,6 +74,12 @@ async function localityFor(lat: number, lon: number): Promise<string | undefined
   return name;
 }
 
+// Lets the "Share location" button refresh Today right after it is switched on.
+const sampleListeners = new Set<() => void>();
+export function requestSunBatterySample(): void {
+  sampleListeners.forEach((fn) => fn());
+}
+
 export function useSunBattery(intervalMs: number = DEFAULT_INTERVAL_MS): SunBatteryState {
   const [state, setState] = useState<SunBatteryState>(INITIAL);
   const lastSampleRef = useRef<number>(0);
@@ -81,17 +88,19 @@ export function useSunBattery(intervalMs: number = DEFAULT_INTERVAL_MS): SunBatt
 
   const trySample = useCallback(async () => {
     if (stoppedRef.current) return;
-    // 1) Permissions check — never request unless we'll act on it.
-    let perm = await Location.getForegroundPermissionsAsync();
-    if (perm.status === "undetermined" && perm.canAskAgain) {
-      perm = await Location.requestForegroundPermissionsAsync();
-    }
+    // 1) Permissions check — never request from here (see the header).
+    const perm = await Location.getForegroundPermissionsAsync();
     setLocationSharing(perm.status === "granted");
     if (perm.status !== "granted") {
       setState((s) => ({
         ...s,
         permission_state: perm.canAskAgain ? "denied" : "blocked",
       }));
+      return;
+    }
+    // The phone's own Location switch is off: no fix is possible.
+    if (!(await Location.hasServicesEnabledAsync().catch(() => false))) {
+      setState((s) => ({ ...s, permission_state: "unavailable" }));
       return;
     }
     setState((s) => ({ ...s, permission_state: "granted" }));
@@ -103,6 +112,8 @@ export function useSunBattery(intervalMs: number = DEFAULT_INTERVAL_MS): SunBatt
       // low accuracy (Wi-Fi/cell) usually reports no altitude at all.
       const pos = await Location.getCurrentPositionAsync({
         accuracy: Location.Accuracy.High,
+        // Android: without this Google's "Location Accuracy" dialog pops up.
+        mayShowUserSettingsDialog: false,
       });
       coords = {
         latitude: pos.coords.latitude,
@@ -165,6 +176,8 @@ export function useSunBattery(intervalMs: number = DEFAULT_INTERVAL_MS): SunBatt
   useEffect(() => {
     stoppedRef.current = false;
     void trySample();
+    const onRequest = () => void trySample();
+    sampleListeners.add(onRequest);
     timerRef.current = setInterval(() => {
       void trySample();
     }, intervalMs);
@@ -185,6 +198,7 @@ export function useSunBattery(intervalMs: number = DEFAULT_INTERVAL_MS): SunBatt
       stoppedRef.current = true;
       if (timerRef.current) clearInterval(timerRef.current);
       timerRef.current = null;
+      sampleListeners.delete(onRequest);
       sub.remove();
     };
   }, [intervalMs, trySample]);
